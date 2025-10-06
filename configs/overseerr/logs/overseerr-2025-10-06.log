@@ -1297,3 +1297,343 @@
 2025-10-06T15:00:00.037Z [info][Plex Scan]: Scan starting {"sessionId":"3c5f4b84-0175-40d5-8dae-5430595562d9"}
 2025-10-06T15:00:00.056Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
 2025-10-06T15:01:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:02:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:03:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:03:00.028Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:04:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:05:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:05:00.014Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T15:05:00.015Z [info][Plex Scan]: Scan starting {"sessionId":"020edd2e-0e71-47a4-a9a9-d27ee9f77104"}
+2025-10-06T15:05:00.031Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T15:06:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:06:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:07:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:08:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:09:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:09:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:10:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:10:00.025Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T15:10:00.025Z [info][Plex Scan]: Scan starting {"sessionId":"3d78e820-b2ae-45b2-8c1f-f2c463fbfaae"}
+2025-10-06T15:10:00.035Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T15:11:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:12:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:12:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:13:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:14:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:15:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:15:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:15:00.023Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T15:15:00.024Z [info][Plex Scan]: Scan starting {"sessionId":"69aed95e-c4af-431c-b257-02ddc9568286"}
+2025-10-06T15:15:00.036Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T15:16:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:17:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:18:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:18:00.011Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:19:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:20:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:20:00.030Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T15:20:00.030Z [info][Plex Scan]: Scan starting {"sessionId":"d739a2a9-a7a4-41dc-b265-0595e6d069df"}
+2025-10-06T15:20:00.041Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T15:21:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:21:00.027Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:22:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:23:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:24:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:24:00.020Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:25:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:25:00.022Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T15:25:00.022Z [info][Plex Scan]: Scan starting {"sessionId":"2fe4f700-1149-4f04-9885-086c205ffd00"}
+2025-10-06T15:25:00.033Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T15:26:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:27:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:27:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:28:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:29:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:30:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:30:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:30:00.021Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T15:30:00.021Z [info][Plex Scan]: Scan starting {"sessionId":"45087a15-07ec-4c63-be47-8d041577eb9e"}
+2025-10-06T15:30:00.034Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T15:31:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:32:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:33:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:33:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:34:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:35:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:35:00.028Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T15:35:00.029Z [info][Plex Scan]: Scan starting {"sessionId":"33145a28-608f-418d-8639-a3db4f4ed3c0"}
+2025-10-06T15:35:00.047Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T15:36:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:36:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:37:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:38:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:39:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:39:00.009Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:40:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:40:00.021Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T15:40:00.021Z [info][Plex Scan]: Scan starting {"sessionId":"4d57baee-7672-4b98-81cd-be434c0cd3fd"}
+2025-10-06T15:40:00.034Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T15:41:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:42:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:42:00.012Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:43:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:44:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:45:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:45:00.009Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:45:00.013Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T15:45:00.013Z [info][Plex Scan]: Scan starting {"sessionId":"03acd989-f50f-4e39-8e15-1bb78cdd514f"}
+2025-10-06T15:45:00.028Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T15:46:00.029Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:47:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:48:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:48:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:49:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:50:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:50:00.022Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T15:50:00.022Z [info][Plex Scan]: Scan starting {"sessionId":"9c48f26f-92e1-414a-8492-ee2791a7b334"}
+2025-10-06T15:50:00.032Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T15:51:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:51:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:52:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:53:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:54:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:54:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:55:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:55:00.010Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T15:55:00.010Z [info][Plex Scan]: Scan starting {"sessionId":"017336c8-6c39-4ee1-bb49-9e1bf2e866f2"}
+2025-10-06T15:55:00.022Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T15:56:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:57:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:57:00.013Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T15:58:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T15:59:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:00:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:00:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:00:00.025Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T16:00:00.026Z [info][Plex Scan]: Scan starting {"sessionId":"421bd71a-c173-4243-9042-4c9663a7990e"}
+2025-10-06T16:00:00.035Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T16:01:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:02:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:03:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:03:00.027Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:04:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:05:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:05:00.027Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T16:05:00.027Z [info][Plex Scan]: Scan starting {"sessionId":"3cd0ccba-828d-42b6-8676-0a6b7b514b52"}
+2025-10-06T16:05:00.039Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T16:06:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:06:00.009Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:07:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:08:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:09:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:09:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:10:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:10:00.014Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T16:10:00.014Z [info][Plex Scan]: Scan starting {"sessionId":"68370a99-405d-4ad2-860f-6a8fd5b925cf"}
+2025-10-06T16:10:00.027Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T16:11:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:12:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:12:00.030Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:13:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:14:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:15:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:15:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:15:00.031Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T16:15:00.032Z [info][Plex Scan]: Scan starting {"sessionId":"67d61f32-54d6-4a2f-b87d-a8e911cd3d23"}
+2025-10-06T16:15:00.050Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T16:16:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:17:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:18:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:18:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:19:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:20:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:20:00.045Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T16:20:00.045Z [info][Plex Scan]: Scan starting {"sessionId":"8ab99885-1496-452b-82d5-588804a297bc"}
+2025-10-06T16:20:00.056Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T16:21:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:21:00.009Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:22:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:23:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:24:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:24:00.028Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:25:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:25:00.029Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T16:25:00.029Z [info][Plex Scan]: Scan starting {"sessionId":"51744068-85b3-4f83-9e36-4623c57690bc"}
+2025-10-06T16:25:00.044Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T16:26:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:27:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:27:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:28:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:29:00.004Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:30:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:30:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:30:00.026Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T16:30:00.027Z [info][Plex Scan]: Scan starting {"sessionId":"fbb99424-0395-4305-8418-17dfa8e5521a"}
+2025-10-06T16:30:00.034Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T16:31:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:32:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:33:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:33:00.033Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:34:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:35:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:35:00.021Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T16:35:00.021Z [info][Plex Scan]: Scan starting {"sessionId":"b7b51a47-4ae4-4998-8908-7476a13911cd"}
+2025-10-06T16:35:00.037Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T16:36:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:36:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:37:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:38:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:39:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:39:00.018Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:40:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:40:00.007Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T16:40:00.008Z [info][Plex Scan]: Scan starting {"sessionId":"5e4f6351-06d4-4999-9602-12fbca2442b7"}
+2025-10-06T16:40:00.017Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T16:41:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:42:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:42:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:43:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:44:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:45:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:45:00.025Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:45:00.027Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T16:45:00.028Z [info][Plex Scan]: Scan starting {"sessionId":"fc2c1e13-bec6-4bc2-9411-45cb7a5e6d9d"}
+2025-10-06T16:45:00.036Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T16:46:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:47:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:48:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:48:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:49:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:50:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:50:00.018Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T16:50:00.019Z [info][Plex Scan]: Scan starting {"sessionId":"75896f04-8573-4d57-b096-de660fe72d42"}
+2025-10-06T16:50:00.028Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T16:51:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:51:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:52:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:53:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:54:00.004Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:54:00.007Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:55:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:55:00.026Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T16:55:00.027Z [info][Plex Scan]: Scan starting {"sessionId":"14452ebd-0a5d-4d72-a04d-10bad588d978"}
+2025-10-06T16:55:00.045Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T16:56:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:57:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:57:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T16:58:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T16:59:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:00:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:00:00.027Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:00:00.031Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T17:00:00.031Z [info][Plex Scan]: Scan starting {"sessionId":"65e04610-492f-4040-b92d-a8cb7123607c"}
+2025-10-06T17:00:00.042Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T17:01:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:02:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:03:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:03:00.013Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:04:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:05:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:05:00.032Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T17:05:00.032Z [info][Plex Scan]: Scan starting {"sessionId":"e1b0cfbb-bc5d-4aa0-8b76-3e7f2ba6c3fa"}
+2025-10-06T17:05:00.050Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T17:06:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:06:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:07:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:08:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:09:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:09:00.008Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:10:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:10:00.018Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T17:10:00.018Z [info][Plex Scan]: Scan starting {"sessionId":"70f90aed-868b-4610-b230-f7959996ae91"}
+2025-10-06T17:10:00.031Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T17:11:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:12:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:12:00.029Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:13:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:14:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:15:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:15:00.012Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:15:00.015Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T17:15:00.015Z [info][Plex Scan]: Scan starting {"sessionId":"39445310-c6ee-4069-9144-15c4a448ddb9"}
+2025-10-06T17:15:00.028Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T17:16:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:17:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:18:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:18:00.011Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:19:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:20:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:20:00.024Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T17:20:00.025Z [info][Plex Scan]: Scan starting {"sessionId":"844165b6-401e-4833-9936-085b537bf926"}
+2025-10-06T17:20:00.036Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T17:21:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:21:00.019Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:22:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:23:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:24:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:24:00.013Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:25:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:25:00.026Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T17:25:00.027Z [info][Plex Scan]: Scan starting {"sessionId":"b9ddaf63-54e1-414c-aaa5-21e0d4f054a5"}
+2025-10-06T17:25:00.041Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T17:26:00.036Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:27:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:27:00.032Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:28:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:29:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:30:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:30:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:30:00.029Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T17:30:00.029Z [info][Plex Scan]: Scan starting {"sessionId":"3c7d9bc7-e8f3-4f74-ba3d-f6be30889109"}
+2025-10-06T17:30:00.042Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T17:31:00.030Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:32:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:33:00.033Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:33:00.037Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:34:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:35:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:35:00.026Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T17:35:00.026Z [info][Plex Scan]: Scan starting {"sessionId":"40c011e7-c711-4dd8-bb34-e804a62036a6"}
+2025-10-06T17:35:00.042Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T17:36:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:36:00.025Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:37:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:38:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:39:00.031Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:39:00.033Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:40:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:40:00.021Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T17:40:00.021Z [info][Plex Scan]: Scan starting {"sessionId":"bd8ef459-1ca8-43d8-8c15-54581ff01cb8"}
+2025-10-06T17:40:00.038Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T17:41:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:42:00.030Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:42:00.035Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:43:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:44:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:45:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:45:00.016Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:45:00.021Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T17:45:00.021Z [info][Plex Scan]: Scan starting {"sessionId":"e289c49e-bed0-42c5-a6b5-e60d0cd39f91"}
+2025-10-06T17:45:00.031Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T17:46:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:47:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:48:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:48:00.009Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:49:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:50:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:50:00.032Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T17:50:00.033Z [info][Plex Scan]: Scan starting {"sessionId":"e95705b2-61fb-4b06-87c3-1563f039ba12"}
+2025-10-06T17:50:00.048Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T17:51:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:51:00.029Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:52:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:53:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:54:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:54:00.027Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-06T17:55:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:55:00.021Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-06T17:55:00.021Z [info][Plex Scan]: Scan starting {"sessionId":"1563fdab-a376-4213-8db0-e1ba0b1b89ca"}
+2025-10-06T17:55:00.033Z [error][Plex Scan]: Scan interrupted {"errorMessage":"connect ECONNREFUSED 172.18.0.4:32400"}
+2025-10-06T17:56:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:57:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-06T17:57:00.027Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
