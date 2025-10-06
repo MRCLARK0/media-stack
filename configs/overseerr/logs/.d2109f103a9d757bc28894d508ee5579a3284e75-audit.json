@@ -1,0 +1,40 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 7
+    },
+    "auditLog": "/app/config/logs/.d2109f103a9d757bc28894d508ee5579a3284e75-audit.json",
+    "files": [
+        {
+            "date": 1759373093081,
+            "name": "/app/config/logs/overseerr-2025-10-01.log",
+            "hash": "768bef10dae88c110f0a9607dd295b5e30a5b9a0424ac9775c2b59282c2c5266"
+        },
+        {
+            "date": 1759377600025,
+            "name": "/app/config/logs/overseerr-2025-10-02.log",
+            "hash": "e3c4f62719c64c11d439a8107465ce4a260f7dd635515ea56a85190e437b42f3"
+        },
+        {
+            "date": 1759509764393,
+            "name": "/app/config/logs/overseerr-2025-10-03.log",
+            "hash": "546dd73695e0834e6b50e7dd352c1fcec1287196a523bbb4f1197a37a52fe43b"
+        },
+        {
+            "date": 1759550400030,
+            "name": "/app/config/logs/overseerr-2025-10-04.log",
+            "hash": "a40cb9be773e8bc779e9d7b2f8be632c891eb4d8c0244cc01c1278775b98159a"
+        },
+        {
+            "date": 1759636800054,
+            "name": "/app/config/logs/overseerr-2025-10-05.log",
+            "hash": "a52aec4047269da206b87e4a11c4f4714dc411c5446be5698e9578b2b7d9c4e5"
+        },
+        {
+            "date": 1759723200027,
+            "name": "/app/config/logs/overseerr-2025-10-06.log",
+            "hash": "c88ac2673bae706ff0090a073dd91bfbbd69eac21bd016270a09fc051f0fdf38"
+        }
+    ],
+    "hashType": "sha256"
+}

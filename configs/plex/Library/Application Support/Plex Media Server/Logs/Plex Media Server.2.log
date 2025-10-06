@@ -1,0 +1,376 @@
+Oct 05, 2025 05:26:06.120 [281473531781344] INFO - Plex Media Server v1.42.2.10156-f737b826c - Docker Docker Container (LinuxServer.io) aarch64 - build: linux-aarch64 debian - GMT 00:00
+Oct 05, 2025 05:26:06.120 [281473531781344] INFO - Linux version: 6.10.14-linuxkit, language: en-US
+Oct 05, 2025 05:26:06.120 [281473531781344] INFO - Processor: 10-core Apple Swift
+Oct 05, 2025 05:26:06.120 [281473531781344] INFO - Compiler is - Clang 11.0.1 (https://plex.tv 9b997da8e5b47bdb4a9425b3a3b290be393b4b1f)
+Oct 05, 2025 05:26:06.120 [281473531781344] INFO - /usr/lib/plexmediaserver/Plex Media Server
+Oct 05, 2025 05:26:06.119 [281473618386976] DEBUG - BPQ: [Idle] -> [Starting]
+Oct 05, 2025 05:26:06.120 [281473618386976] DEBUG - FeatureManager: Using cached data for features list
+Oct 05, 2025 05:26:06.122 [281473618386976] DEBUG - MyPlex: mapping state set to 'Unknown'.
+Oct 05, 2025 05:26:06.122 [281473618386976] DEBUG - Relay: read 0 cached entries from hosts file
+Oct 05, 2025 05:26:06.122 [281473618386976] DEBUG - Opening 20 database sessions to library (com.plexapp.plugins.library), SQLite 3.39.4, threadsafe=1
+Oct 05, 2025 05:26:06.148 [281473618386976] DEBUG - MyPlex: no cached data to load for request for https://plex.tv/api/v2/server/users/features
+Oct 05, 2025 05:26:06.155 [281473618386976] DEBUG - HttpServer: Listening on IPv6 as well as IPv4.
+Oct 05, 2025 05:26:06.155 [281473618386976] DEBUG - HttpServer: Listening on port 32400.
+Oct 05, 2025 05:26:06.155 [281473618386976] DEBUG - HttpServer: Listening on port 32401.
+Oct 05, 2025 05:26:06.155 [281473618386976] DEBUG - Running server...
+Oct 05, 2025 05:26:06.156 [281473510809824] DEBUG - HttpServer: Set up a thread pool with 2 threads.
+Oct 05, 2025 05:26:06.156 [281473618386976] INFO - Running migrations. (EPG 0)
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 0.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 1.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 2.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 3.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 4.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 5.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 6.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 7.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 8.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 9.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 10.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 11.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 12.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 13.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 14.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 15.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 16.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 17.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 18.
+Oct 05, 2025 05:26:06.156 [281473618386976] DEBUG - Captured session 19.
+Oct 05, 2025 05:26:06.157 [281473618386976] DEBUG - ChangestampAllocator: initialized to 0
+Oct 05, 2025 05:26:06.157 [281473618386976] DEBUG - Opening 2 database sessions to library (com.plexapp.plugins.library.blobs), SQLite 3.39.4, threadsafe=1
+Oct 05, 2025 05:26:06.160 [281473618386976] INFO - Running migrations. (EPG 0)
+Oct 05, 2025 05:26:06.160 [281473618386976] DEBUG - Captured session 0.
+Oct 05, 2025 05:26:06.160 [281473618386976] DEBUG - Captured session 1.
+Oct 05, 2025 05:26:06.171 [281473523392736] DEBUG - Grabber: Cleaning up orphaned grabs.
+Oct 05, 2025 05:26:06.171 [281473523392736] DEBUG - Grabber: Cleaned up 0 decrepit directories in 0.0 sec.
+Oct 05, 2025 05:26:06.171 [281473618386976] DEBUG - Media Provider: Registering provider com.plexapp.plugins.library
+Oct 05, 2025 05:26:06.171 [281473618386976] DEBUG - Auth: Refreshing tokens inside the token-based authentication filter.
+Oct 05, 2025 05:26:06.171 [281473618386976] DEBUG - MyPlex: no cached data to load for request for https://plex.tv/api/v2/server/access_tokens?auth_token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:06.171 [281473523392736] DEBUG - Auth: Refreshing tokens inside the token-based authentication filter.
+Oct 05, 2025 05:26:06.171 [281473523392736] DEBUG - [HCl#1] HTTP requesting GET https://plex.tv/api/v2/server/access_tokens?auth_token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:06.171 [281473618386976] DEBUG - Opening 1 database sessions to library (), SQLite 3.39.4, threadsafe=1
+Oct 05, 2025 05:26:06.172 [281473498226912] DEBUG - File "/usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c" changed: -1 => 2025-09-29 09:31:53 (1759138313).
+Oct 05, 2025 05:26:06.172 [281473498226912] DEBUG - File "/config/Library/Application Support/Plex Media Server/Plug-ins" changed: -1 => 2025-10-05 04:59:54 (1759640394).
+Oct 05, 2025 05:26:06.172 [281473498226912] DEBUG - Scanning for plug-ins in "/usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c"
+Oct 05, 2025 05:26:06.173 [281473498226912] DEBUG - Scanning for plug-ins in "/config/Library/Application Support/Plex Media Server/Plug-ins"
+Oct 05, 2025 05:26:06.173 [281473498226912] DEBUG - PluginRepository::setStartState: 1, startingSystem
+Oct 05, 2025 05:26:06.173 [281473498226912] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/System.bundle.
+Oct 05, 2025 05:26:06.173 [281473498226912] DEBUG - [com.plexapp.system] Setting plug-in to always running (daemon mode).
+Oct 05, 2025 05:26:06.173 [281473498226912] DEBUG - Starting file watcher for com.plexapp.system
+Oct 05, 2025 05:26:06.174 [281473498226912] DEBUG - Plugin: setting environment variable: 'PYTHONHOME=/usr/lib/plexmediaserver/Resources/Python'
+Oct 05, 2025 05:26:06.174 [281473498226912] DEBUG - Plugin: setting environment variable: 'PYTHONPATH=/usr/lib/plexmediaserver/Resources/Python/python27.zip:/usr/lib/plexmediaserver/Resources/Python/lib/python2.7/site-packages'
+Oct 05, 2025 05:26:06.174 [281473498226912] DEBUG - Spawned plug-in com.plexapp.system with PID 221
+Oct 05, 2025 05:26:06.174 [281473498226912] DEBUG - [com.plexapp.system] Sending command: GET /:/prefixes
+Oct 05, 2025 05:26:06.486 [281473494032608] DEBUG - Request: [127.0.0.1:59082 (Loopback)] GET /:/plugins/com.plexapp.system/messaging/function/X0J1bmRsZVNlcnZpY2U6QWxsU2VydmljZXM_/Y2VyZWFsMQoxCmxpc3QKMApyMAo_/Y2VyZWFsMQoxCmRpY3QKMApyMAo_ (3 live) #1 GZIP Token ()
+Oct 05, 2025 05:26:06.486 [281473489838304] DEBUG - Request: [127.0.0.1:59092 (Loopback)] GET / (3 live) #3 GZIP Token ()
+Oct 05, 2025 05:26:06.486 [281473519198432] DEBUG - Completed: [127.0.0.1:59082] 503 GET /:/plugins/com.plexapp.system/messaging/function/X0J1bmRsZVNlcnZpY2U6QWxsU2VydmljZXM_/Y2VyZWFsMQoxCmxpc3QKMApyMAo_/Y2VyZWFsMQoxCmRpY3QKMApyMAo_ (3 live) #1 GZIP 0ms 436 bytes
+Oct 05, 2025 05:26:06.486 [281473515004128] DEBUG - Completed: [127.0.0.1:59092] 503 GET / (3 live) #3 GZIP 0ms 436 bytes
+Oct 05, 2025 05:26:06.511 [281473506615520] DEBUG - [HttpClient/HCl#1] HTTP/1.1 (0.3s) 403 response from GET https://plex.tv/api/v2/server/access_tokens?auth_token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:06.511 [281473485644000] ERROR - MyPlex: Error 403 requesting XML from: https://plex.tv/api/v2/server/access_tokens?auth_token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:06.511 [281473523392736] ERROR - MyPlex: Couldn't get list of access tokens from myPlex.
+Oct 05, 2025 05:26:06.684 [281473494032608] DEBUG - Request: [127.0.0.1:59096 (Loopback)] GET /servers (2 live) #4 GZIP Token ()
+Oct 05, 2025 05:26:06.684 [281473519198432] DEBUG - Completed: [127.0.0.1:59096] 503 GET /servers (2 live) #4 GZIP 0ms 436 bytes
+Oct 05, 2025 05:26:06.692 [281473498226912] DEBUG - Reading 486 bytes in the body, code is 200
+Oct 05, 2025 05:26:06.692 [281473498226912] DEBUG - [com.plexapp.system] Plug-in running on port 44491.
+Oct 05, 2025 05:26:06.693 [281473498226912] DEBUG -  * Plug-in handles prefix: /system
+Oct 05, 2025 05:26:06.693 [281473498226912] DEBUG -  * Plug-in handles prefix: /player
+Oct 05, 2025 05:26:06.693 [281473498226912] DEBUG - Read configuration for [com.plexapp.system], had 2 prefixes
+Oct 05, 2025 05:26:06.693 [281473498226912] DEBUG - Done with 1 synchronous plug-in starts, starting the rest in parallel.
+Oct 05, 2025 05:26:06.693 [281473498226912] DEBUG - PluginRepository::setStartState: 2, startingPlugins
+Oct 05, 2025 05:26:06.693 [281473498226912] DEBUG - Updating the list of agents known by the system.
+Oct 05, 2025 05:26:06.693 [281473498226912] DEBUG - [com.plexapp.system] Sending command over HTTP (GET): /system/agents
+Oct 05, 2025 05:26:06.693 [281473498226912] DEBUG - [HCl#2] HTTP requesting GET http://127.0.0.1:44491/system/agents
+Oct 05, 2025 05:26:06.693 [281473618386976] DEBUG - Image transcode cache directory: "/config/Library/Application Support/Plex Media Server/Cache/PhotoTranscoder"
+Oct 05, 2025 05:26:06.693 [281473618386976] DEBUG - Transcoder: Cleaning old transcode directories.
+Oct 05, 2025 05:26:06.694 [281473618386976] DEBUG - MyPlex: no cached data to load for request for https://plex.tv/api/v2/server/access_tokens?auth_token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:06.695 [281473618386976] DEBUG - MyPlex: no cached data to load for request for https://plex.tv/api/v2/user?includeSubscriptions=1&includeProviders=1
+Oct 05, 2025 05:26:06.695 [281473618386976] DEBUG - MyPlex: stop public ip check and mapping - current mapped state: 'Unknown'.
+Oct 05, 2025 05:26:06.695 [281473477255392] DEBUG - [HCl#3] HTTP requesting GET https://plex.tv/api/v2/user?includeSubscriptions=1&includeProviders=1
+Oct 05, 2025 05:26:06.695 [281473618386976] DEBUG - NetworkInterface: Starting watch thread.
+Oct 05, 2025 05:26:06.695 [281473618386976] DEBUG - Network change.
+Oct 05, 2025 05:26:06.695 [281473618386976] DEBUG - NetworkInterface: Notified of network changed (force=0)
+Oct 05, 2025 05:26:06.695 [281473473061088] DEBUG - NetworkInterface: Watching for changes on the interfaces.
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - Detected primary interface: 172.17.0.2
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - Network interfaces:
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG -  * 1 lo (127.0.0.1) (00-00-00-00-00-00) (loopback: 1)
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG -  * 11 eth0 (172.17.0.2) (6E-44-19-8B-DE-CC) (loopback: 0)
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG -  * 1 lo (::1) (00-00-00-00-00-00) (loopback: 1)
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - Creating NetworkServices singleton.
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkServices: Initializing...
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Creating new service.
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Got notification of changed network (first change: 1)
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Quick dispatch of network change.
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Creating new service.
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Got notification of changed network (first change: 1)
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Quick dispatch of network change.
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Creating new service.
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Got notification of changed network (first change: 1)
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Quick dispatch of network change.
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Creating new service.
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Got notification of changed network (first change: 1)
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Quick dispatch of network change.
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Creating new service.
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Got notification of changed network (first change: 1)
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Quick dispatch of network change.
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - Network change for advertiser.
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - NetworkService: Setting up multicast listener on 0.0.0.0:32414
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Creating new service.
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Got notification of changed network (first change: 1)
+Oct 05, 2025 05:26:06.696 [281473618386976] DEBUG - NetworkService: Quick dispatch of network change.
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - Network change for advertiser.
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - NetworkService: Setting up multicast listener on 0.0.0.0:32410
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - Network change for advertiser.
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - NetworkService: Setting up multicast listener on 0.0.0.0:32412
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - NetworkService: Network change for browser (polled=0), closing 0 browse sockets.
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - NetworkService: Setting up multicast listener on 0.0.0.0:32413
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - NetworkService: Browsing on interface 127.0.0.1 on broadcast address 127.255.255.255 (index: 0)
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - NetworkService: Browsing on interface 172.17.0.2 on broadcast address 172.17.255.255 (index: 1)
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - NetworkService: Network change for browser (polled=1), closing 0 browse sockets.
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - NetworkService: Browsing on interface 127.0.0.1 on broadcast address 127.255.255.255 (index: 0)
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - NetworkService: Browsing on interface 172.17.0.2 on broadcast address 172.17.255.255 (index: 1)
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - NetworkService: Network change for browser (polled=0), closing 0 browse sockets.
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - NetworkService: Setting up multicast listener on 0.0.0.0:1901
+Oct 05, 2025 05:26:06.696 [281473468866784] DEBUG - NetworkService: Browsing on interface 172.17.0.2 on broadcast address 239.255.255.250 (index: 0)
+Oct 05, 2025 05:26:06.697 [281473464672480] DEBUG - [DatabaseFixups] Running fix-ups.
+Oct 05, 2025 05:26:06.697 [281473464672480] DEBUG - [DatabaseFixups/31DatabaseFixupsCleanupRetroGames] Executing fixup
+Oct 05, 2025 05:26:06.697 [281473460478176] DEBUG - [ChildProcessMonitor] Plex Tuner Service starting.
+Oct 05, 2025 05:26:06.697 [281473464672480] DEBUG - [DatabaseFixups/31DatabaseFixupsCleanupRetroGames] Fixup completed
+Oct 05, 2025 05:26:06.697 [281473464672480] DEBUG - [DatabaseFixups/39DatabaseFixupsEnsureLibrarySectionUuids] Executing fixup
+Oct 05, 2025 05:26:06.697 [281473523392736] DEBUG - [HCl#4] HTTP requesting GET https://plex.tv/api/v2/release_channels?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:06.697 [281473460478176] DEBUG - [ChildProcessMonitor/JobRunner] Job running: "/usr/lib/plexmediaserver/Plex Tuner Service" /usr/lib/plexmediaserver/Resources/Tuner/Private /usr/lib/plexmediaserver/Resources/Tuner/Shared 1.42.2.10156-f737b826c 32600
+Oct 05, 2025 05:26:06.697 [281473456283872] DEBUG - [HCl#5] HTTP requesting GET https://plex.tv/api/v2/user/privacy?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:06.697 [281473460478176] DEBUG - [ChildProcessMonitor/JobRunner] Jobs: Starting child process with pid 274
+Oct 05, 2025 05:26:06.698 [281473618386976] DEBUG - Waiting for server condition to be signaled.
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/39DatabaseFixupsEnsureLibrarySectionUuids] Fixup completed
+Oct 05, 2025 05:26:06.698 [281473443700960] DEBUG - [HCl#6] HTTP requesting GET https://plex.tv/api/v2/features?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/38DatabaseFixupsEnsureMetadataItemHashes] Executing fixup
+Oct 05, 2025 05:26:06.698 [281473435312352] DEBUG - DVR: Starting up.
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/38DatabaseFixupsEnsureMetadataItemHashes] Fixup completed
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/39DatabaseFixupsSetDefaultAccountLanguage] Executing fixup
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/39DatabaseFixupsSetDefaultAccountLanguage] Fixup completed
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/52DatabaseFixupsCreateDefaultMediaProcessingTargetTags] Executing fixup
+Oct 05, 2025 05:26:06.698 [281473431118048] DEBUG - MyPlex: Sending unclaimed device connections
+Oct 05, 2025 05:26:06.698 [281473431118048] DEBUG - [HCl#7] HTTP requesting POST https://plex.tv/devices/b348672005f10e7193922034e96859eb17a54e48/unclaimed?Connection[][uri]=http://172.17.0.2:32400
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/52DatabaseFixupsCreateDefaultMediaProcessingTargetTags] Fixup completed
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/43DatabaseFixupsUpdateAutomaticLibraryFolders] Executing fixup
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/43DatabaseFixupsUpdateAutomaticLibraryFolders] Fixup completed
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/29DatabaseFixupsSyncCollections] Executing fixup
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/29DatabaseFixupsSyncCollections] Fixup completed
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/31DatabaseFixupsCleanupActivities] Executing fixup
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/31DatabaseFixupsCleanupActivities] Fixup completed
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/35DatabaseFixupsConsolidatePeopleTags] Executing fixup
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/35DatabaseFixupsConsolidatePeopleTags] Fixup completed
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/54DatabaseFixupsGarbageCollectTransientMetadataRelations] Executing fixup
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/54DatabaseFixupsGarbageCollectTransientMetadataRelations] Fixup completed
+Oct 05, 2025 05:26:06.698 [281473464672480] DEBUG - [DatabaseFixups/48DatabaseFixupsResetCorruptedMetadataItemClusters] Executing fixup
+Oct 05, 2025 05:26:06.699 [281473464672480] DEBUG - [DatabaseFixups/48DatabaseFixupsResetCorruptedMetadataItemClusters] Fixup completed
+Oct 05, 2025 05:26:06.699 [281473464672480] DEBUG - [DatabaseFixups] Running database fix-ups completed in 0.0 seconds.
+Oct 05, 2025 05:26:06.700 [281473435312352] DEBUG - Activity: registered new activity a96b3fcf-11aa-4786-852e-b23a61a29fef - "Processing subscriptions"
+Oct 05, 2025 05:26:06.711 [281473506615520] DEBUG - [HttpClient/HCl#2] HTTP/1.1 (0.0s) 200 response from GET http://127.0.0.1:44491/system/agents
+Oct 05, 2025 05:26:06.711 [281473498226912] DEBUG - [com.plexapp.system] HTTP reply status 200, with 8986 bytes of content.
+Oct 05, 2025 05:26:06.711 [281473498226912] DEBUG - The system knows about 12 agents.
+Oct 05, 2025 05:26:06.711 [281473422729440] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/PlexMovie.bundle.
+Oct 05, 2025 05:26:06.712 [281473418535136] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/PersonalMedia.bundle.
+Oct 05, 2025 05:26:06.712 [281473414340832] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/LocalMedia.bundle.
+Oct 05, 2025 05:26:06.712 [281473498226912] DEBUG - Waiting for 16 plug-ins to finish starting.
+Oct 05, 2025 05:26:06.712 [281473422729440] DEBUG - Perfect cache hit, we don't need to start [com.plexapp.agents.imdb] yet.
+Oct 05, 2025 05:26:06.712 [281473422729440] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/Framework.bundle.
+Oct 05, 2025 05:26:06.712 [281473418535136] DEBUG - Perfect cache hit, we don't need to start [com.plexapp.agents.none] yet.
+Oct 05, 2025 05:26:06.712 [281473418535136] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/HTbackdrops.bundle.
+Oct 05, 2025 05:26:06.712 [281473414340832] DEBUG - Perfect cache hit, we don't need to start [com.plexapp.agents.localmedia] yet.
+Oct 05, 2025 05:26:06.712 [281473414340832] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/Fanart-TV.bundle.
+Oct 05, 2025 05:26:06.713 [281473418535136] DEBUG - Perfect cache hit, we don't need to start [com.plexapp.agents.htbackdrops] yet.
+Oct 05, 2025 05:26:06.713 [281473414340832] DEBUG - Perfect cache hit, we don't need to start [com.plexapp.agents.fanarttv] yet.
+Oct 05, 2025 05:26:06.713 [281473418535136] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/TheMovieDB.bundle.
+Oct 05, 2025 05:26:06.713 [281473414340832] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/Media-Flags.bundle.
+Oct 05, 2025 05:26:06.713 [281473422729440] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/PlexThemeMusic.bundle.
+Oct 05, 2025 05:26:06.714 [281473414340832] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/Scanners.bundle.
+Oct 05, 2025 05:26:06.714 [281473418535136] DEBUG - Perfect cache hit, we don't need to start [com.plexapp.agents.themoviedb] yet.
+Oct 05, 2025 05:26:06.714 [281473418535136] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/Musicbrainz.bundle.
+Oct 05, 2025 05:26:06.714 [281473422729440] DEBUG - Perfect cache hit, we don't need to start [com.plexapp.agents.plexthememusic] yet.
+Oct 05, 2025 05:26:06.714 [281473422729440] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/TheTVDB.bundle.
+Oct 05, 2025 05:26:06.715 [281473414340832] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/WebClient.bundle.
+Oct 05, 2025 05:26:06.715 [281473418535136] DEBUG - Perfect cache hit, we don't need to start [org.musicbrainz.agents.music] yet.
+Oct 05, 2025 05:26:06.715 [281473422729440] DEBUG - Perfect cache hit, we don't need to start [com.plexapp.agents.thetvdb] yet.
+Oct 05, 2025 05:26:06.715 [281473418535136] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/LastFM.bundle.
+Oct 05, 2025 05:26:06.715 [281473422729440] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/MoviePosterDB.bundle.
+Oct 05, 2025 05:26:06.715 [281473418535136] DEBUG - Perfect cache hit, we don't need to start [com.plexapp.agents.lastfm] yet.
+Oct 05, 2025 05:26:06.716 [281473418535136] DEBUG - Starting plug-in /usr/lib/plexmediaserver/Resources/Plug-ins-f737b826c/LyricFind.bundle.
+Oct 05, 2025 05:26:06.716 [281473422729440] DEBUG - Perfect cache hit, we don't need to start [com.plexapp.agents.movieposterdb] yet.
+Oct 05, 2025 05:26:06.716 [281473418535136] DEBUG - Perfect cache hit, we don't need to start [com.plexapp.agents.lyricfind] yet.
+Oct 05, 2025 05:26:06.716 [281473498226912] DEBUG - Starting scheduled updates, every 3600 seconds
+Oct 05, 2025 05:26:06.716 [281473498226912] INFO - LibraryUpdateManager path watching is disabled
+Oct 05, 2025 05:26:06.716 [281473498226912] DEBUG - Done waiting for all plug-ins to start.
+Oct 05, 2025 05:26:06.716 [281473384980704] DEBUG - Downloading document http://127.0.0.1:32400/:/plugins/com.plexapp.agents.imdb/prefs
+Oct 05, 2025 05:26:06.716 [281473498226912] DEBUG - PluginRepository::setStartState: 3, complete
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale ko
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale es
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale de
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale ja_JP
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale sl
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale he
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale uk
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale et_EE
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale ar
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale lt
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale nl_BE
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale sv
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale zh_CN
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale hu
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale en
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale fi
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale da
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale fr
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale nl
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale pl
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale af
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale hu_HU
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale ro
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale no
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale ru
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale sk
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale hr_HR
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale pt
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale it
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale cs_CZ
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale pt_BR
+Oct 05, 2025 05:26:06.717 [281473384980704] DEBUG - Translator: Found locale sr
+Oct 05, 2025 05:26:06.719 [281473384980704] DEBUG - [Req#c] Starting file watcher for com.plexapp.agents.imdb
+Oct 05, 2025 05:26:06.719 [281473384980704] DEBUG - [Req#c] Plugin: setting environment variable: 'PYTHONHOME=/usr/lib/plexmediaserver/Resources/Python'
+Oct 05, 2025 05:26:06.719 [281473384980704] DEBUG - [Req#c] Plugin: setting environment variable: 'PYTHONPATH=/usr/lib/plexmediaserver/Resources/Python/python27.zip:/usr/lib/plexmediaserver/Resources/Python/lib/python2.7/site-packages'
+Oct 05, 2025 05:26:06.720 [281473384980704] DEBUG - [Req#c] Spawned plug-in com.plexapp.agents.imdb with PID 302
+Oct 05, 2025 05:26:06.720 [281473384980704] DEBUG - [Req#c] [com.plexapp.agents.imdb] Sending command: GET /:/prefixes
+Oct 05, 2025 05:26:06.977 [281473489838304] DEBUG - Request: [127.0.0.1:59108 (Loopback)] GET /system/messaging/clear_events/com.plexapp.agents.imdb (2 live) #8 GZIP Token ()
+Oct 05, 2025 05:26:06.977 [281473489838304] DEBUG - [Req#8] [com.plexapp.system] Sending command over HTTP (GET): /system/messaging/clear_events/com.plexapp.agents.imdb
+Oct 05, 2025 05:26:06.977 [281473489838304] DEBUG - [Req#8/HCl#8] HTTP requesting GET http://127.0.0.1:44491/system/messaging/clear_events/com.plexapp.agents.imdb
+Oct 05, 2025 05:26:06.979 [281473506615520] DEBUG - [HttpClient/HCl#8] HTTP/1.1 (0.0s) 200 response from GET http://127.0.0.1:44491/system/messaging/clear_events/com.plexapp.agents.imdb (reused)
+Oct 05, 2025 05:26:06.979 [281473489838304] DEBUG - [Req#8] [com.plexapp.system] HTTP reply status 200, with 0 bytes of content.
+Oct 05, 2025 05:26:06.979 [281473519198432] DEBUG - Completed: [127.0.0.1:59108] 200 GET /system/messaging/clear_events/com.plexapp.agents.imdb (2 live) #8 GZIP 1ms 280 bytes
+Oct 05, 2025 05:26:07.007 [281473506615520] DEBUG - [HttpClient/HCl#3] HTTP/1.1 (0.3s) 200 response from GET https://plex.tv/api/v2/user?includeSubscriptions=1&includeProviders=1 (reused)
+Oct 05, 2025 05:26:07.008 [281473485644000] DEBUG - MyPlex: username is matthewclark185, login is mrclark0426@gmail.com, home is 0, no pin
+Oct 05, 2025 05:26:07.009 [281473477255392] DEBUG - [HCl#9] HTTP requesting GET https://plex.tv/api/v2/geoip
+Oct 05, 2025 05:26:07.010 [281473519198432] DEBUG - MyPlex: Update my mapping state on myPlex
+Oct 05, 2025 05:26:07.010 [281473418535136] DEBUG - MyPlex: sendMapping resetting state - previous mapping state: 'Unknown'.
+Oct 05, 2025 05:26:07.010 [281473418535136] DEBUG - MyPlex: mapping state set to 'Unknown'.
+Oct 05, 2025 05:26:07.010 [281473494032608] DEBUG - Request: [127.0.0.1:59120 (Loopback)] GET /:/plugins/com.plexapp.system/resourceHashes (2 live) #d GZIP Signed-in Token (matthewclark185)
+Oct 05, 2025 05:26:07.010 [281473494032608] DEBUG - [Req#d] [com.plexapp.system] Sending command over HTTP (GET): /:/plugins/com.plexapp.system/resourceHashes
+Oct 05, 2025 05:26:07.010 [281473494032608] DEBUG - [Req#d/HCl#a] HTTP requesting GET http://127.0.0.1:44491/:/plugins/com.plexapp.system/resourceHashes
+Oct 05, 2025 05:26:07.011 [281473418535136] DEBUG - MyPlex: Sending Server Info to myPlex (user=mrclark0426@gmail.com, ip=, port=0)
+Oct 05, 2025 05:26:07.011 [281473418535136] DEBUG - [HCl#b] HTTP requesting POST https://plex.tv/servers.xml?auth_token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:07.027 [281473506615520] DEBUG - [HttpClient/HCl#5] HTTP/1.1 (0.3s) 200 response from GET https://plex.tv/api/v2/user/privacy?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:07.030 [281473506615520] DEBUG - [HttpClient/HCl#7] HTTP/1.1 (0.3s) 200 response from POST https://plex.tv/devices/b348672005f10e7193922034e96859eb17a54e48/unclaimed?Connection[][uri]=http://172.17.0.2:32400
+Oct 05, 2025 05:26:07.032 [281473506615520] DEBUG - [HttpClient/HCl#4] HTTP/1.1 (0.3s) 200 response from GET https://plex.tv/api/v2/release_channels?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:07.076 [281473506615520] DEBUG - [HttpClient/HCl#6] HTTP/1.1 (0.4s) 200 response from GET https://plex.tv/api/v2/features?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:07.077 [281473443700960] DEBUG - [HCl#c] HTTP requesting GET https://plex.tv/api/v2/server/users/features
+Oct 05, 2025 05:26:07.119 [281473515004128] DEBUG - Request: didn't get any data from [::1]:60658: End of file
+Oct 05, 2025 05:26:07.132 [281473506615520] DEBUG - [HttpClient/HCl#9] HTTP/1.1 (0.1s) 200 response from GET https://plex.tv/api/v2/geoip (reused)
+Oct 05, 2025 05:26:07.132 [281473477255392] DEBUG - [HCl#e] HTTP requesting GET https://plex.tv/api/v2/features?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:07.132 [281473464672480] DEBUG - [HCl#d] HTTP requesting GET https://plex.tv/api/v2/server/webhooks?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:07.193 [281473506615520] DEBUG - [HttpClient/HCl#c] HTTP/1.1 (0.1s) 403 response from GET https://plex.tv/api/v2/server/users/features (reused)
+Oct 05, 2025 05:26:07.193 [281473485644000] ERROR - MyPlex: Error 403 requesting JSON from: https://plex.tv/api/v2/server/users/features
+Oct 05, 2025 05:26:07.193 [281473443700960] WARN - FeatureManager: Couldn't get features. Trying again soon.
+Oct 05, 2025 05:26:07.250 [281473506615520] DEBUG - [HttpClient/HCl#d] HTTP/1.1 (0.1s) 403 response from GET https://plex.tv/api/v2/server/webhooks?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx (reused)
+Oct 05, 2025 05:26:07.306 [281473506615520] DEBUG - [HttpClient/HCl#e] HTTP/1.1 (0.2s) 200 response from GET https://plex.tv/api/v2/features?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx (reused)
+Oct 05, 2025 05:26:07.310 [281473477255392] DEBUG - [HCl#10] HTTP requesting GET https://plex.tv/api/v2/server/users/features
+Oct 05, 2025 05:26:07.327 [281473506615520] DEBUG - [HttpClient/HCl#a] HTTP/1.1 (0.3s) 404 response from GET http://127.0.0.1:44491/:/plugins/com.plexapp.system/resourceHashes
+Oct 05, 2025 05:26:07.327 [281473494032608] DEBUG - [Req#d] [com.plexapp.system] HTTP reply status 404, with 0 bytes of content.
+Oct 05, 2025 05:26:07.327 [281473515004128] DEBUG - Completed: [127.0.0.1:59120] 404 GET /:/plugins/com.plexapp.system/resourceHashes (3 live) #d GZIP 317ms 261 bytes
+Oct 05, 2025 05:26:07.343 [281473489838304] DEBUG - Request: [127.0.0.1:59132 (Loopback)] GET /:/plugins/com.plexapp.system/messaging/function/X0J1bmRsZVNlcnZpY2U6QWxsU2VydmljZXM_/Y2VyZWFsMQoxCmxpc3QKMApyMAo_/Y2VyZWFsMQoxCmRpY3QKMApyMAo_ (3 live) #14 GZIP Signed-in Token (matthewclark185)
+Oct 05, 2025 05:26:07.343 [281473489838304] DEBUG - [Req#14] [com.plexapp.system] Sending command over HTTP (GET): /:/plugins/com.plexapp.system/messaging/function/X0J1bmRsZVNlcnZpY2U6QWxsU2VydmljZXM_/Y2VyZWFsMQoxCmxpc3QKMApyMAo_/Y2VyZWFsMQoxCmRpY3QKMApyMAo_
+Oct 05, 2025 05:26:07.343 [281473489838304] DEBUG - [Req#14/HCl#11] HTTP requesting GET http://127.0.0.1:44491/:/plugins/com.plexapp.system/messaging/function/X0J1bmRsZVNlcnZpY2U6QWxsU2VydmljZXM_/Y2VyZWFsMQoxCmxpc3QKMApyMAo_/Y2VyZWFsMQoxCmRpY3QKMApyMAo_
+Oct 05, 2025 05:26:07.343 [281473494032608] DEBUG - Request: [127.0.0.1:59136 (Loopback)] GET / (4 live) #18 GZIP Signed-in Token (matthewclark185)
+Oct 05, 2025 05:26:07.344 [281473515004128] DEBUG - Completed: [127.0.0.1:59136] 200 GET / (4 live) #18 GZIP 1ms 3870 bytes
+Oct 05, 2025 05:26:07.347 [281473506615520] DEBUG - [HttpClient/HCl#11] HTTP/1.1 (0.0s) 200 response from GET http://127.0.0.1:44491/:/plugins/com.plexapp.system/messaging/function/X0J1bmRsZVNlcnZpY2U6QWxsU2VydmljZXM_/Y2VyZWFsMQoxCmxpc3QKMApyMAo_/Y2VyZWFsMQoxCmRpY3QKMApyMAo_
+Oct 05, 2025 05:26:07.347 [281473489838304] DEBUG - [Req#14] [com.plexapp.system] HTTP reply status 200, with 516 bytes of content.
+Oct 05, 2025 05:26:07.348 [281473515004128] DEBUG - Completed: [127.0.0.1:59132] 200 GET /:/plugins/com.plexapp.system/messaging/function/X0J1bmRsZVNlcnZpY2U6QWxsU2VydmljZXM_/Y2VyZWFsMQoxCmxpc3QKMApyMAo_/Y2VyZWFsMQoxCmRpY3QKMApyMAo_ (3 live) #14 GZIP 5ms 746 bytes
+Oct 05, 2025 05:26:07.408 [281473506615520] DEBUG - [HttpClient/HCl#b] HTTP/1.1 (0.4s) 422 response from POST https://plex.tv/servers.xml?auth_token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:07.408 [281473418535136] DEBUG - MyPlex: Published Mapping State response was 422
+Oct 05, 2025 05:26:07.408 [281473418535136] DEBUG - MyPlex: Got response for b348672005f10e7193922034e96859eb17a54e48 ~ registered :0
+Oct 05, 2025 05:26:07.408 [281473418535136] DEBUG - MyPlex: updating mapped state - current state: 'Unknown'
+Oct 05, 2025 05:26:07.408 [281473418535136] DEBUG - MyPlex: mapping state set to 'Mapped - Publishing'.
+Oct 05, 2025 05:26:07.408 [281473418535136] WARN - MyPlex: attempted a reachability check but we're not yet online.
+Oct 05, 2025 05:26:07.437 [281473506615520] DEBUG - [HttpClient/HCl#10] HTTP/1.1 (0.1s) 200 response from GET https://plex.tv/api/v2/server/users/features (reused)
+Oct 05, 2025 05:26:07.438 [281473515004128] DEBUG - [EventSourceClient/pubsub/pubsub.plex.tv:443] Resolving pubsub.plex.tv port 443
+Oct 05, 2025 05:26:07.439 [281473477255392] DEBUG - [HCl#12] HTTP requesting GET https://plex.tv/api/v2/user/privacy?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:07.456 [281473515004128] DEBUG - [EventSourceClient/pubsub/pubsub.plex.tv:443] Resolved pubsub.plex.tv to 45.79.197.109:443
+Oct 05, 2025 05:26:07.497 [281473519198432] DEBUG - [EventSourceClient/pubsub/pubsub.plex.tv:443] Connected in 41 ms.
+Oct 05, 2025 05:26:07.497 [281473519198432] DEBUG - [EventSourceClient/pubsub/pubsub.plex.tv:443] Wrote data, reading reply.
+Oct 05, 2025 05:26:07.559 [281473506615520] DEBUG - [HttpClient/HCl#12] HTTP/1.1 (0.1s) 200 response from GET https://plex.tv/api/v2/user/privacy?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx (reused)
+Oct 05, 2025 05:26:07.561 [281473477255392] DEBUG - [HCl#13] HTTP requesting GET https://plex.tv/api/v2/release_channels?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:07.588 [281473515004128] DEBUG - [EventSourceClient/pubsub/pubsub.plex.tv:443] Read HTTP reply header.
+Oct 05, 2025 05:26:07.588 [281473515004128] DEBUG - [EventSourceClient/pubsub/pubsub.plex.tv:443] MyPlex: We appear to have regained Internet connectivity.
+Oct 05, 2025 05:26:07.589 [281473515004128] DEBUG - [EventSourceClient/pubsub/pubsub.plex.tv:443] MyPlex: async reachability check - current mapped state: 'Mapped - Publishing'.
+Oct 05, 2025 05:26:07.589 [281473515004128] DEBUG - [EventSourceClient/pubsub/pubsub.plex.tv:443] MyPlex: Requesting reachability check.
+Oct 05, 2025 05:26:07.589 [281473515004128] DEBUG - [EventSourceClient/pubsub/pubsub.plex.tv:443/HCl#14] HTTP requesting PUT https://plex.tv/api/servers/b348672005f10e7193922034e96859eb17a54e48/connectivity?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx&asyncIdentifier=68fddc33-34ba-494e-b8b3-cd17c7b553b9
+Oct 05, 2025 05:26:07.597 [281473494032608] DEBUG - Request: [127.0.0.1:59150 (Loopback)] GET /:/plugins/com.plexapp.system/messaging/function/X0FnZW50U2VydmljZTpVcGRhdGVJbmZv/Y2VyZWFsMQoxCmxpc3QKMApyMAo_/Y2VyZWFsMQo3CmRpY3QKbGlzdApkaWN0Cmxpc3QKbGlzdApsaXN0Cmxpc3QKMgpzMjMKY29tLnBsZXhhcHAuYWdlbnRzLmltZGJzMTAKaWRlbnRpZmllcnIxCnMxMAphZ2VudF9pbmZvMQpyMgoxMApyMwpzMTEKbWVkaWFfdHlwZXNyNApzMTIKYWNjZXB0c19mcm9tbnMxNApmYWxsYmFja19hZ2VudHI1CnMxNApjb250cmlidXRlc190b3I2CnM5Cmxhbmd1YWdlc2IxczIwCnBlcnNpc3Rfc3RvcmVkX2ZpbGVzaTAKczcKdmVyc2lvbmIxczE2CnByaW1hcnlfcHJvdmlkZXJiMXM1CnByZWZzczE5ClBsZXggTW92aWUgKExlZ2FjeSlzNApuYW1lMQpzNQpNb3ZpZTEKczI5CmNvbS5wbGV4YXBwLmFnZW50cy5sb2NhbG1lZGlhMQpzMjkKY29tLnBsZXhhcHAuYWdlbnRzLnRoZW1vdmllZGIzMwpzMgplbnMyCnN2czIKZnJzMgplc3MyCm5sczIKZGVzMgppdHMyCmRhczIKYXJzMgpjYXMyCnpoczIKY3NzMgpldHMyCmZpczIKZWxzMgpoZXMyCmhpczIKaHVzMgppZHMyCmphczIKa29zMgpsdnMyCm5vczIKZmFzMgpwbHMyCnB0czIKcm9zMgpydXMyCnNrczIKdGhzMgp0cnMyCnVrczIKdmlyMAo_ (3 live) #19 GZIP Signed-in Token (matthewclark185)
+Oct 05, 2025 05:26:07.598 [281473494032608] DEBUG - [Req#19] [com.plexapp.system] Sending command over HTTP (GET): /:/plugins/com.plexapp.system/messaging/function/X0FnZW50U2VydmljZTpVcGRhdGVJbmZv/Y2VyZWFsMQoxCmxpc3QKMApyMAo_/Y2VyZWFsMQo3CmRpY3QKbGlzdApkaWN0Cmxpc3QKbGlzdApsaXN0Cmxpc3QKMgpzMjMKY29tLnBsZXhhcHAuYWdlbnRzLmltZGJzMTAKaWRlbnRpZmllcnIxCnMxMAphZ2VudF9pbmZvMQpyMgoxMApyMwpzMTEKbWVkaWFfdHlwZXNyNApzMTIKYWNjZXB0c19mcm9tbnMxNApmYWxsYmFja19hZ2VudHI1CnMxNApjb250cmlidXRlc190b3I2CnM5Cmxhbmd1YWdlc2IxczIwCnBlcnNpc3Rfc3RvcmVkX2ZpbGVzaTAKczcKdmVyc2lvbmIxczE2CnByaW1hcnlfcHJvdmlkZXJiMXM1CnByZWZzczE5ClBsZXggTW92aWUgKExlZ2FjeSlzNApuYW1lMQpzNQpNb3ZpZTEKczI5CmNvbS5wbGV4YXBwLmFnZW50cy5sb2NhbG1lZGlhMQpzMjkKY29tLnBsZXhhcHAuYWdlbnRzLnRoZW1vdmllZGIzMwpzMgplbnMyCnN2czIKZnJzMgplc3MyCm5sczIKZGVzMgppdHMyCmRhczIKYXJzMgpjYXMyCnpoczIKY3NzMgpldHMyCmZpczIKZWxzMgpoZXMyCmhpczIKaHVzMgppZHMyCmphczIKa29zMgpsdnMyCm5vczIKZmFzMgpwbHMyCnB0czIKcm9zMgpydXMyCnNrczIKdGhzMgp0cnMyCnVrczIKdmlyMAo_
+Oct 05, 2025 05:26:07.598 [281473494032608] DEBUG - [Req#19/HCl#15] HTTP requesting GET http://127.0.0.1:44491/:/plugins/com.plexapp.system/messaging/function/X0FnZW50U2VydmljZTpVcGRhdGVJbmZv/Y2VyZWFsMQoxCmxpc3QKMApyMAo_/Y2VyZWFsMQo3CmRpY3QKbGlzdApkaWN0Cmxpc3QKbGlzdApsaXN0Cmxpc3QKMgpzMjMKY29tLnBsZXhhcHAuYWdlbnRzLmltZGJzMTAKaWRlbnRpZmllcnIxCnMxMAphZ2VudF9pbmZvMQpyMgoxMApyMwpzMTEKbWVkaWFfdHlwZXNyNApzMTIKYWNjZXB0c19mcm9tbnMxNApmYWxsYmFja19hZ2VudHI1CnMxNApjb250cmlidXRlc190b3I2CnM5Cmxhbmd1YWdlc2IxczIwCnBlcnNpc3Rfc3RvcmVkX2ZpbGVzaTAKczcKdmVyc2lvbmIxczE2CnByaW1hcnlfcHJvdmlkZXJiMXM1CnByZWZzczE5ClBsZXggTW92aWUgKExlZ2FjeSlzNApuYW1lMQpzNQpNb3ZpZTEKczI5CmNvbS5wbGV4YXBwLmFnZW50cy5sb2NhbG1lZGlhMQpzMjkKY29tLnBsZXhhcHAuYWdlbnRzLnRoZW1vdmllZGIzMwpzMgplbnMyCnN2czIKZnJzMgplc3MyCm5sczIKZGVzMgppdHMyCmRhczIKYXJzMgpjYXMyCnpoczIKY3NzMgpldHMyCmZpczIKZWxzMgpoZXMyCmhpczIKaHVzMgppZHMyCmphczIKa29zMgpsdnMyCm5vczIKZmFzMgpwbHMyCnB0czIKcm9zMgpydXMyCnNrczIKdGhzMgp0cnMyCnVrczIKdmlyMAo_
+Oct 05, 2025 05:26:07.600 [281473506615520] DEBUG - [HttpClient/HCl#15] HTTP/1.1 (0.0s) 200 response from GET http://127.0.0.1:44491/:/plugins/com.plexapp.system/messaging/function/X0FnZW50U2VydmljZTpVcGRhdGVJbmZv/Y2VyZWFsMQoxCmxpc3QKMApyMAo_/Y2VyZWFsMQo3CmRpY3QKbGlzdApkaWN0Cmxpc3QKbGlzdApsaXN0Cmxpc3QKMgpzMjMKY29tLnBsZXhhcHAuYWdlbnRzLmltZGJzMTAKaWRlbnRpZmllcnIxCnMxMAphZ2VudF9pbmZvMQpyMgoxMApyMwpzMTEKbWVkaWFfdHlwZXNyNApzMTIKYWNjZXB0c19mcm9tbnMxNApmYWxsYmFja19hZ2VudHI1CnMxNApjb250cmlidXRlc190b3I2CnM5Cmxhbmd1YWdlc2IxczIwCnBlcnNpc3Rfc3RvcmVkX2ZpbGVzaTAKczcKdmVyc2lvbmIxczE2CnByaW1hcnlfcHJvdmlkZXJiMXM1CnByZWZzczE5ClBsZXggTW92aWUgKExlZ2FjeSlzNApuYW1lMQpzNQpNb3ZpZTEKczI5CmNvbS5wbGV4YXBwLmFnZW50cy5sb2NhbG1lZGlhMQpzMjkKY29tLnBsZXhhcHAuYWdlbnRzLnRoZW1vdmllZGIzMwpzMgplbnMyCnN2czIKZnJzMgplc3MyCm5sczIKZGVzMgppdHMyCmRhczIKYXJzMgpjYXMyCnpoczIKY3NzMgpldHMyCmZpczIKZWxzMgpoZXMyCmhpczIKaHVzMgppZHMyCmphczIKa29zMgpsdnMyCm5vczIKZmFzMgpwbHMyCnB0czIKcm9zMgpydXMyCnNrczIKdGhzMgp0cnMyCnVrczIKdmlyMAo_
+Oct 05, 2025 05:26:07.600 [281473494032608] DEBUG - [Req#19] [com.plexapp.system] HTTP reply status 200, with 16 bytes of content.
+Oct 05, 2025 05:26:07.601 [281473519198432] DEBUG - Completed: [127.0.0.1:59150] 200 GET /:/plugins/com.plexapp.system/messaging/function/X0FnZW50U2VydmljZTpVcGRhdGVJbmZv/Y2VyZWFsMQoxCmxpc3QKMApyMAo_/Y2VyZWFsMQo3CmRpY3QKbGlzdApkaWN0Cmxpc3QKbGlzdApsaXN0Cmxpc3QKMgpzMjMKY29tLnBsZXhhcHAuYWdlbnRzLmltZGJzMTAKaWRlbnRpZmllcnIxCnMxMAphZ2VudF9pbmZvMQpyMgoxMApyMwpzMTEKbWVkaWFfdHlwZXNyNApzMTIKYWNjZXB0c19mcm9tbnMxNApmYWxsYmFja19hZ2VudHI1CnMxNApjb250cmlidXRlc190b3I2CnM5Cmxhbmd1YWdlc2IxczIwCnBlcnNpc3Rfc3RvcmVkX2ZpbGVzaTAKczcKdmVyc2lvbmIxczE2CnByaW1hcnlfcHJvdmlkZXJiMXM1CnByZWZzczE5ClBsZXggTW92aWUgKExlZ2FjeSlzNApuYW1lMQpzNQpNb3ZpZTEKczI5CmNvbS5wbGV4YXBwLmFnZW50cy5sb2NhbG1lZGlhMQpzMjkKY29tLnBsZXhhcHAuYWdlbnRzLnRoZW1vdmllZGIzMwpzMgplbnMyCnN2czIKZnJzMgplc3MyCm5sczIKZGVzMgppdHMyCmRhczIKYXJzMgpjYXMyCnpoczIKY3NzMgpldHMyCmZpczIKZWxzMgpoZXMyCmhpczIKaHVzMgppZHMyCmphczIKa29zMgpsdnMyCm5vczIKZmFzMgpwbHMyCnB0czIKcm9zMgpydXMyCnNrczIKdGhzMgp0cnMyCnVrczIKdmlyMAo_ (3 live) #19 GZIP 3ms 415 bytes
+Oct 05, 2025 05:26:07.603 [281473384980704] DEBUG - [Req#c] Reading 148 bytes in the body, code is 200
+Oct 05, 2025 05:26:07.603 [281473384980704] DEBUG - [Req#c] [com.plexapp.agents.imdb] Plug-in running on port 43695.
+Oct 05, 2025 05:26:07.603 [281473384980704] DEBUG - [Req#c] Read configuration for [com.plexapp.agents.imdb], had 0 prefixes
+Oct 05, 2025 05:26:07.603 [281473384980704] DEBUG - [Req#c] [com.plexapp.agents.imdb] Sending command over HTTP (GET): /:/plugins/com.plexapp.agents.imdb/prefs
+Oct 05, 2025 05:26:07.603 [281473384980704] DEBUG - [Req#c/HCl#16] HTTP requesting GET http://127.0.0.1:43695/:/plugins/com.plexapp.agents.imdb/prefs
+Oct 05, 2025 05:26:07.608 [281473506615520] DEBUG - [HttpClient/HCl#16] HTTP/1.1 (0.0s) 200 response from GET http://127.0.0.1:43695/:/plugins/com.plexapp.agents.imdb/prefs
+Oct 05, 2025 05:26:07.609 [281473384980704] DEBUG - [Req#c] [com.plexapp.agents.imdb] HTTP reply status 200, with 2224 bytes of content.
+Oct 05, 2025 05:26:07.609 [281473384980704] DEBUG - Caching document http://127.0.0.1:32400/:/plugins/com.plexapp.agents.imdb/prefs as 14ec52ae096dfc35ce16ea8f5e8b00860107cdf7
+Oct 05, 2025 05:26:07.609 [281473384980704] DEBUG - IVA: Downloading trailer lists.
+Oct 05, 2025 05:26:07.675 [281473384980704] DEBUG - IVA: Downloaded 51 trailers for source 1.
+Oct 05, 2025 05:26:07.682 [281473506615520] DEBUG - [HttpClient/HCl#13] HTTP/1.1 (0.1s) 200 response from GET https://plex.tv/api/v2/release_channels?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx (reused)
+Oct 05, 2025 05:26:07.683 [281473477255392] DEBUG - CERT: secure connections newly enabled, fetching a cert.
+Oct 05, 2025 05:26:07.683 [281473477255392] DEBUG - [HCl#19] HTTP requesting GET https://plex.tv/api/v2/devices/b348672005f10e7193922034e96859eb17a54e48/certificate/subject
+Oct 05, 2025 05:26:07.700 [281473384980704] DEBUG - IVA: Downloaded 28 trailers for source 2.
+Oct 05, 2025 05:26:07.709 [281473506615520] DEBUG - [HttpClient/HCl#14] HTTP/1.1 (0.1s) 200 response from PUT https://plex.tv/api/servers/b348672005f10e7193922034e96859eb17a54e48/connectivity?X-Plex-Token=xxxxxxxxxxxxxxxxxxxx&asyncIdentifier=68fddc33-34ba-494e-b8b3-cd17c7b553b9 (reused)
+Oct 05, 2025 05:26:07.709 [281473515004128] DEBUG - [EventSourceClient/pubsub/pubsub.plex.tv:443] Successfully connected to pubsub.plex.tv.
+Oct 05, 2025 05:26:07.815 [281473506615520] DEBUG - [HttpClient/HCl#19] HTTP/1.1 (0.1s) 200 response from GET https://plex.tv/api/v2/devices/b348672005f10e7193922034e96859eb17a54e48/certificate/subject (reused)
+Oct 05, 2025 05:26:07.845 [281473477255392] DEBUG - [HCl#1a] HTTP requesting PUT https://plex.tv/api/v2/devices/b348672005f10e7193922034e96859eb17a54e48/certificate/csr?reason=new&invalidIn=0
+Oct 05, 2025 05:26:08.118 [281473506615520] DEBUG - [HttpClient/HCl#1a] HTTP/1.1 (0.3s) 204 response from PUT https://plex.tv/api/v2/devices/b348672005f10e7193922034e96859eb17a54e48/certificate/csr?reason=new&invalidIn=0 (reused)
+Oct 05, 2025 05:26:08.118 [281473477255392] DEBUG - [HCl#1b] HTTP requesting GET https://plex.tv/api/v2/devices/b348672005f10e7193922034e96859eb17a54e48/certificate/download
+Oct 05, 2025 05:26:08.119 [281473443700960] DEBUG - [JobRunner] Job running: /usr/lib/plexmediaserver/CrashUploader "--directory=/config/Library/Application Support/Plex Media Server/Crash Reports/1.42.2.10156-f737b826c" --version=1.42.2.10156-f737b826c --platform=Linux --platformVersion=6.10.14-linuxkit --serverUuid=b348672005f10e7193922034e96859eb17a54e48 --userId=mrclark0426@gmail.com --sentryUrl=https://o17675.ingest.sentry.io/api/1233455/ --sentryKey=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx --vendor=Docker --model=aarch64 "--device=Docker Container (LinuxServer.io)"
+Oct 05, 2025 05:26:08.121 [281473443700960] DEBUG - [JobRunner] Jobs: Starting child process with pid 346
+Oct 05, 2025 05:26:08.139 [281473527587040] DEBUG - Jobs: '/usr/lib/plexmediaserver/CrashUploader' exit code for process 346 is 0 (success)
+Oct 05, 2025 05:26:08.238 [281473506615520] DEBUG - [HttpClient/HCl#1b] HTTP/1.1 (0.1s) 202 response from GET https://plex.tv/api/v2/devices/b348672005f10e7193922034e96859eb17a54e48/certificate/download (reused)
+Oct 05, 2025 05:26:09.243 [281473477255392] DEBUG - [HCl#1c] HTTP requesting GET https://plex.tv/api/v2/devices/b348672005f10e7193922034e96859eb17a54e48/certificate/download
+Oct 05, 2025 05:26:09.375 [281473506615520] DEBUG - [HttpClient/HCl#1c] HTTP/1.1 (0.1s) 202 response from GET https://plex.tv/api/v2/devices/b348672005f10e7193922034e96859eb17a54e48/certificate/download (reused)
+Oct 05, 2025 05:26:10.133 [281473426923744] DEBUG - [MediaProviderManager] Refreshing media providers
+Oct 05, 2025 05:26:10.134 [281473426923744] DEBUG - [MediaProviderManager/Response::fetch/HCl#1f] HTTP requesting GET https://plex.tv/media/providers
+Oct 05, 2025 05:26:10.266 [281473506615520] DEBUG - [HttpClient/HCl#1f] HTTP/1.1 (0.1s) 200 response from GET https://plex.tv/media/providers (reused)
+Oct 05, 2025 05:26:10.266 [281473426923744] DEBUG - [MediaProviderManager] discovered cloud provider (Movies & Shows)
+Oct 05, 2025 05:26:10.266 [281473426923744] DEBUG - [MediaProviderManager] discovered cloud provider (Metadata)
+Oct 05, 2025 05:26:10.266 [281473426923744] DEBUG - [MediaProviderManager] loading cloud provider details (Metadata) (alive: 0)
+Oct 05, 2025 05:26:10.266 [281473452089568] DEBUG - [MediaProviderManager/HCl#20] HTTP requesting GET https://vod.provider.plex.tv?includePreferences=1
+Oct 05, 2025 05:26:10.335 [281473506615520] DEBUG - [HttpClient/HCl#20] HTTP/2.0 (0.1s) 200 response from GET https://vod.provider.plex.tv?includePreferences=1
+Oct 05, 2025 05:26:10.338 [281473426923744] DEBUG - [MediaProviderManager] loading cloud provider details (Movies & Shows) (alive: 1)
+Oct 05, 2025 05:26:10.339 [281473426923744] DEBUG - [MediaProviderManager] we had 0 cloud providers online, we now have 2
+Oct 05, 2025 05:26:10.339 [281473426923744] DEBUG - [MediaProviderManager] cloud provider (Metadata) is online and available
+Oct 05, 2025 05:26:10.339 [281473426923744] DEBUG - [MediaProviderManager] cloud provider (Movies & Shows) is online and available
+Oct 05, 2025 05:26:10.339 [281473426923744] DEBUG - [MediaProviderManager/MetadataAgentManager] Found media provider for agent provider 'tv.plex.agents.movie' with source URI 'provider://tv.plex.provider.metadata'
+Oct 05, 2025 05:26:10.340 [281473426923744] DEBUG - [MediaProviderManager/MetadataAgentManager] Found media provider for agent provider 'tv.plex.agents.series' with source URI 'provider://tv.plex.provider.metadata'
+Oct 05, 2025 05:26:10.341 [281473426923744] DEBUG - [MediaProviderManager/MetadataAgentManager] Found media provider for agent provider 'tv.plex.agents.music' with source URI 'provider://tv.plex.provider.metadata'
+Oct 05, 2025 05:26:10.341 [281473426923744] DEBUG - [MediaProviderManager/MetadataAgentManager] Found media provider for agent provider 'org.musicbrainz.agents.music' with source URI 'provider://tv.plex.provider.metadata'
+Oct 05, 2025 05:26:10.341 [281473426923744] DEBUG - [MediaProviderManager] Media provider refresh complete
+Oct 05, 2025 05:26:10.382 [281473477255392] DEBUG - [HCl#23] HTTP requesting GET https://plex.tv/api/v2/devices/b348672005f10e7193922034e96859eb17a54e48/certificate/download
+Oct 05, 2025 05:26:10.501 [281473506615520] DEBUG - [HttpClient/HCl#23] HTTP/1.1 (0.1s) 202 response from GET https://plex.tv/api/v2/devices/b348672005f10e7193922034e96859eb17a54e48/certificate/download (reused)
+Oct 05, 2025 05:26:10.559 [281473527587040] DEBUG - Shutting down with signal 15 (Terminated)
+Oct 05, 2025 05:26:10.559 [281473527587040] DEBUG - Ordered to stop server.
+Oct 05, 2025 05:26:10.560 [281473527587040] DEBUG - [JobRunner] Job running: /usr/lib/plexmediaserver/CrashUploader --sessionStatus=exited --sessionStart=1759641966 --sessionDuration=4 --version=1.42.2.10156-f737b826c --userId=mrclark0426@gmail.com --sentryUrl=https://o17675.ingest.sentry.io/api/1233455/ --sentryKey=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 05:26:10.561 [281473527587040] DEBUG - [JobRunner] Jobs: Starting child process with pid 375
+Oct 05, 2025 05:26:10.561 [281473618386976] DEBUG - Stopping server...
+Oct 05, 2025 05:26:10.561 [281473618386976] DEBUG - HttpServer: Stopping server.
+Oct 05, 2025 05:26:10.561 [281473384980704] DEBUG - TranscodeJobManager: [Running] onServerShutdown
+Oct 05, 2025 05:26:10.561 [281473384980704] DEBUG - TranscodeJobManager: [Running] -> [Shutdown]
+Oct 05, 2025 05:26:10.561 [281473393369312] DEBUG - MetadataItemClusterRequestHandler: a shutdown event has been received
+Oct 05, 2025 05:26:10.561 [281473618386976] DEBUG - Server stopped.
+Oct 05, 2025 05:26:10.561 [281473618386976] DEBUG - NetworkService: Stopping advertisement.
+Oct 05, 2025 05:26:10.561 [281473618386976] DEBUG - Killing plug-ins.
+Oct 05, 2025 05:26:10.571 [281473618386976] DEBUG - [com.plexapp.agents.imdb] Killing.
+Oct 05, 2025 05:26:10.573 [281473527587040] WARN - JobManager: Could not find job for handle 302
+Oct 05, 2025 05:26:10.574 [281473618386976] DEBUG - [com.plexapp.system] Killing.
+Oct 05, 2025 05:26:10.576 [281473527587040] WARN - JobManager: Could not find job for handle 221
+Oct 05, 2025 05:26:10.577 [281473618386976] DEBUG - ChildProcessMonitor: Waiting for Plex Tuner Service to exit.
+Oct 05, 2025 05:26:10.577 [281473618386976] DEBUG - [JobRunner] Signalling job ID 274 with 2
+Oct 05, 2025 05:26:10.612 [281473527587040] DEBUG - Jobs: '/usr/lib/plexmediaserver/Plex Tuner Service' exit code for process 274 is 0 (success)
+Oct 05, 2025 05:26:10.612 [281473460478176] DEBUG - [ChildProcessMonitor] Plex Tuner Service exited.
+Oct 05, 2025 05:26:10.612 [281473618386976] DEBUG - Database: Shutting down.
+Oct 05, 2025 05:26:10.619 [281473618386976] DEBUG - Database: Shutting down.

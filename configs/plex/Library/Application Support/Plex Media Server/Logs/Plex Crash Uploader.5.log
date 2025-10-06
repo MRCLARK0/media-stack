@@ -1,0 +1,4 @@
+Oct 05, 2025 01:19:04.242 [281473419832016] INFO - Crash Uploader - Platform: Linux ServerUUID: b348672005f10e7193922034e96859eb17a54e48 UserId: NOUSERID Version: 1.42.2.10156-f737b826c
+Oct 05, 2025 01:19:04.242 [281473419832016] INFO - Pre-processed minidump directory: /config/Library/Application Support/Plex Media Server/Crash Reports/1.42.2.10156-f737b826c
+Oct 05, 2025 01:19:04.242 [281473419832016] INFO - Post-processed minidump directory: /run/plex-temp
+Oct 05, 2025 01:19:04.244 [281473433987216] INFO - Crash Uploader - Processing Complete.

@@ -1,0 +1,7 @@
+Oct 05, 2025 18:49:39.990 [281473663925752] INFO - Plex Media Scanner v1.42.2.10156-f737b826c - Docker Docker Container (LinuxServer.io) aarch64 - build: linux-aarch64 - GMT -04:00
+Oct 05, 2025 18:49:39.990 [281473663925752] INFO - Linux version: 6.10.14-linuxkit, language: en-US
+Oct 05, 2025 18:49:39.990 [281473663925752] INFO - Processor: 10-core Apple Swift
+Oct 05, 2025 18:49:39.990 [281473663925752] INFO - /usr/lib/plexmediaserver/Plex Media Scanner --match --type 2 --log-file-suffix  Matcher --item 1 --content-type=application/json
+Oct 05, 2025 18:49:39.990 [281473707339832] DEBUG - Opening 20 database sessions to library (com.plexapp.plugins.library), SQLite 3.39.4, threadsafe=1
+Oct 05, 2025 18:49:39.992 [281473707339832] INFO - SQLITE3:0xffffb455e0e8, 283, recovered 677 frames from WAL file /config/Library/Application Support/Plex Media Server/Plug-in Support/Databases/com.plexapp.plugins.library.db-wal
+Oct 05, 2025 18:49:40.030 [281473707339832] DEBUG - Matcher: found 0 auxiliary files for Lost Girl

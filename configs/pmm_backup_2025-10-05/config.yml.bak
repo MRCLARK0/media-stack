@@ -1,0 +1,23 @@
+libraries:
+  Movies:
+    radarr:
+      url: http://radarr:7878
+      token: cc25bfeaeb824b8fa639ccbf8fb71b49
+      root_folder_path: /media/Movies
+
+  TV:
+    sonarr:
+      url: http://sonarr:8989
+      token: 220c92f7fac4416d9e2aaf22472fdf6f
+      root_folder_path: /media/TV
+
+settings:
+  cache: true
+  run_order:
+    - imdb
+    - plex
+
+imdb:
+  lists:
+    - https://www.imdb.com/list/ls4108875682
+

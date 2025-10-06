@@ -1,0 +1,445 @@
+(N) 2025-10-01T22:44:53 - qBittorrent v5.1.2 started. Process ID: 151
+(N) 2025-10-01T22:44:53 - Using config directory: /config/qBittorrent
+(N) 2025-10-01T22:44:53 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2025-10-01T22:44:53 - Peer ID: "-qB5120-"
+(I) 2025-10-01T22:44:53 - HTTP User-Agent: "qBittorrent/5.1.2"
+(I) 2025-10-01T22:44:53 - Distributed Hash Table (DHT) support: ON
+(I) 2025-10-01T22:44:53 - Local Peer Discovery support: ON
+(I) 2025-10-01T22:44:53 - Peer Exchange (PeX) support: ON
+(I) 2025-10-01T22:44:53 - Anonymous mode: OFF
+(I) 2025-10-01T22:44:53 - Encryption support: ON
+(I) 2025-10-01T22:44:53 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2025-10-01T22:44:53 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2025-10-01T22:44:53 - Successfully listening on IP. IP: "172.18.0.2". Port: "TCP/6881"
+(I) 2025-10-01T22:44:53 - Successfully listening on IP. IP: "172.18.0.2". Port: "UTP/6881"
+(I) 2025-10-01T22:44:53 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2025-10-01T22:44:53 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(W) 2025-10-01T22:44:53 - Couldn't load IP geolocation database. Reason: No such file or directory
+(N) 2025-10-01T22:44:53 - Using built-in WebUI.
+(W) 2025-10-01T22:44:53 - Couldn't load WebUI translation for selected locale (C).
+(N) 2025-10-01T22:44:53 - WebUI: Now listening on IP: *, port: 8080
+(I) 2025-10-01T22:44:53 - Detected external IP. IP: "66.57.219.22"
+(I) 2025-10-01T22:44:53 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Sep 30 21:26:02 2025.
+(I) 2025-10-01T22:44:53 - Successfully updated IP geolocation database.
+(W) 2025-10-01T22:51:31 - WebAPI login failure. Reason: invalid credentials, attempt count: 1, IP: ::ffff:172.18.0.1, username: admin
+(W) 2025-10-01T22:51:39 - WebAPI login failure. Reason: invalid credentials, attempt count: 2, IP: ::ffff:172.18.0.1, username: admin
+(N) 2025-10-01T22:51:59 - WebAPI login success. IP: ::ffff:172.18.0.1
+(N) 2025-10-01T22:52:40 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2025-10-01T23:00:45 - WebAPI login success. IP: ::ffff:172.18.0.1
+(N) 2025-10-01T23:47:28 - WebAPI login success. IP: ::ffff:172.18.0.1
+(N) 2025-10-01T23:49:29 - qBittorrent termination initiated
+(N) 2025-10-01T23:49:29 - Saving resume data completed.
+(N) 2025-10-01T23:49:29 - BitTorrent session successfully finished.
+(N) 2025-10-01T23:49:29 - qBittorrent is now ready to exit
+(N) 2025-10-01T23:49:47 - qBittorrent v5.1.2 started. Process ID: 147
+(N) 2025-10-01T23:49:47 - Using config directory: /config/qBittorrent
+(N) 2025-10-01T23:49:47 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2025-10-01T23:49:47 - Peer ID: "-qB5120-"
+(I) 2025-10-01T23:49:47 - HTTP User-Agent: "qBittorrent/5.1.2"
+(I) 2025-10-01T23:49:47 - Distributed Hash Table (DHT) support: ON
+(I) 2025-10-01T23:49:47 - Local Peer Discovery support: ON
+(I) 2025-10-01T23:49:47 - Peer Exchange (PeX) support: ON
+(I) 2025-10-01T23:49:47 - Anonymous mode: OFF
+(I) 2025-10-01T23:49:47 - Encryption support: ON
+(I) 2025-10-01T23:49:47 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2025-10-01T23:49:47 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2025-10-01T23:49:47 - Successfully listening on IP. IP: "172.18.0.3". Port: "TCP/6881"
+(I) 2025-10-01T23:49:47 - Successfully listening on IP. IP: "172.18.0.3". Port: "UTP/6881"
+(I) 2025-10-01T23:49:47 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2025-10-01T23:49:47 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2025-10-01T23:49:47 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Sep 30 21:26:02 2025.
+(N) 2025-10-01T23:49:47 - Using built-in WebUI.
+(N) 2025-10-01T23:49:47 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2025-10-01T23:49:47 - WebUI: Now listening on IP: *, port: 8080
+(I) 2025-10-01T23:49:47 - Detected external IP. IP: "66.57.219.22"
+(N) 2025-10-01T23:49:50 - WebAPI login success. IP: ::ffff:172.67.75.166
+(N) 2025-10-02T00:02:13 - qBittorrent termination initiated
+(N) 2025-10-02T00:02:13 - Saving resume data completed.
+(N) 2025-10-02T00:02:13 - BitTorrent session successfully finished.
+(N) 2025-10-02T00:02:13 - qBittorrent is now ready to exit
+(N) 2025-10-02T00:03:12 - qBittorrent v5.1.2 started. Process ID: 149
+(N) 2025-10-02T00:03:12 - Using config directory: /config/qBittorrent
+(N) 2025-10-02T00:03:12 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2025-10-02T00:03:12 - Peer ID: "-qB5120-"
+(I) 2025-10-02T00:03:12 - HTTP User-Agent: "qBittorrent/5.1.2"
+(I) 2025-10-02T00:03:12 - Distributed Hash Table (DHT) support: ON
+(I) 2025-10-02T00:03:12 - Local Peer Discovery support: ON
+(I) 2025-10-02T00:03:12 - Peer Exchange (PeX) support: ON
+(I) 2025-10-02T00:03:12 - Anonymous mode: OFF
+(I) 2025-10-02T00:03:12 - Encryption support: ON
+(I) 2025-10-02T00:03:12 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2025-10-02T00:03:12 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2025-10-02T00:03:12 - Successfully listening on IP. IP: "172.18.0.4". Port: "TCP/6881"
+(I) 2025-10-02T00:03:12 - Successfully listening on IP. IP: "172.18.0.4". Port: "UTP/6881"
+(I) 2025-10-02T00:03:12 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2025-10-02T00:03:12 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2025-10-02T00:03:12 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Sep 30 21:26:02 2025.
+(N) 2025-10-02T00:03:12 - Using built-in WebUI.
+(N) 2025-10-02T00:03:12 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2025-10-02T00:03:12 - WebUI: Now listening on IP: *, port: 8080
+(I) 2025-10-02T00:03:12 - Detected external IP. IP: "66.57.219.22"
+(N) 2025-10-02T00:03:15 - WebAPI login success. IP: ::ffff:172.67.75.166
+(N) 2025-10-02T00:23:22 - WebAPI login success. IP: ::ffff:172.67.75.166
+(N) 2025-10-02T00:26:02 - qBittorrent termination initiated
+(N) 2025-10-02T00:26:02 - Saving resume data completed.
+(N) 2025-10-02T00:26:02 - BitTorrent session successfully finished.
+(N) 2025-10-02T00:26:02 - qBittorrent is now ready to exit
+(N) 2025-10-02T00:26:06 - qBittorrent v5.1.2 started. Process ID: 147
+(N) 2025-10-02T00:26:06 - Using config directory: /config/qBittorrent
+(N) 2025-10-02T00:26:06 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2025-10-02T00:26:06 - Peer ID: "-qB5120-"
+(I) 2025-10-02T00:26:06 - HTTP User-Agent: "qBittorrent/5.1.2"
+(I) 2025-10-02T00:26:06 - Distributed Hash Table (DHT) support: ON
+(I) 2025-10-02T00:26:06 - Local Peer Discovery support: ON
+(I) 2025-10-02T00:26:06 - Peer Exchange (PeX) support: ON
+(I) 2025-10-02T00:26:06 - Anonymous mode: OFF
+(I) 2025-10-02T00:26:06 - Encryption support: ON
+(I) 2025-10-02T00:26:06 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2025-10-02T00:26:06 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2025-10-02T00:26:06 - Successfully listening on IP. IP: "172.18.0.4". Port: "TCP/6881"
+(I) 2025-10-02T00:26:06 - Successfully listening on IP. IP: "172.18.0.4". Port: "UTP/6881"
+(I) 2025-10-02T00:26:06 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2025-10-02T00:26:06 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2025-10-02T00:26:06 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Sep 30 21:26:02 2025.
+(N) 2025-10-02T00:26:06 - Using built-in WebUI.
+(N) 2025-10-02T00:26:06 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2025-10-02T00:26:06 - WebUI: Now listening on IP: *, port: 8080
+(I) 2025-10-02T00:26:06 - Detected external IP. IP: "66.57.219.22"
+(N) 2025-10-02T00:26:11 - WebAPI login success. IP: ::ffff:172.58.135.240
+(N) 2025-10-02T00:26:15 - WebAPI login success. IP: ::ffff:172.58.135.240
+(N) 2025-10-02T00:29:32 - qBittorrent termination initiated
+(N) 2025-10-02T00:29:33 - Saving resume data completed.
+(N) 2025-10-02T00:29:33 - BitTorrent session successfully finished.
+(N) 2025-10-02T00:29:33 - qBittorrent is now ready to exit
+(N) 2025-10-02T00:29:46 - qBittorrent v5.1.2 started. Process ID: 149
+(N) 2025-10-02T00:29:46 - Using config directory: /config/qBittorrent
+(N) 2025-10-02T00:29:46 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2025-10-02T00:29:46 - Peer ID: "-qB5120-"
+(I) 2025-10-02T00:29:46 - HTTP User-Agent: "qBittorrent/5.1.2"
+(I) 2025-10-02T00:29:46 - Distributed Hash Table (DHT) support: ON
+(I) 2025-10-02T00:29:46 - Local Peer Discovery support: ON
+(I) 2025-10-02T00:29:46 - Peer Exchange (PeX) support: ON
+(I) 2025-10-02T00:29:46 - Anonymous mode: OFF
+(I) 2025-10-02T00:29:46 - Encryption support: ON
+(I) 2025-10-02T00:29:46 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2025-10-02T00:29:46 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2025-10-02T00:29:46 - Successfully listening on IP. IP: "172.18.0.4". Port: "TCP/6881"
+(I) 2025-10-02T00:29:46 - Successfully listening on IP. IP: "172.18.0.4". Port: "UTP/6881"
+(I) 2025-10-02T00:29:46 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2025-10-02T00:29:46 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2025-10-02T00:29:46 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Sep 30 21:26:02 2025.
+(N) 2025-10-02T00:29:46 - Using built-in WebUI.
+(N) 2025-10-02T00:29:46 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2025-10-02T00:29:46 - WebUI: Now listening on IP: *, port: 8080
+(I) 2025-10-02T00:29:46 - Detected external IP. IP: "66.57.219.22"
+(N) 2025-10-02T00:29:48 - WebAPI login success. IP: ::ffff:172.58.135.240
+(N) 2025-10-02T00:39:51 - qBittorrent termination initiated
+(N) 2025-10-02T00:39:52 - Saving resume data completed.
+(N) 2025-10-02T00:39:52 - BitTorrent session successfully finished.
+(N) 2025-10-02T00:39:52 - qBittorrent is now ready to exit
+(N) 2025-10-02T00:40:00 - qBittorrent v5.1.2 started. Process ID: 148
+(N) 2025-10-02T00:40:00 - Using config directory: /config/qBittorrent
+(N) 2025-10-02T00:40:00 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2025-10-02T00:40:00 - Peer ID: "-qB5120-"
+(I) 2025-10-02T00:40:00 - HTTP User-Agent: "qBittorrent/5.1.2"
+(I) 2025-10-02T00:40:00 - Distributed Hash Table (DHT) support: ON
+(I) 2025-10-02T00:40:00 - Local Peer Discovery support: ON
+(I) 2025-10-02T00:40:00 - Peer Exchange (PeX) support: ON
+(I) 2025-10-02T00:40:00 - Anonymous mode: OFF
+(I) 2025-10-02T00:40:00 - Encryption support: ON
+(I) 2025-10-02T00:40:00 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2025-10-02T00:40:00 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2025-10-02T00:40:00 - Successfully listening on IP. IP: "172.18.0.6". Port: "TCP/6881"
+(I) 2025-10-02T00:40:00 - Successfully listening on IP. IP: "172.18.0.6". Port: "UTP/6881"
+(I) 2025-10-02T00:40:00 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2025-10-02T00:40:00 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2025-10-02T00:40:00 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Sep 30 21:26:02 2025.
+(N) 2025-10-02T00:40:00 - Using built-in WebUI.
+(N) 2025-10-02T00:40:00 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2025-10-02T00:40:00 - WebUI: Now listening on IP: *, port: 8080
+(I) 2025-10-02T00:40:00 - Detected external IP. IP: "66.57.219.22"
+(N) 2025-10-02T00:40:02 - WebAPI login success. IP: ::ffff:172.58.135.240
+(N) 2025-10-02T09:16:26 - qBittorrent v5.1.2 started. Process ID: 149
+(N) 2025-10-02T09:16:26 - Using config directory: /config/qBittorrent
+(N) 2025-10-02T09:16:26 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2025-10-02T09:16:26 - Peer ID: "-qB5120-"
+(I) 2025-10-02T09:16:26 - HTTP User-Agent: "qBittorrent/5.1.2"
+(I) 2025-10-02T09:16:26 - Distributed Hash Table (DHT) support: ON
+(I) 2025-10-02T09:16:26 - Local Peer Discovery support: ON
+(I) 2025-10-02T09:16:26 - Peer Exchange (PeX) support: ON
+(I) 2025-10-02T09:16:26 - Anonymous mode: OFF
+(I) 2025-10-02T09:16:26 - Encryption support: ON
+(I) 2025-10-02T09:16:26 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2025-10-02T09:16:26 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2025-10-02T09:16:26 - Successfully listening on IP. IP: "172.18.0.5". Port: "TCP/6881"
+(I) 2025-10-02T09:16:26 - Successfully listening on IP. IP: "172.18.0.5". Port: "UTP/6881"
+(I) 2025-10-02T09:16:26 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2025-10-02T09:16:26 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2025-10-02T09:16:26 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Sep 30 21:26:02 2025.
+(N) 2025-10-02T09:16:26 - Using built-in WebUI.
+(N) 2025-10-02T09:16:26 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2025-10-02T09:16:26 - WebUI: Now listening on IP: *, port: 8080
+(I) 2025-10-02T09:16:26 - Detected external IP. IP: "66.57.219.22"
+(N) 2025-10-02T09:16:29 - WebAPI login success. IP: ::ffff:172.58.135.240
+(N) 2025-10-02T10:11:06 - qBittorrent termination initiated
+(N) 2025-10-02T10:11:07 - Saving resume data completed.
+(N) 2025-10-02T10:11:07 - BitTorrent session successfully finished.
+(N) 2025-10-02T10:11:07 - qBittorrent is now ready to exit
+(N) 2025-10-02T10:11:18 - qBittorrent v5.1.2 started. Process ID: 146
+(N) 2025-10-02T10:11:18 - Using config directory: /config/qBittorrent
+(N) 2025-10-02T10:11:18 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2025-10-02T10:11:18 - Peer ID: "-qB5120-"
+(I) 2025-10-02T10:11:18 - HTTP User-Agent: "qBittorrent/5.1.2"
+(I) 2025-10-02T10:11:18 - Distributed Hash Table (DHT) support: ON
+(I) 2025-10-02T10:11:18 - Local Peer Discovery support: ON
+(I) 2025-10-02T10:11:18 - Peer Exchange (PeX) support: ON
+(I) 2025-10-02T10:11:18 - Anonymous mode: OFF
+(I) 2025-10-02T10:11:18 - Encryption support: ON
+(I) 2025-10-02T10:11:18 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2025-10-02T10:11:18 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2025-10-02T10:11:18 - Successfully listening on IP. IP: "172.18.0.4". Port: "TCP/6881"
+(I) 2025-10-02T10:11:18 - Successfully listening on IP. IP: "172.18.0.4". Port: "UTP/6881"
+(I) 2025-10-02T10:11:18 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2025-10-02T10:11:18 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2025-10-02T10:11:18 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Sep 30 21:26:02 2025.
+(N) 2025-10-02T10:11:18 - Using built-in WebUI.
+(N) 2025-10-02T10:11:18 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2025-10-02T10:11:18 - WebUI: Now listening on IP: *, port: 8080
+(I) 2025-10-02T10:11:18 - Detected external IP. IP: "66.57.219.22"
+(N) 2025-10-02T10:11:21 - WebAPI login success. IP: ::ffff:172.58.135.240
+(N) 2025-10-02T10:17:39 - qBittorrent v5.1.2 started. Process ID: 149
+(N) 2025-10-02T10:17:39 - Using config directory: /config/qBittorrent
+(N) 2025-10-02T10:17:39 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2025-10-02T10:17:39 - Peer ID: "-qB5120-"
+(I) 2025-10-02T10:17:39 - HTTP User-Agent: "qBittorrent/5.1.2"
+(I) 2025-10-02T10:17:39 - Distributed Hash Table (DHT) support: ON
+(I) 2025-10-02T10:17:39 - Local Peer Discovery support: ON
+(I) 2025-10-02T10:17:39 - Peer Exchange (PeX) support: ON
+(I) 2025-10-02T10:17:39 - Anonymous mode: OFF
+(I) 2025-10-02T10:17:39 - Encryption support: ON
+(I) 2025-10-02T10:17:39 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2025-10-02T10:17:39 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2025-10-02T10:17:39 - Successfully listening on IP. IP: "172.18.0.5". Port: "TCP/6881"
+(I) 2025-10-02T10:17:39 - Successfully listening on IP. IP: "172.18.0.5". Port: "UTP/6881"
+(I) 2025-10-02T10:17:39 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2025-10-02T10:17:39 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2025-10-02T10:17:40 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Sep 30 21:26:02 2025.
+(N) 2025-10-02T10:17:40 - Using built-in WebUI.
+(N) 2025-10-02T10:17:40 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2025-10-02T10:17:40 - WebUI: Now listening on IP: *, port: 8080
+(I) 2025-10-02T10:17:40 - Detected external IP. IP: "66.57.219.22"
+(N) 2025-10-02T10:17:41 - WebAPI login success. IP: ::ffff:172.58.135.240
+(N) 2025-10-02T11:04:25 - qBittorrent termination initiated
+(N) 2025-10-02T11:04:25 - Saving resume data completed.
+(N) 2025-10-02T11:04:25 - BitTorrent session successfully finished.
+(N) 2025-10-02T11:04:26 - qBittorrent is now ready to exit
+(N) 2025-10-02T11:04:38 - qBittorrent v5.1.2 started. Process ID: 148
+(N) 2025-10-02T11:04:38 - Using config directory: /config/qBittorrent
+(N) 2025-10-02T11:04:38 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2025-10-02T11:04:38 - Peer ID: "-qB5120-"
+(I) 2025-10-02T11:04:38 - HTTP User-Agent: "qBittorrent/5.1.2"
+(I) 2025-10-02T11:04:38 - Distributed Hash Table (DHT) support: ON
+(I) 2025-10-02T11:04:38 - Local Peer Discovery support: ON
+(I) 2025-10-02T11:04:38 - Peer Exchange (PeX) support: ON
+(I) 2025-10-02T11:04:38 - Anonymous mode: OFF
+(I) 2025-10-02T11:04:38 - Encryption support: ON
+(I) 2025-10-02T11:04:38 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2025-10-02T11:04:38 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2025-10-02T11:04:38 - Successfully listening on IP. IP: "172.18.0.4". Port: "TCP/6881"
+(I) 2025-10-02T11:04:38 - Successfully listening on IP. IP: "172.18.0.4". Port: "UTP/6881"
+(I) 2025-10-02T11:04:38 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-02T11:04:38 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-02T11:04:38 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2025-10-02T11:04:38 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2025-10-02T11:04:39 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Sep 30 21:26:02 2025.
+(N) 2025-10-02T11:04:39 - Using built-in WebUI.
+(N) 2025-10-02T11:04:39 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2025-10-02T11:04:39 - WebUI: Now listening on IP: *, port: 8080
+(N) 2025-10-02T11:04:40 - WebAPI login success. IP: ::ffff:172.58.135.240
+(W) 2025-10-02T11:04:44 - Couldn't download IP geolocation database file. Reason: The remote host name was not found (invalid hostname)
+(I) 2025-10-02T11:04:44 - Detected external IP. IP: "163.5.171.15"
+(N) 2025-10-02T11:07:02 - WebAPI login success. IP: ::ffff:172.58.135.240
+(N) 2025-10-02T11:11:33 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2025-10-02T11:12:05 - WebAPI login success. IP: ::ffff:172.18.0.5
+(N) 2025-10-02T11:12:16 - qBittorrent termination initiated
+(N) 2025-10-02T11:12:16 - Saving resume data completed.
+(N) 2025-10-02T11:12:16 - BitTorrent session successfully finished.
+(N) 2025-10-02T11:12:16 - qBittorrent is now ready to exit
+(N) 2025-10-02T11:12:25 - qBittorrent v5.1.2 started. Process ID: 148
+(N) 2025-10-02T11:12:25 - Using config directory: /config/qBittorrent
+(N) 2025-10-02T11:12:25 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2025-10-02T11:12:25 - Peer ID: "-qB5120-"
+(I) 2025-10-02T11:12:25 - HTTP User-Agent: "qBittorrent/5.1.2"
+(I) 2025-10-02T11:12:25 - Distributed Hash Table (DHT) support: ON
+(I) 2025-10-02T11:12:25 - Local Peer Discovery support: ON
+(I) 2025-10-02T11:12:25 - Peer Exchange (PeX) support: ON
+(I) 2025-10-02T11:12:25 - Anonymous mode: OFF
+(I) 2025-10-02T11:12:25 - Encryption support: ON
+(I) 2025-10-02T11:12:25 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2025-10-02T11:12:25 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2025-10-02T11:12:25 - Successfully listening on IP. IP: "172.18.0.3". Port: "TCP/6881"
+(I) 2025-10-02T11:12:25 - Successfully listening on IP. IP: "172.18.0.3". Port: "UTP/6881"
+(I) 2025-10-02T11:12:25 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-02T11:12:25 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-02T11:12:25 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2025-10-02T11:12:25 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(I) 2025-10-02T11:12:25 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Sep 30 21:26:02 2025.
+(N) 2025-10-02T11:12:25 - Using built-in WebUI.
+(N) 2025-10-02T11:12:25 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2025-10-02T11:12:25 - WebUI: Now listening on IP: *, port: 8080
+(N) 2025-10-02T11:12:27 - WebAPI login success. IP: ::ffff:172.18.0.8
+(N) 2025-10-02T11:12:28 - WebAPI login success. IP: ::ffff:172.18.0.6
+(W) 2025-10-02T11:12:30 - Couldn't download IP geolocation database file. Reason: The remote host name was not found (invalid hostname)
+(I) 2025-10-02T11:12:30 - Detected external IP. IP: "149.22.84.118"
+(N) 2025-10-02T11:14:11 - WebAPI login success. IP: ::ffff:172.58.135.240
+(N) 2025-10-02T11:15:10 - WebAPI login success. IP: ::ffff:172.58.135.240
+(N) 2025-10-02T11:15:24 - WebAPI login success. IP: ::ffff:172.58.135.240
+(N) 2025-10-02T11:16:17 - Added new torrent. Torrent: "The Batman 2022 1080p BluRay REMUX AVC DTS HD MA TrueHD 7 1 Atmos FGT"
+(N) 2025-10-02T11:45:10 - qBittorrent termination initiated
+(N) 2025-10-02T11:45:11 - Saving resume data completed.
+(N) 2025-10-02T11:45:12 - BitTorrent session successfully finished.
+(N) 2025-10-02T11:45:12 - qBittorrent is now ready to exit
+(N) 2025-10-02T11:47:11 - qBittorrent v5.1.2 started. Process ID: 149
+(N) 2025-10-02T11:47:11 - Using config directory: /config/qBittorrent
+(N) 2025-10-02T11:47:11 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2025-10-02T11:47:11 - Peer ID: "-qB5120-"
+(I) 2025-10-02T11:47:11 - HTTP User-Agent: "qBittorrent/5.1.2"
+(I) 2025-10-02T11:47:11 - Distributed Hash Table (DHT) support: ON
+(I) 2025-10-02T11:47:11 - Local Peer Discovery support: ON
+(I) 2025-10-02T11:47:11 - Peer Exchange (PeX) support: ON
+(I) 2025-10-02T11:47:11 - Anonymous mode: OFF
+(I) 2025-10-02T11:47:11 - Encryption support: ON
+(I) 2025-10-02T11:47:11 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2025-10-02T11:47:11 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2025-10-02T11:47:11 - Successfully listening on IP. IP: "172.18.0.6". Port: "TCP/6881"
+(I) 2025-10-02T11:47:11 - Successfully listening on IP. IP: "172.18.0.6". Port: "UTP/6881"
+(I) 2025-10-02T11:47:11 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-02T11:47:11 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-02T11:47:11 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2025-10-02T11:47:11 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(N) 2025-10-02T11:47:11 - Restored torrent. Torrent: "The Batman 2022 1080p BluRay REMUX AVC DTS HD MA TrueHD 7 1 Atmos FGT"
+(I) 2025-10-02T11:47:11 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Sep 30 21:26:02 2025.
+(N) 2025-10-02T11:47:11 - Using built-in WebUI.
+(N) 2025-10-02T11:47:11 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2025-10-02T11:47:11 - WebUI: Now listening on IP: *, port: 8080
+(N) 2025-10-02T11:47:13 - WebAPI login success. IP: ::ffff:172.58.135.240
+(N) 2025-10-02T11:47:14 - WebAPI login success. IP: ::ffff:172.58.135.240
+(I) 2025-10-02T11:47:15 - Detected external IP. IP: "89.45.4.10"
+(W) 2025-10-02T11:47:16 - Couldn't download IP geolocation database file. Reason: The remote host name was not found (invalid hostname)
+(N) 2025-10-02T11:48:54 - WebAPI login success. IP: ::ffff:172.58.135.240
+(N) 2025-10-02T20:30:20 - Torrent download finished. Torrent: "The Batman 2022 1080p BluRay REMUX AVC DTS HD MA TrueHD 7 1 Atmos FGT"
+(N) 2025-10-05T01:04:20 - qBittorrent v5.1.2 started. Process ID: 150
+(N) 2025-10-05T01:04:20 - Using config directory: /config/qBittorrent
+(N) 2025-10-05T01:04:20 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2025-10-05T01:04:20 - Peer ID: "-qB5120-"
+(I) 2025-10-05T01:04:20 - HTTP User-Agent: "qBittorrent/5.1.2"
+(I) 2025-10-05T01:04:20 - Distributed Hash Table (DHT) support: ON
+(I) 2025-10-05T01:04:20 - Local Peer Discovery support: ON
+(I) 2025-10-05T01:04:20 - Peer Exchange (PeX) support: ON
+(I) 2025-10-05T01:04:20 - Anonymous mode: OFF
+(I) 2025-10-05T01:04:20 - Encryption support: ON
+(I) 2025-10-05T01:04:20 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2025-10-05T01:04:20 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2025-10-05T01:04:20 - Successfully listening on IP. IP: "172.18.0.2". Port: "TCP/6881"
+(I) 2025-10-05T01:04:20 - Successfully listening on IP. IP: "172.18.0.2". Port: "UTP/6881"
+(I) 2025-10-05T01:04:20 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-05T01:04:20 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-05T01:04:20 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2025-10-05T01:04:20 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(N) 2025-10-05T01:04:20 - Restored torrent. Torrent: "The Batman 2022 1080p BluRay REMUX AVC DTS HD MA TrueHD 7 1 Atmos FGT"
+(I) 2025-10-05T01:04:20 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Sep 30 21:26:02 2025.
+(N) 2025-10-05T01:04:20 - Using built-in WebUI.
+(N) 2025-10-05T01:04:20 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2025-10-05T01:04:20 - WebUI: Now listening on IP: *, port: 8080
+(W) 2025-10-05T01:04:20 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Batman 2022 1080p BluRay REMUX AVC DTS HD MA TrueHD 7 1 Atmos FGT". Reason: "The.Batman.2022.1080p.BluRay.REMUX.AVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT fast resume rejected. file_stat(/downloads/completed/The.Batman.2022.1080p.BluRay.REMUX.AVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT/RARBG.txt): mismatching file size"
+(I) 2025-10-05T01:04:23 - Detected external IP. IP: "149.22.88.39"
+(N) 2025-10-05T01:04:32 - WebAPI login success. IP: ::ffff:172.67.70.98
+(N) 2025-10-05T01:05:30 - WebAPI login success. IP: ::ffff:172.67.70.98
+(N) 2025-10-05T01:07:14 - WebAPI login success. IP: ::ffff:172.67.70.98
+(N) 2025-10-05T02:14:51 - qBittorrent termination initiated
+(N) 2025-10-05T02:14:51 - Saving resume data completed.
+(N) 2025-10-05T02:14:51 - BitTorrent session successfully finished.
+(N) 2025-10-05T02:14:51 - qBittorrent is now ready to exit
+(N) 2025-10-05T02:14:59 - qBittorrent v5.1.2 started. Process ID: 148
+(N) 2025-10-05T02:14:59 - Using config directory: /config/qBittorrent
+(N) 2025-10-05T02:14:59 - Trying to listen on the following list of IP addresses: "0.0.0.0:6881,[::]:6881"
+(I) 2025-10-05T02:14:59 - Peer ID: "-qB5120-"
+(I) 2025-10-05T02:14:59 - HTTP User-Agent: "qBittorrent/5.1.2"
+(I) 2025-10-05T02:14:59 - Distributed Hash Table (DHT) support: ON
+(I) 2025-10-05T02:14:59 - Local Peer Discovery support: ON
+(I) 2025-10-05T02:14:59 - Peer Exchange (PeX) support: ON
+(I) 2025-10-05T02:14:59 - Anonymous mode: OFF
+(I) 2025-10-05T02:14:59 - Encryption support: ON
+(I) 2025-10-05T02:14:59 - Successfully listening on IP. IP: "127.0.0.1". Port: "TCP/6881"
+(I) 2025-10-05T02:14:59 - Successfully listening on IP. IP: "127.0.0.1". Port: "UTP/6881"
+(I) 2025-10-05T02:14:59 - Successfully listening on IP. IP: "172.18.0.4". Port: "TCP/6881"
+(I) 2025-10-05T02:14:59 - Successfully listening on IP. IP: "172.18.0.4". Port: "UTP/6881"
+(I) 2025-10-05T02:14:59 - Successfully listening on IP. IP: "::1". Port: "TCP/6881"
+(I) 2025-10-05T02:14:59 - Successfully listening on IP. IP: "::1". Port: "UTP/6881"
+(N) 2025-10-05T02:14:59 - Restored torrent. Torrent: "The Batman 2022 1080p BluRay REMUX AVC DTS HD MA TrueHD 7 1 Atmos FGT"
+(W) 2025-10-05T02:14:59 - Failed to restore torrent. Files were probably moved or storage isn't accessible. Torrent: "The Batman 2022 1080p BluRay REMUX AVC DTS HD MA TrueHD 7 1 Atmos FGT". Reason: "The.Batman.2022.1080p.BluRay.REMUX.AVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT fast resume rejected. file_stat(/downloads/completed/The.Batman.2022.1080p.BluRay.REMUX.AVC.DTS-HD.MA.TrueHD.7.1.Atmos-FGT/RARBG.txt): mismatching file size"
+(I) 2025-10-05T02:14:59 - IP geolocation database loaded. Type: DBIP-Country-Lite. Build time: Tue Sep 30 21:26:02 2025.
+(N) 2025-10-05T02:14:59 - Using built-in WebUI.
+(N) 2025-10-05T02:14:59 - WebUI translation for selected locale (en) has been successfully loaded.
+(N) 2025-10-05T02:14:59 - WebUI: Now listening on IP: *, port: 8080
+(I) 2025-10-05T02:15:00 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-05T02:15:00 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(N) 2025-10-05T02:15:01 - WebAPI login success. IP: ::ffff:172.67.70.98
+(N) 2025-10-05T02:15:01 - WebAPI login success. IP: ::ffff:172.67.70.98
+(I) 2025-10-05T02:15:10 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-05T02:15:10 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(W) 2025-10-05T02:15:30 - Couldn't download IP geolocation database file. Reason: The operation was canceled
+(N) 2025-10-05T20:58:35 - Torrent removed. Torrent: "The Batman 2022 1080p BluRay REMUX AVC DTS HD MA TrueHD 7 1 Atmos FGT"
+(N) 2025-10-05T20:58:35 - Torrent content removed. Torrent: "The Batman 2022 1080p BluRay REMUX AVC DTS HD MA TrueHD 7 1 Atmos FGT"
+(I) 2025-10-06T09:37:20 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T09:37:20 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T09:37:32 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T09:37:32 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T09:38:22 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T09:38:22 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T09:40:13 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T09:40:13 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T09:41:04 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T09:41:04 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T09:41:54 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T09:41:54 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T09:45:05 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T09:45:05 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T09:47:36 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T09:47:36 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T09:48:56 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T09:48:56 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T09:51:57 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T09:51:57 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T09:53:37 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T09:53:37 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T09:57:08 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T09:57:08 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T10:00:59 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T10:00:59 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T10:02:59 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T10:02:59 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T10:05:09 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T10:05:09 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T10:09:40 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T10:09:40 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T10:12:00 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T10:12:00 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T10:17:01 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T10:17:01 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T10:19:42 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T10:19:42 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T10:22:22 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T10:22:22 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T10:28:03 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T10:28:03 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T10:31:03 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T10:31:03 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T10:34:04 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T10:34:04 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T10:40:24 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T10:40:24 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T10:43:45 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T10:43:45 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"
+(I) 2025-10-06T10:47:05 - Successfully listening on IP. IP: "10.2.0.2". Port: "TCP/6881"
+(I) 2025-10-06T10:47:05 - Successfully listening on IP. IP: "10.2.0.2". Port: "UTP/6881"

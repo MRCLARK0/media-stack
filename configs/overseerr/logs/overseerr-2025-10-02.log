@@ -1,0 +1,1552 @@
+2025-10-02T04:00:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:00:00.104Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:00:00.112Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T04:00:00.113Z [info][Plex Scan]: Scan starting {"sessionId":"c1824af4-d1bf-4b52-9849-09c0c47bf75b"}
+2025-10-02T04:00:00.118Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T04:01:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:02:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:03:13.108Z [info]: Commit Tag: $GIT_SHA 
+2025-10-02T04:03:13.284Z [info]: Starting Overseerr version 1.34.0 
+2025-10-02T04:03:13.746Z [info][Notifications]: Registered notification agents 
+2025-10-02T04:03:13.757Z [info][Jobs]: Scheduled jobs loaded 
+2025-10-02T04:03:13.829Z [info][Server]: Server ready on port 5055 
+2025-10-02T04:04:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:05:00.032Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:05:00.039Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T04:05:00.041Z [info][Plex Scan]: Scan starting {"sessionId":"84c787af-a1f9-41bc-8c80-9aa7e4784fce"}
+2025-10-02T04:05:00.053Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T04:06:00.029Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:06:00.035Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:07:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:08:00.004Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:09:00.030Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:09:00.044Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:10:00.030Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:10:00.036Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T04:10:00.037Z [info][Plex Scan]: Scan starting {"sessionId":"0b5ed965-b3e2-4d1b-9f67-1c52b4428557"}
+2025-10-02T04:10:00.041Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T04:11:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:12:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:12:00.034Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:13:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:14:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:15:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:15:00.033Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:15:00.045Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T04:15:00.046Z [info][Plex Scan]: Scan starting {"sessionId":"11765dcc-f338-4633-85cb-5b9aad86fe8b"}
+2025-10-02T04:15:00.048Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T04:16:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:17:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:18:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:18:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:19:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:20:00.029Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:20:00.033Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T04:20:00.033Z [info][Plex Scan]: Scan starting {"sessionId":"19dea841-ab12-422e-b3d2-7d16320b78a6"}
+2025-10-02T04:20:00.040Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T04:21:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:21:00.029Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:22:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:23:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:24:00.029Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:24:00.034Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:25:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:25:00.026Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T04:25:00.027Z [info][Plex Scan]: Scan starting {"sessionId":"a070bdfc-2d44-4237-af0c-ece0efa91c86"}
+2025-10-02T04:25:00.030Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T04:26:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:27:00.030Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:27:00.034Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:28:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:29:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:29:46.444Z [info]: Commit Tag: $GIT_SHA 
+2025-10-02T04:29:46.605Z [info]: Starting Overseerr version 1.34.0 
+2025-10-02T04:29:47.073Z [info][Notifications]: Registered notification agents 
+2025-10-02T04:29:47.086Z [info][Jobs]: Scheduled jobs loaded 
+2025-10-02T04:29:47.161Z [info][Server]: Server ready on port 5055 
+2025-10-02T04:30:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:30:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:30:00.032Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T04:30:00.033Z [info][Plex Scan]: Scan starting {"sessionId":"c9daee2b-88cf-475d-b3c4-8bf77aec6304"}
+2025-10-02T04:30:00.038Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T04:31:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:32:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:33:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:33:00.029Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:34:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:35:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:35:00.030Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T04:35:00.031Z [info][Plex Scan]: Scan starting {"sessionId":"b652c669-f579-4309-8f7a-f68dcc924682"}
+2025-10-02T04:35:00.037Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T04:36:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:36:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:37:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:38:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:39:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:39:00.033Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:40:00.381Z [info]: Commit Tag: $GIT_SHA 
+2025-10-02T04:40:00.547Z [info]: Starting Overseerr version 1.34.0 
+2025-10-02T04:40:01.074Z [info][Notifications]: Registered notification agents 
+2025-10-02T04:40:01.086Z [info][Jobs]: Scheduled jobs loaded 
+2025-10-02T04:40:01.154Z [info][Server]: Server ready on port 5055 
+2025-10-02T04:41:00.043Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:42:00.040Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:42:00.049Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:43:00.038Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:44:00.031Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:45:00.042Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:45:00.051Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:45:00.060Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T04:45:00.062Z [info][Plex Scan]: Scan starting {"sessionId":"2350408f-28d3-4055-8194-2d1b5932f8db"}
+2025-10-02T04:45:00.066Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T04:46:00.039Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:47:00.045Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:48:00.048Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:48:00.056Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:49:00.046Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:50:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:50:00.024Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T04:50:00.025Z [info][Plex Scan]: Scan starting {"sessionId":"34381fdc-5161-4141-8a50-ca92cabf537b"}
+2025-10-02T04:50:00.030Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T04:51:00.040Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:51:00.046Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:52:00.047Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:53:00.039Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:54:00.039Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:54:00.047Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:55:00.201Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:55:00.204Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T04:55:00.205Z [info][Plex Scan]: Scan starting {"sessionId":"38179168-338f-4e9b-8061-5d2044bfb128"}
+2025-10-02T04:55:00.208Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T04:59:18.586Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:59:18.590Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:59:18.592Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T04:59:18.596Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T04:59:18.598Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:07:22.982Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:07:22.985Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T05:07:22.991Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T05:07:22.991Z [info][Plex Scan]: Scan starting {"sessionId":"da708cc0-e715-4587-83ab-b14bcf0a9807"}
+2025-10-02T05:07:23.004Z [info][Jobs]: Starting scheduled job: Download Sync Reset 
+2025-10-02T05:07:23.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:07:23.009Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T05:07:23.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:07:23.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:07:23.020Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T05:07:23.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:07:23.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:07:23.029Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T05:07:23.030Z [info][Plex Scan]: Scan starting {"sessionId":"0aed9d91-d37e-427a-8487-dc96c5e4f9d7"}
+2025-10-02T05:07:23.034Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:07:23.036Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T05:07:23.037Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T05:07:23.039Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:08:00.033Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.138Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.145Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T05:33:36.149Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.152Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T05:33:36.152Z [info][Plex Scan]: Scan starting {"sessionId":"db2a6fc3-a2de-498b-a992-11485d5a2b0c"}
+2025-10-02T05:33:36.154Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.154Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T05:33:36.156Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.159Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T05:33:36.160Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.162Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.164Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.165Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T05:33:36.168Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T05:33:36.168Z [info][Plex Scan]: Scan starting {"sessionId":"4a72b7b5-14bd-4026-b5e0-143dfb2f4f8e"}
+2025-10-02T05:33:36.169Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.171Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.171Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T05:33:36.174Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.177Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T05:33:36.178Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.181Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.182Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T05:33:36.182Z [info][Plex Scan]: Scan starting {"sessionId":"3d93e240-bb7d-4c1f-95f4-836727b55c6f"}
+2025-10-02T05:33:36.183Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.184Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T05:33:36.184Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T05:33:36.185Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.188Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.191Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.194Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T05:33:36.195Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.195Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T05:33:36.195Z [info][Plex Scan]: Scan starting {"sessionId":"c40fb9f9-3e07-48d8-85ab-29c754535a53"}
+2025-10-02T05:33:36.196Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.196Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T05:33:36.197Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.200Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T05:33:36.201Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.203Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.205Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.206Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T05:33:36.207Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T05:33:36.207Z [info][Plex Scan]: Scan starting {"sessionId":"5ec109ce-a761-4063-b217-a93f6d845661"}
+2025-10-02T05:33:36.208Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T05:33:36.208Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.211Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.213Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T05:33:36.215Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T05:34:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:06:40.924Z [info]: Commit Tag: $GIT_SHA 
+2025-10-02T13:06:41.050Z [info]: Starting Overseerr version 1.34.0 
+2025-10-02T13:06:41.415Z [info][Notifications]: Registered notification agents 
+2025-10-02T13:06:41.427Z [info][Jobs]: Scheduled jobs loaded 
+2025-10-02T13:06:41.485Z [info][Server]: Server ready on port 5055 
+2025-10-02T13:07:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:08:00.031Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:09:00.033Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:09:00.039Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:10:00.031Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:10:00.038Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T13:10:00.041Z [info][Plex Scan]: Scan starting {"sessionId":"5d4668ce-4244-47b4-afb8-d00cea645904"}
+2025-10-02T13:10:00.048Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T13:11:00.031Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:12:00.031Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:12:00.039Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:13:00.032Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:14:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:15:00.029Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:15:00.036Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:15:00.041Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T13:15:00.042Z [info][Plex Scan]: Scan starting {"sessionId":"a7835215-ba7a-42a5-8b87-483d4e22f00e"}
+2025-10-02T13:15:00.046Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T13:16:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:16:26.954Z [info]: Commit Tag: $GIT_SHA 
+2025-10-02T13:16:27.108Z [info]: Starting Overseerr version 1.34.0 
+2025-10-02T13:16:27.589Z [info][Notifications]: Registered notification agents 
+2025-10-02T13:16:27.620Z [info][Jobs]: Scheduled jobs loaded 
+2025-10-02T13:16:27.686Z [info][Server]: Server ready on port 5055 
+2025-10-02T13:17:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:18:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:18:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:19:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:20:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:20:00.028Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T13:20:00.031Z [info][Plex Scan]: Scan starting {"sessionId":"02fc9158-a94f-4109-bbc3-f035671d2c0e"}
+2025-10-02T13:20:00.040Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T13:21:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:21:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:22:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:23:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:24:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:24:00.013Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:25:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:25:00.032Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T13:25:00.033Z [info][Plex Scan]: Scan starting {"sessionId":"98e11096-1a4c-45d1-b005-bd4a2b0ff5f4"}
+2025-10-02T13:25:00.038Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T13:26:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:27:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:27:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:28:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:29:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:30:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:30:00.016Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:30:00.021Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T13:30:00.021Z [info][Plex Scan]: Scan starting {"sessionId":"db6487ef-16c4-41e1-a821-931f3fa1269d"}
+2025-10-02T13:30:00.028Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T13:31:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:32:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:33:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:33:00.019Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:34:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:35:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:35:00.021Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T13:35:00.022Z [info][Plex Scan]: Scan starting {"sessionId":"e7488c50-52a5-44c3-9706-ba06ef45aacf"}
+2025-10-02T13:35:00.025Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T13:36:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:36:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:37:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:38:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:39:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:39:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:40:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:40:00.014Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T13:40:00.014Z [info][Plex Scan]: Scan starting {"sessionId":"29bbe47a-8c4f-4c4f-a6b9-38d8b8d22476"}
+2025-10-02T13:40:00.017Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T13:41:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:42:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:42:00.020Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:43:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:44:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:45:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:45:00.013Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:45:00.018Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T13:45:00.019Z [info][Plex Scan]: Scan starting {"sessionId":"1f0c56be-0daa-4d8e-8471-e3003604da89"}
+2025-10-02T13:45:00.021Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T13:46:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:47:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:48:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:48:00.013Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:49:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:50:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:50:00.021Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T13:50:00.022Z [info][Plex Scan]: Scan starting {"sessionId":"4d898235-07a8-489d-898c-7f4ea7963ccd"}
+2025-10-02T13:50:00.024Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T13:51:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:51:00.032Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:52:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:53:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:54:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:54:00.020Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:55:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:55:00.023Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T13:55:00.023Z [info][Plex Scan]: Scan starting {"sessionId":"7f7f7955-1325-49d8-bf2d-4fbd5295b841"}
+2025-10-02T13:55:00.026Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T13:56:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:57:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:57:00.027Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T13:58:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T13:59:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:00:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:00:00.019Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:00:00.021Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T14:00:00.021Z [info][Plex Scan]: Scan starting {"sessionId":"cb09a590-da4d-40a5-bf80-a7a3186e208c"}
+2025-10-02T14:00:00.024Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T14:01:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:02:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:03:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:03:00.018Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:04:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:05:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:05:00.011Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T14:05:00.011Z [info][Plex Scan]: Scan starting {"sessionId":"8299bb4d-280d-4abe-91b6-5fd83490af61"}
+2025-10-02T14:05:00.015Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T14:06:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:06:00.018Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:07:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:08:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:09:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:09:00.009Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:10:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:10:00.018Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T14:10:00.018Z [info][Plex Scan]: Scan starting {"sessionId":"271cd199-8a7e-4122-9f7a-0d22ab258cc7"}
+2025-10-02T14:10:00.020Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T14:11:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:11:18.330Z [info]: Commit Tag: $GIT_SHA 
+2025-10-02T14:11:18.452Z [info]: Starting Overseerr version 1.34.0 
+2025-10-02T14:11:18.922Z [info][Notifications]: Registered notification agents 
+2025-10-02T14:11:18.935Z [info][Jobs]: Scheduled jobs loaded 
+2025-10-02T14:11:19.031Z [info][Server]: Server ready on port 5055 
+2025-10-02T14:14:21.467Z [info]: Commit Tag: $GIT_SHA 
+2025-10-02T14:14:21.576Z [info]: Starting Overseerr version 1.34.0 
+2025-10-02T14:14:21.945Z [info][Notifications]: Registered notification agents 
+2025-10-02T14:14:21.962Z [info][Jobs]: Scheduled jobs loaded 
+2025-10-02T14:14:22.020Z [info][Server]: Server ready on port 5055 
+2025-10-02T14:15:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:15:00.028Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:15:00.037Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T14:15:00.038Z [info][Plex Scan]: Scan starting {"sessionId":"5102238d-1c47-46cd-a8ab-fe7c3f4a22c2"}
+2025-10-02T14:15:00.044Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T14:15:49.443Z [info]: Commit Tag: $GIT_SHA 
+2025-10-02T14:15:49.558Z [info]: Starting Overseerr version 1.34.0 
+2025-10-02T14:15:49.908Z [info][Notifications]: Registered notification agents 
+2025-10-02T14:15:49.923Z [info][Jobs]: Scheduled jobs loaded 
+2025-10-02T14:15:49.977Z [info][Server]: Server ready on port 5055 
+2025-10-02T14:16:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:17:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:18:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:18:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:19:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:20:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:20:00.028Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T14:20:00.031Z [info][Plex Scan]: Scan starting {"sessionId":"604e8700-2fb6-4a38-a856-fde1919b17bf"}
+2025-10-02T14:20:00.038Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T14:21:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:21:00.025Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:22:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:23:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:24:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:24:00.032Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:25:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:25:00.029Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T14:25:00.030Z [info][Plex Scan]: Scan starting {"sessionId":"8e2d657b-13cb-4bb1-ae23-bc1428a9a1b0"}
+2025-10-02T14:25:00.034Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T14:26:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:27:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:27:00.027Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:28:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:29:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:30:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:30:00.031Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:30:00.036Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T14:30:00.036Z [info][Plex Scan]: Scan starting {"sessionId":"f94654da-831c-4db2-8783-d5b9042e6dbd"}
+2025-10-02T14:30:00.040Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T14:31:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:32:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:33:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:33:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:34:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:35:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:35:00.028Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T14:35:00.030Z [info][Plex Scan]: Scan starting {"sessionId":"bb6c2c2f-2404-4af1-8985-461d696e3332"}
+2025-10-02T14:35:00.035Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T14:36:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:36:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:37:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:38:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:39:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:39:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:40:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:40:00.026Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T14:40:00.027Z [info][Plex Scan]: Scan starting {"sessionId":"f31ed4a0-d0c2-46ef-a384-ce2a56f9fa2d"}
+2025-10-02T14:40:00.032Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T14:41:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:42:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:42:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:43:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:44:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:45:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:45:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:45:00.028Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T14:45:00.028Z [info][Plex Scan]: Scan starting {"sessionId":"a251a377-60bc-454a-8111-4b10967503bf"}
+2025-10-02T14:45:00.031Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T14:46:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:47:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:48:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:48:00.033Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:49:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:50:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:50:00.034Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T14:50:00.035Z [info][Plex Scan]: Scan starting {"sessionId":"9f45ff8c-58ff-4e31-9cff-fdfa48e786f0"}
+2025-10-02T14:50:00.042Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T14:51:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:51:00.029Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:52:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:53:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:54:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:54:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:55:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:55:00.029Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T14:55:00.030Z [info][Plex Scan]: Scan starting {"sessionId":"9a73bdfa-012c-422a-9cb5-4c53e9baf5a7"}
+2025-10-02T14:55:00.033Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T14:56:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:57:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:57:00.011Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T14:58:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T14:59:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:00:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:00:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:00:00.029Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T15:00:00.030Z [info][Plex Scan]: Scan starting {"sessionId":"b3dc1755-fee7-4dd3-995e-0a993fd8ec91"}
+2025-10-02T15:00:00.032Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T15:01:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:02:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:03:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:03:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:04:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:04:38.587Z [info]: Commit Tag: $GIT_SHA 
+2025-10-02T15:04:38.764Z [info]: Starting Overseerr version 1.34.0 
+2025-10-02T15:04:39.310Z [info][Notifications]: Registered notification agents 
+2025-10-02T15:04:39.345Z [info][Jobs]: Scheduled jobs loaded 
+2025-10-02T15:04:39.472Z [info][Server]: Server ready on port 5055 
+2025-10-02T15:05:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:05:00.023Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T15:05:00.024Z [info][Plex Scan]: Scan starting {"sessionId":"67e839c3-6bec-404a-835d-cf0583ba6cff"}
+2025-10-02T15:05:00.034Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T15:06:00.039Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:06:00.049Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:07:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:08:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:09:00.032Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:09:00.038Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:10:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:10:00.034Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T15:10:00.035Z [info][Plex Scan]: Scan starting {"sessionId":"d7658af4-0045-478a-ad40-488bab8a69c1"}
+2025-10-02T15:10:00.039Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T15:11:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:12:00.032Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:12:00.038Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:12:25.033Z [info]: Commit Tag: $GIT_SHA 
+2025-10-02T15:12:25.171Z [info]: Starting Overseerr version 1.34.0 
+2025-10-02T15:12:25.674Z [info][Notifications]: Registered notification agents 
+2025-10-02T15:12:25.687Z [info][Jobs]: Scheduled jobs loaded 
+2025-10-02T15:12:25.748Z [info][Server]: Server ready on port 5055 
+2025-10-02T15:13:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:14:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:15:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:15:00.032Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:15:00.042Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T15:15:00.044Z [info][Plex Scan]: Scan starting {"sessionId":"82b315ba-8d89-4c8e-bb4a-c5a9fe0fcd8a"}
+2025-10-02T15:15:00.049Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T15:16:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:17:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:18:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:18:00.031Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:19:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:20:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:20:00.012Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T15:20:00.014Z [info][Plex Scan]: Scan starting {"sessionId":"4f8ece2f-6cbc-4ca2-b5e9-d9f7945cd9f6"}
+2025-10-02T15:20:00.020Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T15:21:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:21:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:22:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:23:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:24:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:24:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:25:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:25:00.021Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T15:25:00.022Z [info][Plex Scan]: Scan starting {"sessionId":"80828fed-a330-4ee3-8cdb-409734e904b3"}
+2025-10-02T15:25:00.024Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T15:26:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:27:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:27:00.016Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:28:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:29:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:30:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:30:00.016Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:30:00.021Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T15:30:00.022Z [info][Plex Scan]: Scan starting {"sessionId":"5478a724-0433-43a2-840e-2c0acb20eb61"}
+2025-10-02T15:30:00.026Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T15:31:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:32:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:33:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:33:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:34:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:35:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:35:00.027Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T15:35:00.028Z [info][Plex Scan]: Scan starting {"sessionId":"d2d2d07c-6de1-45e2-84d7-bf665bdef85f"}
+2025-10-02T15:35:00.033Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T15:36:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:36:00.008Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:37:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:38:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:39:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:39:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:40:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:40:00.017Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T15:40:00.018Z [info][Plex Scan]: Scan starting {"sessionId":"4a95a527-2753-437d-95a4-2ba8ffaa5fea"}
+2025-10-02T15:40:00.022Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T15:41:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:42:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:42:00.018Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:43:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:44:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:45:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:45:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:45:00.037Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T15:45:00.038Z [info][Plex Scan]: Scan starting {"sessionId":"a9a62f5b-9426-48f6-a730-67a3c16c3a59"}
+2025-10-02T15:45:00.040Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T15:47:10.271Z [info]: Commit Tag: $GIT_SHA 
+2025-10-02T15:47:10.417Z [info]: Starting Overseerr version 1.34.0 
+2025-10-02T15:47:10.908Z [info][Notifications]: Registered notification agents 
+2025-10-02T15:47:10.922Z [info][Jobs]: Scheduled jobs loaded 
+2025-10-02T15:47:10.992Z [info][Server]: Server ready on port 5055 
+2025-10-02T15:48:00.032Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:48:00.041Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:49:00.036Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:50:00.031Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:50:00.040Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T15:50:00.041Z [info][Plex Scan]: Scan starting {"sessionId":"d59b05e8-8b93-4970-8c4d-735c3d5552d1"}
+2025-10-02T15:50:00.056Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T15:51:00.035Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:51:00.041Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:52:00.037Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:53:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:54:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:54:00.025Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:55:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:55:00.035Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T15:55:00.035Z [info][Plex Scan]: Scan starting {"sessionId":"e7d71683-466c-48e1-aa67-3e9fcfb8f5fd"}
+2025-10-02T15:55:00.051Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T15:56:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:57:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:57:00.035Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T15:58:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T15:59:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:00:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:00:00.019Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:00:00.023Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T16:00:00.023Z [info][Plex Scan]: Scan starting {"sessionId":"ea83202a-0681-4db9-86f3-7c7a159b2951"}
+2025-10-02T16:00:00.026Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T16:01:00.031Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:02:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:03:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:03:00.020Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:04:00.032Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:05:00.035Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:05:00.041Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T16:05:00.042Z [info][Plex Scan]: Scan starting {"sessionId":"7e38018f-be69-4af3-90c7-9dba1e964188"}
+2025-10-02T16:05:00.049Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T16:06:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:06:00.025Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:07:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:08:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:09:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:09:00.031Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:10:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:10:00.036Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T16:10:00.036Z [info][Plex Scan]: Scan starting {"sessionId":"225893f3-33fb-4c2d-a385-9b89578166b6"}
+2025-10-02T16:10:00.041Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T16:11:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:12:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:12:00.019Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:13:00.031Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:14:00.032Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:15:00.031Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:15:00.035Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:15:00.040Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T16:15:00.040Z [info][Plex Scan]: Scan starting {"sessionId":"6c9031fc-5127-4b08-8ae2-ef8eb87ff8c5"}
+2025-10-02T16:15:00.043Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T16:16:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:17:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:18:00.035Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:18:00.045Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:19:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:20:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:20:00.037Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T16:20:00.038Z [info][Plex Scan]: Scan starting {"sessionId":"13e4aa4e-5a33-453d-bc0c-4533ea760cb6"}
+2025-10-02T16:20:00.042Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T16:21:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:21:00.031Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:22:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:23:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:24:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:24:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:25:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:25:00.012Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T16:25:00.013Z [info][Plex Scan]: Scan starting {"sessionId":"8d04cd6b-8a54-4094-8fdb-722750676ca0"}
+2025-10-02T16:25:00.016Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T16:26:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:27:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:27:00.027Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:28:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:29:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:30:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:30:00.028Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:30:00.031Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T16:30:00.032Z [info][Plex Scan]: Scan starting {"sessionId":"e8acfc50-edaf-4cdc-89bd-2c2fe41ba163"}
+2025-10-02T16:30:00.035Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T16:31:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:32:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:33:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:33:00.010Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:34:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:35:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:35:00.018Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T16:35:00.019Z [info][Plex Scan]: Scan starting {"sessionId":"4ba2d7d6-5455-4fb2-8c5c-58157423e28f"}
+2025-10-02T16:35:00.023Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T16:36:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:36:00.028Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:37:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:38:00.003Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:39:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:39:00.010Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:40:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:40:00.006Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T16:40:00.006Z [info][Plex Scan]: Scan starting {"sessionId":"cd80c808-3c5f-4803-bd0b-da8c45aa5fb2"}
+2025-10-02T16:40:00.010Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T16:41:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:42:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:42:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:43:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:44:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:45:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:45:00.008Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:45:00.011Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T16:45:00.011Z [info][Plex Scan]: Scan starting {"sessionId":"4827b2ac-2e85-4cd2-b556-ab25b8fd73b9"}
+2025-10-02T16:45:00.040Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T16:46:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:47:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:48:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:48:00.018Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:49:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:50:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:50:00.028Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T16:50:00.029Z [info][Plex Scan]: Scan starting {"sessionId":"7e1ccfcb-601f-436b-ad50-a39a7d052bfb"}
+2025-10-02T16:50:00.037Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T16:51:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:51:00.016Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:52:00.004Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:53:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:54:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:54:00.016Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:55:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:55:00.013Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T16:55:00.014Z [info][Plex Scan]: Scan starting {"sessionId":"ca7175b5-6996-4c7a-833d-456deedb31ba"}
+2025-10-02T16:55:00.018Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T16:56:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:57:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:57:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T16:58:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T16:59:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:00:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:00:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:00:00.031Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T17:00:00.031Z [info][Plex Scan]: Scan starting {"sessionId":"037d30e4-fbd9-4834-bb8f-32f51a6efd9f"}
+2025-10-02T17:00:00.035Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T17:01:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:02:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:03:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:03:00.025Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:04:00.029Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:05:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:05:00.024Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T17:05:00.025Z [info][Plex Scan]: Scan starting {"sessionId":"cfc09469-3a95-488a-a1e4-afb2702c298d"}
+2025-10-02T17:05:00.031Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T17:06:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:06:00.025Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:07:00.058Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:08:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:09:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:09:00.020Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:10:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:10:00.021Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T17:10:00.022Z [info][Plex Scan]: Scan starting {"sessionId":"48491501-cca1-4b67-92e2-8d5b18ec15e8"}
+2025-10-02T17:10:00.027Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T17:11:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:12:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:12:00.027Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:13:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:14:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:15:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:15:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:15:00.022Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T17:15:00.022Z [info][Plex Scan]: Scan starting {"sessionId":"471889f5-87cf-4a82-86f6-5ac8ddb7ec58"}
+2025-10-02T17:15:00.027Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T17:16:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:17:00.003Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:18:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:18:00.025Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:19:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:20:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:20:00.026Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T17:20:00.026Z [info][Plex Scan]: Scan starting {"sessionId":"cebeb98e-4a3b-41af-a803-9508be4f5761"}
+2025-10-02T17:20:00.031Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T17:21:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:21:00.010Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:22:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:23:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:24:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:24:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:25:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:25:00.023Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T17:25:00.024Z [info][Plex Scan]: Scan starting {"sessionId":"03b4459f-f5a9-459c-b568-9895f5c4b1fb"}
+2025-10-02T17:25:00.031Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T17:26:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:27:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:27:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:28:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:29:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:30:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:30:00.029Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:30:00.034Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T17:30:00.035Z [info][Plex Scan]: Scan starting {"sessionId":"5fd7ad17-3f1b-48ea-9d5b-a777419e9ef1"}
+2025-10-02T17:30:00.039Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T17:31:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:32:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:33:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:33:00.029Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:34:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:35:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:35:00.018Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T17:35:00.018Z [info][Plex Scan]: Scan starting {"sessionId":"8d1592c6-d9b5-4c1e-a57a-544434985bc6"}
+2025-10-02T17:35:00.023Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T17:36:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:36:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:37:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:38:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:39:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:39:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:40:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:40:00.011Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T17:40:00.012Z [info][Plex Scan]: Scan starting {"sessionId":"4b5fe0a7-1a89-41fd-bb0d-c308228e42e3"}
+2025-10-02T17:40:00.015Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T17:41:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:42:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:42:00.028Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:43:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:44:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:45:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:45:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:45:00.023Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T17:45:00.023Z [info][Plex Scan]: Scan starting {"sessionId":"ca4b375c-0c2f-4c7d-96f3-eaf723abd2e8"}
+2025-10-02T17:45:00.024Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T17:46:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:47:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:48:00.030Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:48:00.034Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:49:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:50:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:50:00.009Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T17:50:00.010Z [info][Plex Scan]: Scan starting {"sessionId":"cda3e7e4-2561-4eea-b8bb-146748d40212"}
+2025-10-02T17:50:00.012Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T17:51:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:51:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:52:00.029Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:53:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:54:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:54:00.032Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:55:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:55:00.026Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T17:55:00.026Z [info][Plex Scan]: Scan starting {"sessionId":"fc9b1f33-2310-4587-b424-0176795e4e4f"}
+2025-10-02T17:55:00.029Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T17:56:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:57:00.003Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:57:00.005Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T17:58:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T17:59:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:00:00.004Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:00:00.008Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:00:00.014Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T18:00:00.015Z [info][Plex Scan]: Scan starting {"sessionId":"8e7e8039-418d-459c-b71a-32244c119de7"}
+2025-10-02T18:00:00.017Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T18:01:00.031Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:02:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:03:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:03:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:04:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:05:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:05:00.030Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T18:05:00.030Z [info][Plex Scan]: Scan starting {"sessionId":"715c6b21-bcbc-4624-a607-47b460c9118c"}
+2025-10-02T18:05:00.035Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T18:06:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:06:00.027Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:07:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:08:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:09:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:09:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:10:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:10:00.016Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T18:10:00.016Z [info][Plex Scan]: Scan starting {"sessionId":"f87cb366-e17f-46f8-9b4f-cf2b3362d2bf"}
+2025-10-02T18:10:00.019Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T18:11:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:12:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:12:00.025Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:13:00.004Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:14:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:15:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:15:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:15:00.029Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T18:15:00.029Z [info][Plex Scan]: Scan starting {"sessionId":"e80b54a1-e414-4233-902f-138f85f53800"}
+2025-10-02T18:15:00.032Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T18:16:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:17:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:18:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:18:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:19:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:20:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:20:00.025Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T18:20:00.026Z [info][Plex Scan]: Scan starting {"sessionId":"4978077f-017d-49bf-8d52-b0e6d9504fc8"}
+2025-10-02T18:20:00.032Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T18:21:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:21:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:22:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:23:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:24:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:24:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:25:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:25:00.029Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T18:25:00.030Z [info][Plex Scan]: Scan starting {"sessionId":"e3485e2f-bbdd-49f6-9593-59c099504ea9"}
+2025-10-02T18:25:00.033Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T18:26:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:27:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:27:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:28:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:29:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:30:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:30:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:30:00.027Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T18:30:00.027Z [info][Plex Scan]: Scan starting {"sessionId":"4d214aae-704f-4842-8cea-b9943cff3896"}
+2025-10-02T18:30:00.029Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T18:31:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:32:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:33:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:33:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:34:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:35:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:35:00.013Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T18:35:00.014Z [info][Plex Scan]: Scan starting {"sessionId":"2f21d49c-c28d-46c0-b1b1-5b3566095c2e"}
+2025-10-02T18:35:00.016Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T18:36:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:36:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:37:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:38:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:39:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:39:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:40:00.003Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:40:00.005Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T18:40:00.005Z [info][Plex Scan]: Scan starting {"sessionId":"7c9a7af8-738e-4c85-b576-49c240399e2e"}
+2025-10-02T18:40:00.050Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T18:41:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:42:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:42:00.014Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:43:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:44:00.004Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:45:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:45:00.028Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:45:00.032Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T18:45:00.032Z [info][Plex Scan]: Scan starting {"sessionId":"f1fb3d3b-5dc2-4a34-84c8-a53c8104f847"}
+2025-10-02T18:45:00.034Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T18:46:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:47:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:48:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:48:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:49:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:50:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:50:00.032Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T18:50:00.032Z [info][Plex Scan]: Scan starting {"sessionId":"012fd593-233a-4d35-9a09-391a57576c66"}
+2025-10-02T18:50:00.034Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T18:51:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:51:00.016Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:52:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:53:00.035Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:54:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:54:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:55:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:55:00.028Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T18:55:00.029Z [info][Plex Scan]: Scan starting {"sessionId":"5b3b2472-6356-4349-9904-8d0b01685aed"}
+2025-10-02T18:55:00.033Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T18:56:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:57:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:57:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T18:58:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T18:59:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:00:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:00:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:00:00.032Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T19:00:00.032Z [info][Plex Scan]: Scan starting {"sessionId":"f9ebd31b-131b-462c-9302-c5c489830298"}
+2025-10-02T19:00:00.034Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T19:01:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:02:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:03:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:03:00.031Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:04:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:05:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:05:00.031Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T19:05:00.034Z [info][Plex Scan]: Scan starting {"sessionId":"f34180fc-12be-4d04-86e3-2b9c534e7237"}
+2025-10-02T19:05:00.053Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T19:06:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:06:00.025Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:07:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:08:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:09:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:09:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:10:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:10:00.016Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T19:10:00.017Z [info][Plex Scan]: Scan starting {"sessionId":"56dba68c-0d18-4bcb-b0cc-387be0689346"}
+2025-10-02T19:10:00.020Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T19:11:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:12:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:12:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:13:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:14:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:15:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:15:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:15:00.020Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T19:15:00.020Z [info][Plex Scan]: Scan starting {"sessionId":"65ca2e9e-5a4c-4fe4-a386-6f9ad3acd19d"}
+2025-10-02T19:15:00.022Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T19:16:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:17:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:18:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:18:00.033Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:19:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:20:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:20:00.029Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T19:20:00.030Z [info][Plex Scan]: Scan starting {"sessionId":"0decb1ea-a17c-45a1-90bb-1206a22f20c1"}
+2025-10-02T19:20:00.034Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T19:21:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:21:00.029Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:22:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:23:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:24:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:24:00.013Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:25:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:25:00.025Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T19:25:00.026Z [info][Plex Scan]: Scan starting {"sessionId":"2507d34d-ebe8-4c0f-bd9b-7ee3c2f70f48"}
+2025-10-02T19:25:00.030Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T19:26:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:27:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:27:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:28:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:29:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:30:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:30:00.015Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:30:00.020Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T19:30:00.021Z [info][Plex Scan]: Scan starting {"sessionId":"bd532b1c-7025-4b46-a876-4ab0942faef9"}
+2025-10-02T19:30:00.022Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T19:31:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:32:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:33:00.043Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:33:00.048Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:34:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:35:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:35:00.031Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T19:35:00.031Z [info][Plex Scan]: Scan starting {"sessionId":"aa6bd4a3-97b2-448c-be75-2204791287ad"}
+2025-10-02T19:35:00.036Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T19:36:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:36:00.031Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:37:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:38:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:39:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:39:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:40:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:40:00.027Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T19:40:00.028Z [info][Plex Scan]: Scan starting {"sessionId":"4f455a21-9a24-4fc1-98d8-a71f1dfeb950"}
+2025-10-02T19:40:00.033Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T19:41:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:42:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:42:00.032Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:43:00.030Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:44:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:45:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:45:00.039Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:45:00.045Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T19:45:00.046Z [info][Plex Scan]: Scan starting {"sessionId":"fbb8e4be-bb5e-43f2-a73e-982094544647"}
+2025-10-02T19:45:00.048Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T19:46:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:47:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:48:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:48:00.028Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:49:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:50:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:50:00.034Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T19:50:00.034Z [info][Plex Scan]: Scan starting {"sessionId":"cee7ff4c-92d2-4101-a566-7fcf3eac6a61"}
+2025-10-02T19:50:00.039Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T19:51:00.034Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:51:00.041Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:52:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:53:00.037Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:54:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:54:00.032Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:55:00.033Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:55:00.044Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T19:55:00.045Z [info][Plex Scan]: Scan starting {"sessionId":"734ddd88-edda-44a1-bb4b-bd7dd163df43"}
+2025-10-02T19:55:00.050Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T19:56:00.037Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:57:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:57:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T19:58:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T19:59:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:00:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:00:00.034Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:00:00.042Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T20:00:00.043Z [info][Plex Scan]: Scan starting {"sessionId":"87f107db-dcf9-4d2c-9f72-17e47dc49e5a"}
+2025-10-02T20:00:00.045Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T20:01:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:02:00.032Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:03:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:03:00.030Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:04:00.029Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:05:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:05:00.036Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T20:05:00.037Z [info][Plex Scan]: Scan starting {"sessionId":"7f934165-a576-47f1-a60f-0f9641ce2112"}
+2025-10-02T20:05:00.043Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T20:06:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:06:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:07:00.045Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:08:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:09:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:09:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:10:00.029Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:10:00.033Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T20:10:00.034Z [info][Plex Scan]: Scan starting {"sessionId":"aa05ae5c-9976-461a-be5b-0a26277e00a0"}
+2025-10-02T20:10:00.038Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T20:11:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:12:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:12:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:13:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:14:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:15:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:15:00.025Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:15:00.028Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T20:15:00.029Z [info][Plex Scan]: Scan starting {"sessionId":"52fa3b57-0fc4-4b72-9df9-0f46b3b242f2"}
+2025-10-02T20:15:00.030Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T20:16:00.032Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:17:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:18:00.036Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:18:00.045Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:19:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:20:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:20:00.026Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T20:20:00.027Z [info][Plex Scan]: Scan starting {"sessionId":"6d7d0b90-bbd3-4638-a2ed-d3e1ad091c4d"}
+2025-10-02T20:20:00.033Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T20:21:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:21:00.027Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:22:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:23:00.029Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:24:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:24:00.038Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:25:00.048Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:25:00.061Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T20:25:00.061Z [info][Plex Scan]: Scan starting {"sessionId":"cc2cbd27-9656-412b-ae6f-8a353cc1ce6d"}
+2025-10-02T20:25:00.067Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T20:26:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:27:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:27:00.033Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:28:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:29:00.037Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:30:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:30:00.029Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:30:00.039Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T20:30:00.039Z [info][Plex Scan]: Scan starting {"sessionId":"5463bce6-d655-4f70-bad9-d741fc1a71fc"}
+2025-10-02T20:30:00.042Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T20:31:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:32:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:33:00.030Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:33:00.045Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:34:00.052Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:35:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:35:00.025Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T20:35:00.026Z [info][Plex Scan]: Scan starting {"sessionId":"c96b2e7a-6f5a-4fe0-aa3e-4237492a6c45"}
+2025-10-02T20:35:00.030Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T20:36:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:36:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:37:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:38:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:39:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:39:00.031Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:40:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:40:00.036Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T20:40:00.038Z [info][Plex Scan]: Scan starting {"sessionId":"b590f6de-bc9d-432e-a672-21bb28ae3c74"}
+2025-10-02T20:40:00.044Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T20:41:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:42:00.030Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:42:00.034Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:43:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:44:00.029Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:45:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:45:00.035Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:45:00.042Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T20:45:00.042Z [info][Plex Scan]: Scan starting {"sessionId":"460fea45-792d-4ddf-8c72-46bb8a998a51"}
+2025-10-02T20:45:00.356Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T20:46:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:47:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:48:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:48:00.028Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:49:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:50:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:50:00.028Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T20:50:00.028Z [info][Plex Scan]: Scan starting {"sessionId":"9e84eff2-2964-4c4f-8afe-a29787842794"}
+2025-10-02T20:50:00.269Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T20:51:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:51:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:52:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:53:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:54:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:54:00.035Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:55:00.025Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:55:00.031Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T20:55:00.032Z [info][Plex Scan]: Scan starting {"sessionId":"b3b5cbeb-4496-4acd-86c3-a01ba6ae3caa"}
+2025-10-02T20:55:00.212Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T20:56:00.026Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:57:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:57:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T20:58:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T20:59:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:00:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:00:00.019Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:00:00.023Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T21:00:00.023Z [info][Plex Scan]: Scan starting {"sessionId":"4559fa42-0974-4c24-82b4-1b4383fb4ef3"}
+2025-10-02T21:00:00.047Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T21:01:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:02:00.028Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:03:00.027Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:03:00.031Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:04:00.033Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:05:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:05:00.028Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T21:05:00.029Z [info][Plex Scan]: Scan starting {"sessionId":"26ea61df-5744-4711-a816-b52ab82da37c"}
+2025-10-02T21:05:00.034Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T21:06:00.033Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:06:00.038Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:07:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:08:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:09:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:09:00.012Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:10:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:10:00.031Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T21:10:00.031Z [info][Plex Scan]: Scan starting {"sessionId":"2b13db24-e51c-4a2e-a034-6b89b730c191"}
+2025-10-02T21:10:00.038Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T21:11:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:12:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:12:00.015Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:13:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:14:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:15:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:15:00.031Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:15:00.046Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T21:15:00.047Z [info][Plex Scan]: Scan starting {"sessionId":"7c89019a-bae3-44d9-b9e6-547cc8ae1660"}
+2025-10-02T21:15:00.054Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T21:16:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:17:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:18:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:18:00.019Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:19:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:20:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:20:00.017Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T21:20:00.017Z [info][Plex Scan]: Scan starting {"sessionId":"0b2fd8f4-f7ca-4283-842c-000f2c227597"}
+2025-10-02T21:20:00.022Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T21:21:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:21:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:22:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:23:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:24:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:24:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:25:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:25:00.018Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T21:25:00.018Z [info][Plex Scan]: Scan starting {"sessionId":"e86872f4-8e85-4c7a-befd-c575972ef491"}
+2025-10-02T21:25:00.023Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T21:26:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:27:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:27:00.027Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:28:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:29:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:30:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:30:00.032Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:30:00.036Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T21:30:00.036Z [info][Plex Scan]: Scan starting {"sessionId":"d11b314b-69fc-4f86-bab0-15aa4206142e"}
+2025-10-02T21:30:00.051Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T21:31:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:32:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:33:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:33:00.030Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:34:00.030Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:35:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:35:00.017Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T21:35:00.017Z [info][Plex Scan]: Scan starting {"sessionId":"c7094b58-0731-420c-9f60-4cda72d03669"}
+2025-10-02T21:35:00.022Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T21:36:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:36:00.030Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:37:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:38:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:39:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:39:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:40:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:40:00.011Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T21:40:00.012Z [info][Plex Scan]: Scan starting {"sessionId":"935bf933-63d3-488f-8367-61ee4b8e1485"}
+2025-10-02T21:40:00.013Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T21:41:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:42:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:42:00.013Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:43:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:44:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:45:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:45:00.020Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:45:00.025Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T21:45:00.026Z [info][Plex Scan]: Scan starting {"sessionId":"a30b06ab-e89c-43dc-980d-c51bf8d1f7a3"}
+2025-10-02T21:45:00.028Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T21:46:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:47:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:48:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:48:00.014Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:49:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:50:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:50:00.016Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T21:50:00.017Z [info][Plex Scan]: Scan starting {"sessionId":"405c5838-2552-45b5-80ec-7ef2e8d86ca8"}
+2025-10-02T21:50:00.019Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T21:51:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:51:00.015Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:52:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:53:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:54:00.004Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:54:00.007Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:55:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:55:00.015Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T21:55:00.016Z [info][Plex Scan]: Scan starting {"sessionId":"81672b8c-71ae-4f09-999c-7e8abaaba240"}
+2025-10-02T21:55:00.017Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T21:56:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:57:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:57:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T21:58:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T21:59:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:00:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:00:00.016Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:00:00.020Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T22:00:00.020Z [info][Plex Scan]: Scan starting {"sessionId":"7cf92d5a-aed8-4281-8a74-a7ff5fedef75"}
+2025-10-02T22:00:00.021Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T22:01:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:02:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:03:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:03:00.015Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:04:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:05:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:05:00.017Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T22:05:00.017Z [info][Plex Scan]: Scan starting {"sessionId":"11b0d741-7616-44d7-b820-339fe5148142"}
+2025-10-02T22:05:00.018Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T22:06:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:06:00.018Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:07:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:08:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:09:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:09:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:10:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:10:00.018Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T22:10:00.018Z [info][Plex Scan]: Scan starting {"sessionId":"2aa75a76-b2b4-4679-bb41-1f15fc830adb"}
+2025-10-02T22:10:00.021Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T22:11:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:12:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:12:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:13:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:14:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:15:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:15:00.018Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:15:00.022Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T22:15:00.022Z [info][Plex Scan]: Scan starting {"sessionId":"893516d6-fc50-4d3f-9f7a-61509d062980"}
+2025-10-02T22:15:00.023Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T22:16:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:17:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:18:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:18:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:19:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:20:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:20:00.024Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T22:20:00.024Z [info][Plex Scan]: Scan starting {"sessionId":"a0cc77f5-0aa2-4260-9b59-749a685b8931"}
+2025-10-02T22:20:00.026Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T22:21:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:21:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:22:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:23:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:24:00.022Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:24:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:25:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:25:00.016Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T22:25:00.016Z [info][Plex Scan]: Scan starting {"sessionId":"33f53768-ef6d-42ff-995d-da26fb480f83"}
+2025-10-02T22:25:00.017Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T22:26:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:27:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:27:00.013Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:28:00.064Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:29:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:30:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:30:00.011Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:30:00.014Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T22:30:00.015Z [info][Plex Scan]: Scan starting {"sessionId":"7cee1894-7b29-4bef-917c-acf48922f43e"}
+2025-10-02T22:30:00.017Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T22:31:00.003Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:32:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:33:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:33:00.022Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:34:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:35:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:35:00.020Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T22:35:00.020Z [info][Plex Scan]: Scan starting {"sessionId":"2ac99ae4-b7c3-4fc9-90cd-ded914a22152"}
+2025-10-02T22:35:00.023Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T22:36:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:36:00.015Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:37:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:38:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:39:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:39:00.020Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:40:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:40:00.024Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T22:40:00.024Z [info][Plex Scan]: Scan starting {"sessionId":"6c1c5c57-90a5-4d0d-89cd-3dd8d559a595"}
+2025-10-02T22:40:00.025Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T22:41:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:42:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:42:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:43:00.002Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:44:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:45:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:45:00.019Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:45:00.023Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T22:45:00.023Z [info][Plex Scan]: Scan starting {"sessionId":"d0961a2d-eb32-4c4a-a496-0a941d595fd4"}
+2025-10-02T22:45:00.024Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T22:46:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:47:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:48:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:48:00.018Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:49:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:50:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:50:00.008Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T22:50:00.008Z [info][Plex Scan]: Scan starting {"sessionId":"0e16f720-260d-41f3-afdb-bcdad6685099"}
+2025-10-02T22:50:00.011Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T22:51:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:51:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:52:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:53:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:54:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:54:00.015Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:55:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:55:00.008Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T22:55:00.008Z [info][Plex Scan]: Scan starting {"sessionId":"09d5a807-2fde-49f4-bd81-fee8eddc864d"}
+2025-10-02T22:55:00.009Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T22:56:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:57:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:57:00.018Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T22:58:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T22:59:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:00:00.024Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:00:00.026Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:00:00.029Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T23:00:00.029Z [info][Plex Scan]: Scan starting {"sessionId":"39558d4c-2f71-4b2a-9905-3d40483e1766"}
+2025-10-02T23:00:00.031Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T23:01:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:02:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:03:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:03:00.009Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:04:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:05:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:05:00.019Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T23:05:00.020Z [info][Plex Scan]: Scan starting {"sessionId":"5c3fb536-e451-4326-9d9c-4e36168f87cb"}
+2025-10-02T23:05:00.022Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T23:06:00.023Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:06:00.025Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:07:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:08:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:09:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:09:00.011Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:10:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:10:00.016Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T23:10:00.016Z [info][Plex Scan]: Scan starting {"sessionId":"4ab08b08-7c4f-4e0a-be24-fc7a3d40749b"}
+2025-10-02T23:10:00.018Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T23:11:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:12:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:12:00.021Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:13:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:14:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:15:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:15:00.018Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:15:00.020Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T23:15:00.021Z [info][Plex Scan]: Scan starting {"sessionId":"8d0de240-20fc-47a3-a002-be93935542cf"}
+2025-10-02T23:15:00.022Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T23:16:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:17:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:18:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:18:00.015Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:19:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:20:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:20:00.013Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T23:20:00.013Z [info][Plex Scan]: Scan starting {"sessionId":"20f85b8d-ef30-4d94-89c1-b95e51a2e523"}
+2025-10-02T23:20:00.015Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T23:21:00.004Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:21:00.008Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:22:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:23:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:24:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:24:00.014Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:25:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:25:00.013Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T23:25:00.014Z [info][Plex Scan]: Scan starting {"sessionId":"fb7ccb0e-1389-4cac-9eec-739746555b04"}
+2025-10-02T23:25:00.016Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T23:26:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:27:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:27:00.015Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:28:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:29:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:30:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:30:00.016Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:30:00.020Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T23:30:00.020Z [info][Plex Scan]: Scan starting {"sessionId":"b67f7130-e7df-4b43-984d-ac943b91b93f"}
+2025-10-02T23:30:00.022Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T23:31:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:32:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:33:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:33:00.014Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:34:00.017Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:35:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:35:00.022Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T23:35:00.023Z [info][Plex Scan]: Scan starting {"sessionId":"eebf8a8b-9407-4aaf-9ab3-fcad3375419c"}
+2025-10-02T23:35:00.025Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T23:36:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:36:00.019Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:37:00.004Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:38:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:39:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:39:00.014Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:40:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:40:00.022Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T23:40:00.023Z [info][Plex Scan]: Scan starting {"sessionId":"e976b685-66eb-4547-b2c9-bf9a16083de5"}
+2025-10-02T23:40:00.024Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T23:41:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:42:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:42:00.012Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:43:00.020Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:44:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:45:00.019Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:45:00.024Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:45:00.027Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T23:45:00.027Z [info][Plex Scan]: Scan starting {"sessionId":"1e69e10e-c875-4bab-8245-83cad2ca1f6f"}
+2025-10-02T23:45:00.029Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T23:46:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:47:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:48:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:48:00.008Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:49:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:50:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:50:00.013Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T23:50:00.013Z [info][Plex Scan]: Scan starting {"sessionId":"34da2d37-e951-4a91-8c8e-7cb2774765b4"}
+2025-10-02T23:50:00.014Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T23:51:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:51:00.019Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:52:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:53:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:54:00.021Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:54:00.023Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:55:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:55:00.015Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-02T23:55:00.015Z [info][Plex Scan]: Scan starting {"sessionId":"54441435-2e2c-4559-abf8-5c6c4b2d1e32"}
+2025-10-02T23:55:00.018Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-02T23:56:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:57:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:57:00.007Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-02T23:58:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-02T23:59:00.005Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:00:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:00:00.016Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-03T00:00:00.020Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-03T00:00:00.021Z [info][Plex Scan]: Scan starting {"sessionId":"8cf39881-a9f2-42ed-8fc6-33aeed677440"}
+2025-10-03T00:00:00.023Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-03T00:01:00.015Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:02:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:03:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:03:00.009Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-03T00:04:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:05:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:05:00.015Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-03T00:05:00.016Z [info][Plex Scan]: Scan starting {"sessionId":"2a084b51-4530-4a5a-9f0b-47ee126a3018"}
+2025-10-03T00:05:00.017Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-03T00:06:00.014Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:06:00.017Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-03T00:07:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:08:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:09:00.007Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:09:00.011Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-03T00:10:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:10:00.013Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-03T00:10:00.013Z [info][Plex Scan]: Scan starting {"sessionId":"1208746b-0e03-400a-b576-fbb9aaecbe77"}
+2025-10-03T00:10:00.015Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-03T00:11:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:12:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:12:00.009Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-03T00:13:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:14:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:15:00.003Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:15:00.007Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-03T00:15:00.009Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-03T00:15:00.009Z [info][Plex Scan]: Scan starting {"sessionId":"769a9be5-c48f-4553-a4bf-ba743065919b"}
+2025-10-03T00:15:00.011Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-03T00:16:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:17:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:18:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:18:00.016Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-03T00:19:00.018Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:20:00.013Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:20:00.015Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-03T00:20:00.015Z [info][Plex Scan]: Scan starting {"sessionId":"ae2f1fbf-955f-481c-809b-33c181ccc005"}
+2025-10-03T00:20:00.018Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-03T00:21:00.006Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:21:00.010Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-03T00:22:00.009Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:23:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:24:00.010Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:24:00.013Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-03T00:25:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:25:00.014Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-03T00:25:00.014Z [info][Plex Scan]: Scan starting {"sessionId":"aba39652-379f-4053-ba65-80eb9b36368a"}
+2025-10-03T00:25:00.016Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-03T00:26:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:27:00.012Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:27:00.015Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-03T00:28:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:29:00.008Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:30:00.011Z [debug][Jobs]: Starting scheduled job: Download Sync 
+2025-10-03T00:30:00.013Z [info][Jobs]: Starting scheduled job: Plex Watchlist Sync 
+2025-10-03T00:30:00.017Z [info][Jobs]: Starting scheduled job: Plex Recently Added Scan 
+2025-10-03T00:30:00.017Z [info][Plex Scan]: Scan starting {"sessionId":"2f0d6dd1-6d45-4320-9db3-cc962626051d"}
+2025-10-03T00:30:00.019Z [warn][Plex Scan]: No admin configured. Plex scan skipped. 
+2025-10-03T00:31:00.016Z [debug][Jobs]: Starting scheduled job: Download Sync 

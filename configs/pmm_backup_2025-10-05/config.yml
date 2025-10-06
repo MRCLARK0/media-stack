@@ -1,0 +1,101 @@
+tmdb:
+  apikey: 11b7516c5556efa662182620478fad09
+
+  language: en
+  cache_expiration: 60
+  region:
+plex:
+  url: http://192.168.8.177:32400
+  token: wXZ29Vg7qe6vPNHE2LE9
+
+  timeout: 60
+  verify_ssl:
+  db_cache:
+  clean_bundles: false
+  empty_trash: false
+  optimize: false
+libraries:
+  Movies:
+    radarr:
+      url: http://radarr:7878
+      token: cc25bfeaeb824b8fa639ccbf8fb71b49
+      root_folder_path: /media/Movies
+      quality_profile: HD-1080p
+      add_missing: true  # tells Radarr to add to library
+      search: false      # do NOT search/download yet
+      monitor: true      # keep it monitored in Radarr
+  TV:
+    sonarr:
+      url: http://sonarr:8989
+      token: 220c92f7fac4416d9e2aaf22472fdf6f
+      root_folder_path: /media/TV
+      quality_profile: HD-1080p
+      add_missing: true
+      search: false
+      monitor: all
+
+settings:
+  cache: true
+  run_order:
+  - operations
+  - metadata
+  - collections
+  - overlays
+
+  cache_expiration: 60
+  asset_directory:
+  asset_folders: true
+  asset_depth: 0
+  create_asset_folders: false
+  prioritize_assets: false
+  dimensional_asset_rename: false
+  download_url_assets: false
+  show_missing_assets: true
+  show_missing_season_assets: false
+  show_missing_episode_assets: false
+  show_asset_not_needed: true
+  sync_mode: append
+  default_collection_order:
+  minimum_items: 1
+  item_refresh_delay: 0
+  delete_below_minimum: false
+  delete_not_scheduled: false
+  run_again_delay: 0
+  missing_only_released: false
+  only_filter_missing: false
+  show_unmanaged: true
+  show_unconfigured: true
+  show_filtered: false
+  show_unfiltered: false
+  show_options: false
+  show_missing: true
+  save_report: false
+  tvdb_language: default
+  ignore_ids:
+  ignore_imdb_ids:
+  playlist_sync_to_users:
+  playlist_exclude_users:
+  playlist_report: true
+  custom_repo:
+  overlay_artwork_filetype: webp_lossy
+  overlay_artwork_quality: 90
+
+imdb:
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) \
+  AppleWebKit/537.36 (KHTML, like Gecko) \
+  Chrome/124.0.0.0 Safari/537.36"
+  lists:
+    - url: https://www.imdb.com/list/ls4108875682/
+      type: movie
+    - url: https://www.imdb.com/list/ls4108875682/
+      type: show
+
+collections:
+  IMDb Watchlist:
+    builders:
+      imdb_list:
+        url: https://www.imdb.com/list/ls4108875682/
+    sync_mode: append
+    collection_order: release
+    add_to_radarr: true
+    add_to_sonarr: true

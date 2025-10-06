@@ -1,0 +1,5 @@
+Oct 05, 2025 00:51:20.902 [281473806437072] INFO - Crash Uploader - Session Health - Status: exited StartTime: 1759546143 Duration: 93737 UserId: mrclark0426@gmail.com Version: 1.42.2.10156-f737b826c
+Oct 05, 2025 00:51:20.899 [281473816914064] DEBUG - [HCl#1] HTTP requesting POST https://o17675.ingest.sentry.io/api/1233455/envelope/?sentry_key=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 00:51:20.967 [281473806256848] DEBUG - [HttpClient/HCl#1] HTTP/2.0 (0.1s) 200 response from POST https://o17675.ingest.sentry.io/api/1233455/envelope/?sentry_key=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+Oct 05, 2025 00:51:20.968 [281473816914064] INFO - Successfully reported session health
+Oct 05, 2025 00:51:20.968 [281473816914064] INFO - Crash Uploader - Processing Complete.

@@ -1,0 +1,23 @@
+Oct 03, 2025 22:10:31.463 [0xffff8f2dfb08] INFO - Plex Tuner Service v1.42.2.10156-f737b826c - Docker Docker Container (LinuxServer.io) aarch64 - build: 
+Oct 03, 2025 22:10:31.463 [0xffff8f2dfb08] INFO - Linux version: 6.10.14-linuxkit (#1 SMP Wed Sep 10 06:47:45 UTC 2025), language: en-US
+Oct 03, 2025 22:10:31.463 [0xffff8f2dfb08] INFO - Processor Unknown architecture
+Oct 03, 2025 22:10:31.463 [0xffff8f2dfb08] INFO - /usr/lib/plexmediaserver/Plex Tuner Service /usr/lib/plexmediaserver/Resources/Tuner/Private /usr/lib/plexmediaserver/Resources/Tuner/Shared 1.42.2.10156-f737b826c 32600
+Oct 03, 2025 22:10:31.461 [0xffff911ff890] INFO - [I] broker_t::start...
+Oct 03, 2025 22:10:31.463 [0xffff911ff890] INFO - [I] device_manager_t::init.
+Oct 03, 2025 22:10:31.463 [0xffff911ff890] INFO - [I] device_manager_t::init. Initialize provider manager
+Oct 03, 2025 22:10:31.463 [0xffff911ff890] INFO - [I] device_manager_t::init. Initialize all device auxes
+Oct 03, 2025 22:10:31.463 [0xffff911ff890] INFO - [I] dvb_device_factory_t::get_aux_list
+Oct 03, 2025 22:10:31.463 [0xffff911ff890] INFO - [I] tvbutler_aux_t::init
+Oct 03, 2025 22:10:31.464 [0xffff911ff890] INFO - [I] web_server_t::start. Starting web server on port 32600
+Oct 03, 2025 22:10:40.777 [0xffff8f0d9b08] INFO - [I] web_service_t::process_device_discovery
+Oct 03, 2025 22:10:40.777 [0xffff8f0d9b08] INFO - [I] device_reactor_t::get_device_list ()
+Oct 03, 2025 22:10:42.841 [0xffff8f0d9b08] INFO - [I] SAT2IP - discover_satip_servers(): no servers found
+Oct 03, 2025 22:10:43.266 [0xffff8f0d9b08] INFO - [I] v4l::DeviceGetList_impl. getting v4l device list
+Oct 03, 2025 22:10:43.267 [0xffff8f0d9b08] INFO - [I] onetv_factory::DeviceGetListEx >>
+Oct 03, 2025 22:10:43.267 [0xffff8f0d9b08] WARN - [W] onetv_factory::DeviceGetListEx. libusb_init returned an error -99
+Oct 03, 2025 22:18:11.276 [0xffff911ff890] INFO - Received SIGINT: Interrupt from keyboard.
+Oct 03, 2025 22:18:11.297 [0xffff911ff890] INFO - [I] device_manager_t::term
+Oct 03, 2025 22:18:11.297 [0xffff911ff890] INFO - [I] device_manager_t::term. Stop all devices
+Oct 03, 2025 22:18:11.297 [0xffff911ff890] INFO - [I] device_manager_t::term. Shut down all device auxes
+Oct 03, 2025 22:18:11.297 [0xffff911ff890] INFO - [I] tvbutler_aux_t::term
+Oct 03, 2025 22:18:11.298 [0xffff911ff890] INFO - [I] web_server_t::stop. Web server is stopped

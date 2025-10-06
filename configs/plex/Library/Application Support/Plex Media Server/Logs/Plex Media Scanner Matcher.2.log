@@ -1,0 +1,7 @@
+Oct 05, 2025 18:49:40.736 [281473140518392] INFO - Plex Media Scanner v1.42.2.10156-f737b826c - Docker Docker Container (LinuxServer.io) aarch64 - build: linux-aarch64 - GMT -04:00
+Oct 05, 2025 18:49:40.737 [281473140518392] INFO - Linux version: 6.10.14-linuxkit, language: en-US
+Oct 05, 2025 18:49:40.737 [281473140518392] INFO - Processor: 10-core Apple Swift
+Oct 05, 2025 18:49:40.737 [281473140518392] INFO - /usr/lib/plexmediaserver/Plex Media Scanner --match --type 2 --log-file-suffix  Matcher --item 16 --content-type=application/json
+Oct 05, 2025 18:49:40.736 [281473189478456] DEBUG - Opening 20 database sessions to library (com.plexapp.plugins.library), SQLite 3.39.4, threadsafe=1
+Oct 05, 2025 18:49:40.738 [281473189478456] INFO - SQLITE3:0xffff9575e0e8, 283, recovered 320 frames from WAL file /config/Library/Application Support/Plex Media Server/Plug-in Support/Databases/com.plexapp.plugins.library.db-wal
+Oct 05, 2025 18:49:40.782 [281473189478456] DEBUG - Matcher: found 0 auxiliary files for Avatar: The Last Airbender

@@ -1,0 +1,103 @@
+Oct 06, 2025 02:01:56.406 [281472804974072] INFO - Plex Media Scanner v1.42.2.10156-f737b826c - Docker Docker Container (LinuxServer.io) aarch64 - build: linux-aarch64 - GMT -04:00
+Oct 06, 2025 02:01:56.406 [281472804974072] INFO - Linux version: 6.10.14-linuxkit, language: en-US
+Oct 06, 2025 02:01:56.406 [281472804974072] INFO - Processor: 10-core Apple Swift
+Oct 06, 2025 02:01:56.406 [281472804974072] INFO - /usr/lib/plexmediaserver/Plex Media Scanner --analyze-deeply --item 3 --log-file-suffix  Deep Analysis
+Oct 06, 2025 02:01:56.405 [281472853774392] DEBUG - Opening 20 database sessions to library (com.plexapp.plugins.library), SQLite 3.39.4, threadsafe=1
+Oct 06, 2025 02:01:56.407 [281472853774392] INFO - SQLITE3:0xffff8175e0e8, 283, recovered 36 frames from WAL file /config/Library/Application Support/Plex Media Server/Plug-in Support/Databases/com.plexapp.plugins.library.db-wal
+Oct 06, 2025 02:01:56.443 [281472853774392] DEBUG - [MI] Opening input file: "/media/TV/Lost Girl/Lost Girl S01 720p x264/Lost.Girl.S01E01.720p.WEB-DL.x264.300MB-Pahe.in.mkv"
+Oct 06, 2025 02:01:56.443 [281472853774392] DEBUG - [FFMPEG] - Opening '/media/TV/Lost Girl/Lost Girl S01 720p x264/Lost.Girl.S01E01.720p.WEB-DL.x264.300MB-Pahe.in.mkv' for reading
+Oct 06, 2025 02:01:56.443 [281472853774392] DEBUG - [FFMPEG] - Setting default whitelist 'file,crypto,data'
+Oct 06, 2025 02:01:56.459 [281472853774392] DEBUG - [FFMPEG] - Format matroska,webm probed with size=2048 and score=100
+Oct 06, 2025 02:01:56.484 [281472853774392] DEBUG - [FFMPEG] - st:0 removing common factor 1000000 from timebase
+Oct 06, 2025 02:01:56.484 [281472853774392] DEBUG - [FFMPEG] - st:1 removing common factor 1000000 from timebase
+Oct 06, 2025 02:01:56.484 [281472853774392] DEBUG - [FFMPEG] - st:2 removing common factor 1000000 from timebase
+Oct 06, 2025 02:01:56.484 [281472853774392] DEBUG - [FFMPEG] - Before avformat_find_stream_info() pos: 33516 bytes read:66812 seeks:2 nb_streams:4
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker=d8 avail_size_in_buf=27390
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker parser used 0 bytes (0 bits)
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker=e1 avail_size_in_buf=27388
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker parser used 2754 bytes (22032 bits)
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker=ed avail_size_in_buf=24631
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker parser used 4797 bytes (38376 bits)
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker=e1 avail_size_in_buf=19831
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker parser used 3658 bytes (29264 bits)
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker=e2 avail_size_in_buf=16170
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker parser used 3160 bytes (25280 bits)
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker=ee avail_size_in_buf=13008
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker parser used 33 bytes (264 bits)
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker=db avail_size_in_buf=12973
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - index=0
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - qscale[0]: 0
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - index=1
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - qscale[1]: 0
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker parser used 132 bytes (1056 bits)
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker=c2 avail_size_in_buf=12839
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - Changing bps from 0 to 8
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - sof0: picture: 400x250
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - component 0 1:1 id: 0 quant:0
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - component 1 1:1 id: 1 quant:1
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - component 2 1:1 id: 2 quant:1
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - pix fmt id 11111100
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - Format yuvj444p chosen by get_format().
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker parser used 17 bytes (136 bits)
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker=c4 avail_size_in_buf=12820
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker parser used 0 bytes (0 bits)
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - escaping removed 11530 bytes
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=12583
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker parser used 1053 bytes (8424 bits)
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - escaping removed 11377 bytes
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=11454
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker parser used 77 bytes (616 bits)
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - escaping removed 9281 bytes
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=9520
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker parser used 239 bytes (1912 bits)
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - escaping removed 9008 bytes
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=9277
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker parser used 269 bytes (2152 bits)
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - marker=d9 avail_size_in_buf=0
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - decode frame unused 0 bytes
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 6(SEI), nal_ref_idc: 0
+Oct 06, 2025 02:01:56.485 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 5(IDR), nal_ref_idc: 3
+Oct 06, 2025 02:01:56.486 [281472853774392] DEBUG - [FFMPEG] - Format yuv420p chosen by get_format().
+Oct 06, 2025 02:01:56.489 [281472853774392] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:01:56.489 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:01:56.490 [281472853774392] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:01:56.490 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:01:56.491 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 0
+Oct 06, 2025 02:01:56.492 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 0
+Oct 06, 2025 02:01:56.493 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:01:56.493 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:01:56.493 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 0
+Oct 06, 2025 02:01:56.494 [281472853774392] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 0
+Oct 06, 2025 02:01:56.494 [281472853774392] DEBUG - [FFMPEG] - All info found
+Oct 06, 2025 02:01:56.495 [281472853774392] DEBUG - [FFMPEG] - After avformat_find_stream_info() pos: 35667 bytes read:99580 seeks:2 frames:27
+Oct 06, 2025 02:01:56.727 [281472853774392] DEBUG - Deep Analysis: Read 10000 packets at 210.164000
+Oct 06, 2025 02:01:56.986 [281472853774392] DEBUG - Deep Analysis: Read 20000 packets at 420.169000
+Oct 06, 2025 02:01:57.249 [281472853774392] DEBUG - Deep Analysis: Read 30000 packets at 630.259000
+Oct 06, 2025 02:01:57.473 [281472853774392] DEBUG - Deep Analysis: Read 40000 packets at 839.881000
+Oct 06, 2025 02:01:57.776 [281472853774392] DEBUG - Deep Analysis: Read 50000 packets at 1049.715000
+Oct 06, 2025 02:01:58.084 [281472853774392] DEBUG - Deep Analysis: Read 60000 packets at 1259.464000
+Oct 06, 2025 02:01:58.296 [281472853774392] DEBUG - Deep Analysis: Read 70000 packets at 1469.470000
+Oct 06, 2025 02:01:58.587 [281472853774392] DEBUG - Deep Analysis: Read 80000 packets at 1679.518000
+Oct 06, 2025 02:01:58.795 [281472853774392] DEBUG - Deep Analysis: Read 90000 packets at 1889.221000
+Oct 06, 2025 02:01:59.141 [281472853774392] DEBUG - Deep Analysis: Read 100000 packets at 2099.597000
+Oct 06, 2025 02:01:59.358 [281472853774392] DEBUG - Deep Analysis: Read 110000 packets at 2310.174000
+Oct 06, 2025 02:01:59.637 [281472853774392] DEBUG - Deep Analysis: Read 120000 packets at 2519.851000
+Oct 06, 2025 02:01:59.771 [281472853774392] DEBUG - Deep Analysis: Sorting packets
+Oct 06, 2025 02:01:59.775 [281472853774392] DEBUG - Deep Analysis: Performing file bitrate analysis
+Oct 06, 2025 02:01:59.785 [281472853774392] DEBUG - Deep Analysis: Performing stream bitrate analysis on stream 0
+Oct 06, 2025 02:01:59.789 [281472853774392] DEBUG - Deep Analysis: Performing stream bitrate analysis on stream 1
+Oct 06, 2025 02:01:59.791 [281472853774392] DEBUG - Deep Analysis: Performing stream bitrate analysis on stream 2
+Oct 06, 2025 02:01:59.792 [281472853774392] DEBUG - Deep Analysis: Performing stream bitrate analysis on stream 3
+Oct 06, 2025 02:01:59.792 [281472853774392] DEBUG - Deep Analysis: Saving GoP analysis for stream 0
+Oct 06, 2025 02:01:59.793 [281472853774392] DEBUG - Deep Analysis: Saving GoP analysis for stream 3
+Oct 06, 2025 02:01:59.793 [281472853774392] DEBUG - Deep Analysis: Saving bitrate analysis
+Oct 06, 2025 02:01:59.793 [281472853774392] DEBUG - Updating part with ID=1 [/media/TV/Lost Girl/Lost Girl S01 720p x264/Lost.Girl.S01E01.720p.WEB-DL.x264.300MB-Pahe.in.mkv]
+Oct 06, 2025 02:01:59.795 [281472853774392] DEBUG - [MI] Closing input file: "/media/TV/Lost Girl/Lost Girl S01 720p x264/Lost.Girl.S01E01.720p.WEB-DL.x264.300MB-Pahe.in.mkv"
+Oct 06, 2025 02:01:59.796 [281472853774392] DEBUG - Updating media item 1, size=315095084, metadata_item_id=3
+Oct 06, 2025 02:01:59.796 [281472853774392] DEBUG - Updating part with ID=1 [/media/TV/Lost Girl/Lost Girl S01 720p x264/Lost.Girl.S01E01.720p.WEB-DL.x264.300MB-Pahe.in.mkv]

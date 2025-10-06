@@ -1,0 +1,112 @@
+Oct 06, 2025 02:01:52.496 [281473851784696] INFO - Plex Media Scanner v1.42.2.10156-f737b826c - Docker Docker Container (LinuxServer.io) aarch64 - build: linux-aarch64 - GMT -04:00
+Oct 06, 2025 02:01:52.496 [281473851784696] INFO - Linux version: 6.10.14-linuxkit, language: en-US
+Oct 06, 2025 02:01:52.496 [281473851784696] INFO - Processor: 10-core Apple Swift
+Oct 06, 2025 02:01:52.496 [281473851784696] INFO - /usr/lib/plexmediaserver/Plex Media Scanner --analyze-deeply --item 31 --log-file-suffix  Deep Analysis
+Oct 06, 2025 02:01:52.494 [281473892020280] DEBUG - Opening 20 database sessions to library (com.plexapp.plugins.library), SQLite 3.39.4, threadsafe=1
+Oct 06, 2025 02:01:52.498 [281473892020280] INFO - SQLITE3:0xffffbf55e0e8, 283, recovered 986 frames from WAL file /config/Library/Application Support/Plex Media Server/Plug-in Support/Databases/com.plexapp.plugins.library.db-wal
+Oct 06, 2025 02:01:52.584 [281473892020280] DEBUG - [MI] Opening input file: "/media/TV/ATLA/Avatar The Last Airbender Book 1/Avatar.The.Last.Airbender.S01E14.1080p.BluRay.x264-Pahe.in.mkv"
+Oct 06, 2025 02:01:52.584 [281473892020280] DEBUG - [FFMPEG] - Opening '/media/TV/ATLA/Avatar The Last Airbender Book 1/Avatar.The.Last.Airbender.S01E14.1080p.BluRay.x264-Pahe.in.mkv' for reading
+Oct 06, 2025 02:01:52.584 [281473892020280] DEBUG - [FFMPEG] - Setting default whitelist 'file,crypto,data'
+Oct 06, 2025 02:01:52.587 [281473892020280] DEBUG - [FFMPEG] - Format matroska,webm probed with size=2048 and score=100
+Oct 06, 2025 02:01:52.591 [281473892020280] DEBUG - [FFMPEG] - st:0 removing common factor 1000000 from timebase
+Oct 06, 2025 02:01:52.591 [281473892020280] DEBUG - [FFMPEG] - st:1 removing common factor 1000000 from timebase
+Oct 06, 2025 02:01:52.591 [281473892020280] DEBUG - [FFMPEG] - st:2 removing common factor 1000000 from timebase
+Oct 06, 2025 02:01:52.591 [281473892020280] DEBUG - [FFMPEG] - st:3 removing common factor 1000000 from timebase
+Oct 06, 2025 02:01:52.591 [281473892020280] DEBUG - [FFMPEG] - Before avformat_find_stream_info() pos: 30419 bytes read:34354 seeks:2 nb_streams:5
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=d8 avail_size_in_buf=24297
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 0 bytes (0 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=e1 avail_size_in_buf=24295
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 2822 bytes (22576 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=ed avail_size_in_buf=21470
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 4869 bytes (38952 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=e1 avail_size_in_buf=16598
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 3541 bytes (28328 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=e2 avail_size_in_buf=13054
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 3160 bytes (25280 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=ee avail_size_in_buf=9892
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 33 bytes (264 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=db avail_size_in_buf=9857
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - index=0
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - qscale[0]: 0
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - index=1
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - qscale[1]: 0
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 132 bytes (1056 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=c2 avail_size_in_buf=9723
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - Changing bps from 0 to 8
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - sof0: picture: 217x118
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - component 0 1:1 id: 0 quant:0
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - component 1 1:1 id: 1 quant:1
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - component 2 1:1 id: 2 quant:1
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - pix fmt id 11111100
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - Format yuvj444p chosen by get_format().
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 17 bytes (136 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=c4 avail_size_in_buf=9704
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 0 bytes (0 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - escaping removed 9026 bytes
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=9493
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 467 bytes (3736 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - escaping removed 8592 bytes
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=9023
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 431 bytes (3448 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - escaping removed 8219 bytes
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=8590
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 371 bytes (2968 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - escaping removed 7637 bytes
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=8216
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 579 bytes (4632 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - escaping removed 5492 bytes
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=7633
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 2141 bytes (17128 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - escaping removed 4088 bytes
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=5477
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 1389 bytes (11112 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - escaping removed 8 bytes
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=4085
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker parser used 4077 bytes (32616 bits)
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - marker=d9 avail_size_in_buf=0
+Oct 06, 2025 02:01:52.592 [281473892020280] DEBUG - [FFMPEG] - decode frame unused 0 bytes
+Oct 06, 2025 02:01:52.593 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:01:52.593 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:01:52.593 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:01:52.593 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:01:52.593 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 6(SEI), nal_ref_idc: 0
+Oct 06, 2025 02:01:52.593 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 5(IDR), nal_ref_idc: 3
+Oct 06, 2025 02:01:52.593 [281473892020280] DEBUG - [FFMPEG] - Format yuv420p chosen by get_format().
+Oct 06, 2025 02:01:52.595 [281473892020280] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:01:52.596 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:01:52.597 [281473892020280] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:01:52.597 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:01:52.598 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 0
+Oct 06, 2025 02:01:52.599 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 0
+Oct 06, 2025 02:01:52.601 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:01:52.601 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:01:52.601 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 0
+Oct 06, 2025 02:01:52.602 [281473892020280] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 0
+Oct 06, 2025 02:01:52.603 [281473892020280] DEBUG - [FFMPEG] - All info found
+Oct 06, 2025 02:01:52.604 [281473892020280] DEBUG - [FFMPEG] - After avformat_find_stream_info() pos: 32428 bytes read:67122 seeks:2 frames:35
+Oct 06, 2025 02:01:53.004 [281473892020280] DEBUG - Deep Analysis: Read 10000 packets at 139.765000
+Oct 06, 2025 02:01:53.527 [281473892020280] DEBUG - Deep Analysis: Read 20000 packets at 279.752000
+Oct 06, 2025 02:01:53.830 [281473892020280] DEBUG - Deep Analysis: Read 30000 packets at 419.464000
+Oct 06, 2025 02:01:54.156 [281473892020280] DEBUG - Deep Analysis: Read 40000 packets at 559.390000
+Oct 06, 2025 02:01:54.500 [281473892020280] DEBUG - Deep Analysis: Read 50000 packets at 699.059000
+Oct 06, 2025 02:01:54.852 [281473892020280] DEBUG - Deep Analysis: Read 60000 packets at 838.516000
+Oct 06, 2025 02:01:55.167 [281473892020280] DEBUG - Deep Analysis: Read 70000 packets at 978.185000
+Oct 06, 2025 02:01:55.484 [281473892020280] DEBUG - Deep Analysis: Read 80000 packets at 1117.742000
+Oct 06, 2025 02:01:55.862 [281473892020280] DEBUG - Deep Analysis: Read 90000 packets at 1258.035000
+Oct 06, 2025 02:01:56.276 [281473892020280] DEBUG - Deep Analysis: Read 100000 packets at 1398.239000
+Oct 06, 2025 02:01:56.356 [281473892020280] DEBUG - Deep Analysis: Sorting packets
+Oct 06, 2025 02:01:56.361 [281473892020280] DEBUG - Deep Analysis: Performing file bitrate analysis
+Oct 06, 2025 02:01:56.375 [281473892020280] DEBUG - Deep Analysis: Performing stream bitrate analysis on stream 0
+Oct 06, 2025 02:01:56.377 [281473892020280] DEBUG - Deep Analysis: Performing stream bitrate analysis on stream 1
+Oct 06, 2025 02:01:56.381 [281473892020280] DEBUG - Deep Analysis: Performing stream bitrate analysis on stream 2
+Oct 06, 2025 02:01:56.381 [281473892020280] DEBUG - Deep Analysis: Performing stream bitrate analysis on stream 3
+Oct 06, 2025 02:01:56.381 [281473892020280] DEBUG - Deep Analysis: Performing stream bitrate analysis on stream 4
+Oct 06, 2025 02:01:56.381 [281473892020280] DEBUG - Deep Analysis: Saving GoP analysis for stream 0
+Oct 06, 2025 02:01:56.382 [281473892020280] DEBUG - Deep Analysis: Saving GoP analysis for stream 4
+Oct 06, 2025 02:01:56.382 [281473892020280] DEBUG - Deep Analysis: Saving bitrate analysis
+Oct 06, 2025 02:01:56.382 [281473892020280] DEBUG - Updating part with ID=27 [/media/TV/ATLA/Avatar The Last Airbender Book 1/Avatar.The.Last.Airbender.S01E14.1080p.BluRay.x264-Pahe.in.mkv]
+Oct 06, 2025 02:01:56.391 [281473892020280] DEBUG - [MI] Closing input file: "/media/TV/ATLA/Avatar The Last Airbender Book 1/Avatar.The.Last.Airbender.S01E14.1080p.BluRay.x264-Pahe.in.mkv"
+Oct 06, 2025 02:01:56.392 [281473892020280] DEBUG - Updating media item 27, size=367653426, metadata_item_id=31
+Oct 06, 2025 02:01:56.392 [281473892020280] DEBUG - Updating part with ID=27 [/media/TV/ATLA/Avatar The Last Airbender Book 1/Avatar.The.Last.Airbender.S01E14.1080p.BluRay.x264-Pahe.in.mkv]

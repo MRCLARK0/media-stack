@@ -1,0 +1,215 @@
+Oct 06, 2025 02:00:12.241 [281473642184184] INFO - Plex Media Scanner v1.42.2.10156-f737b826c - Docker Docker Container (LinuxServer.io) aarch64 - build: linux-aarch64 - GMT -04:00
+Oct 06, 2025 02:00:12.241 [281473642184184] INFO - Linux version: 6.10.14-linuxkit, language: en-US
+Oct 06, 2025 02:00:12.241 [281473642184184] INFO - Processor: 10-core Apple Swift
+Oct 06, 2025 02:00:12.241 [281473642184184] INFO - /usr/lib/plexmediaserver/Plex Media Scanner --generate --chapter-thumbs-only --item 31 --log-file-suffix  Chapter Thumbnails --force
+Oct 06, 2025 02:00:12.240 [281473665548344] DEBUG - Opening 20 database sessions to library (com.plexapp.plugins.library), SQLite 3.39.4, threadsafe=1
+Oct 06, 2025 02:00:12.242 [281473665548344] INFO - SQLITE3:0xffffb1d5e0e8, 283, recovered 452 frames from WAL file /config/Library/Application Support/Plex Media Server/Plug-in Support/Databases/com.plexapp.plugins.library.db-wal
+Oct 06, 2025 02:00:12.280 [281473665548344] DEBUG - [MI] Opening input file: "/media/TV/ATLA/Avatar The Last Airbender Book 1/Avatar.The.Last.Airbender.S01E14.1080p.BluRay.x264-Pahe.in.mkv"
+Oct 06, 2025 02:00:12.280 [281473665548344] DEBUG - [FFMPEG] - Opening '/media/TV/ATLA/Avatar The Last Airbender Book 1/Avatar.The.Last.Airbender.S01E14.1080p.BluRay.x264-Pahe.in.mkv' for reading
+Oct 06, 2025 02:00:12.280 [281473665548344] DEBUG - [FFMPEG] - Setting default whitelist 'file,crypto,data'
+Oct 06, 2025 02:00:12.299 [281473665548344] DEBUG - [FFMPEG] - Format matroska,webm probed with size=2048 and score=100
+Oct 06, 2025 02:00:12.317 [281473665548344] DEBUG - [FFMPEG] - st:0 removing common factor 1000000 from timebase
+Oct 06, 2025 02:00:12.317 [281473665548344] DEBUG - [FFMPEG] - st:1 removing common factor 1000000 from timebase
+Oct 06, 2025 02:00:12.317 [281473665548344] DEBUG - [FFMPEG] - st:2 removing common factor 1000000 from timebase
+Oct 06, 2025 02:00:12.317 [281473665548344] DEBUG - [FFMPEG] - st:3 removing common factor 1000000 from timebase
+Oct 06, 2025 02:00:12.317 [281473665548344] DEBUG - [FFMPEG] - Before avformat_find_stream_info() pos: 30419 bytes read:34354 seeks:2 nb_streams:5
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=d8 avail_size_in_buf=24297
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 0 bytes (0 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=e1 avail_size_in_buf=24295
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 2822 bytes (22576 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=ed avail_size_in_buf=21470
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 4869 bytes (38952 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=e1 avail_size_in_buf=16598
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 3541 bytes (28328 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=e2 avail_size_in_buf=13054
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 3160 bytes (25280 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=ee avail_size_in_buf=9892
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 33 bytes (264 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=db avail_size_in_buf=9857
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - index=0
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - qscale[0]: 0
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - index=1
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - qscale[1]: 0
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 132 bytes (1056 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=c2 avail_size_in_buf=9723
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - Changing bps from 0 to 8
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - sof0: picture: 217x118
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - component 0 1:1 id: 0 quant:0
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - component 1 1:1 id: 1 quant:1
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - component 2 1:1 id: 2 quant:1
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - pix fmt id 11111100
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - Format yuvj444p chosen by get_format().
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 17 bytes (136 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=c4 avail_size_in_buf=9704
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 0 bytes (0 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - escaping removed 9026 bytes
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=9493
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 467 bytes (3736 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - escaping removed 8592 bytes
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=9023
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 431 bytes (3448 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - escaping removed 8219 bytes
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=8590
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 371 bytes (2968 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - escaping removed 7637 bytes
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=8216
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 579 bytes (4632 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - escaping removed 5492 bytes
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=7633
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 2141 bytes (17128 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - escaping removed 4088 bytes
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=5477
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 1389 bytes (11112 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - escaping removed 8 bytes
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=da avail_size_in_buf=4085
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker parser used 4077 bytes (32616 bits)
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - marker=d9 avail_size_in_buf=0
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - decode frame unused 0 bytes
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 6(SEI), nal_ref_idc: 0
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 5(IDR), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.318 [281473665548344] DEBUG - [FFMPEG] - Format yuv420p chosen by get_format().
+Oct 06, 2025 02:00:12.319 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.319 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.320 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.320 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.321 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 0
+Oct 06, 2025 02:00:12.322 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 0
+Oct 06, 2025 02:00:12.323 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.323 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.324 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 0
+Oct 06, 2025 02:00:12.324 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 0
+Oct 06, 2025 02:00:12.325 [281473665548344] DEBUG - [FFMPEG] - All info found
+Oct 06, 2025 02:00:12.326 [281473665548344] DEBUG - [FFMPEG] - After avformat_find_stream_info() pos: 32428 bytes read:67122 seeks:2 frames:35
+Oct 06, 2025 02:00:12.326 [281473665548344] DEBUG - Creating /config/Library/Application Support/Plex Media Server/Media/localhost/2/5f7be51fdb6dab59b68e98f8cdb566efa7ac64d.bundle/Contents/Chapters/chapter1.jpg (0.1%, 1280x720).
+Oct 06, 2025 02:00:12.326 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.326 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.339 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.339 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.340 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.340 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.340 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 6(SEI), nal_ref_idc: 0
+Oct 06, 2025 02:00:12.340 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 5(IDR), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.340 [281473665548344] DEBUG - [FFMPEG] - Format yuv420p chosen by get_format().
+Oct 06, 2025 02:00:12.340 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.341 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.341 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.341 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.345 [281473665548344] WARN - [FFMPEG] - No accelerated colorspace conversion found from yuv420p to rgb24.
+Oct 06, 2025 02:00:12.363 [281473665548344] DEBUG - Loaded memory image of size 1440x1080.
+Oct 06, 2025 02:00:12.374 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.374 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.374 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.374 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.374 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.374 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.374 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 6(SEI), nal_ref_idc: 0
+Oct 06, 2025 02:00:12.374 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 5(IDR), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.374 [281473665548344] DEBUG - [FFMPEG] - Format yuv420p chosen by get_format().
+Oct 06, 2025 02:00:12.374 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.375 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.375 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.375 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.379 [281473665548344] WARN - [FFMPEG] - No accelerated colorspace conversion found from yuv420p to rgb24.
+Oct 06, 2025 02:00:12.396 [281473665548344] DEBUG - Loaded memory image of size 1440x1080.
+Oct 06, 2025 02:00:12.406 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.406 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.406 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.406 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.406 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.406 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.406 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 6(SEI), nal_ref_idc: 0
+Oct 06, 2025 02:00:12.406 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 5(IDR), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.406 [281473665548344] DEBUG - [FFMPEG] - Format yuv420p chosen by get_format().
+Oct 06, 2025 02:00:12.406 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.407 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.407 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.408 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.410 [281473665548344] WARN - [FFMPEG] - No accelerated colorspace conversion found from yuv420p to rgb24.
+Oct 06, 2025 02:00:12.428 [281473665548344] DEBUG - Loaded memory image of size 1440x1080.
+Oct 06, 2025 02:00:12.438 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.438 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.438 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.438 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.438 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.438 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.438 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 6(SEI), nal_ref_idc: 0
+Oct 06, 2025 02:00:12.438 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 5(IDR), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.438 [281473665548344] DEBUG - [FFMPEG] - Format yuv420p chosen by get_format().
+Oct 06, 2025 02:00:12.439 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.439 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.440 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.440 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.442 [281473665548344] WARN - [FFMPEG] - No accelerated colorspace conversion found from yuv420p to rgb24.
+Oct 06, 2025 02:00:12.465 [281473665548344] DEBUG - Loaded memory image of size 1440x1080.
+Oct 06, 2025 02:00:12.489 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.489 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.489 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.489 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.489 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.489 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.489 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 6(SEI), nal_ref_idc: 0
+Oct 06, 2025 02:00:12.489 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 5(IDR), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.489 [281473665548344] DEBUG - [FFMPEG] - Format yuv420p chosen by get_format().
+Oct 06, 2025 02:00:12.490 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.491 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.492 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.493 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.496 [281473665548344] WARN - [FFMPEG] - No accelerated colorspace conversion found from yuv420p to rgb24.
+Oct 06, 2025 02:00:12.516 [281473665548344] DEBUG - Loaded memory image of size 1440x1080.
+Oct 06, 2025 02:00:12.526 [281473665548344] DEBUG - Skipped thumbnail for metadata item 31, media item 27 for chapter number 1:0
+Oct 06, 2025 02:00:12.526 [281473665548344] DEBUG - Creating /config/Library/Application Support/Plex Media Server/Media/localhost/2/5f7be51fdb6dab59b68e98f8cdb566efa7ac64d.bundle/Contents/Chapters/chapter2.jpg (36.5%, 1280x720).
+Oct 06, 2025 02:00:12.527 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.527 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.549 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.549 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.549 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.549 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.549 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 5(IDR), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.549 [281473665548344] DEBUG - [FFMPEG] - Format yuv420p chosen by get_format().
+Oct 06, 2025 02:00:12.550 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.560 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.560 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.564 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 0
+Oct 06, 2025 02:00:12.567 [281473665548344] WARN - [FFMPEG] - No accelerated colorspace conversion found from yuv420p to rgb24.
+Oct 06, 2025 02:00:12.586 [281473665548344] DEBUG - Loaded memory image of size 1440x1080.
+Oct 06, 2025 02:00:12.603 [281473665548344] DEBUG - Created chapter thumbnail for metadata item 31, media item 27 for chapter number 2:526526 at "/config/Library/Application Support/Plex Media Server/Media/localhost/2/5f7be51fdb6dab59b68e98f8cdb566efa7ac64d.bundle/Contents/Chapters/chapter2.jpg"
+Oct 06, 2025 02:00:12.603 [281473665548344] DEBUG - Creating /config/Library/Application Support/Plex Media Server/Media/localhost/2/5f7be51fdb6dab59b68e98f8cdb566efa7ac64d.bundle/Contents/Chapters/chapter3.jpg (67.1%, 1280x720).
+Oct 06, 2025 02:00:12.603 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.603 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.612 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.612 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.612 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.612 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.612 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 5(IDR), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.612 [281473665548344] DEBUG - [FFMPEG] - Format yuv420p chosen by get_format().
+Oct 06, 2025 02:00:12.613 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.617 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.618 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.620 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.624 [281473665548344] WARN - [FFMPEG] - No accelerated colorspace conversion found from yuv420p to rgb24.
+Oct 06, 2025 02:00:12.641 [281473665548344] DEBUG - Loaded memory image of size 1440x1080.
+Oct 06, 2025 02:00:12.655 [281473665548344] DEBUG - Created chapter thumbnail for metadata item 31, media item 27 for chapter number 3:967967 at "/config/Library/Application Support/Plex Media Server/Media/localhost/2/5f7be51fdb6dab59b68e98f8cdb566efa7ac64d.bundle/Contents/Chapters/chapter3.jpg"
+Oct 06, 2025 02:00:12.655 [281473665548344] DEBUG - Creating /config/Library/Application Support/Plex Media Server/Media/localhost/2/5f7be51fdb6dab59b68e98f8cdb566efa7ac64d.bundle/Contents/Chapters/chapter4.jpg (96.9%, 1280x720).
+Oct 06, 2025 02:00:12.655 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.655 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.680 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.680 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.680 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 7(SPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.680 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 8(PPS), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.680 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 5(IDR), nal_ref_idc: 3
+Oct 06, 2025 02:00:12.680 [281473665548344] DEBUG - [FFMPEG] - Format yuv420p chosen by get_format().
+Oct 06, 2025 02:00:12.680 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.684 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.684 [281473665548344] DEBUG - [FFMPEG] - no picture 
+Oct 06, 2025 02:00:12.687 [281473665548344] DEBUG - [FFMPEG] - nal_unit_type: 1(Coded slice of a non-IDR picture), nal_ref_idc: 2
+Oct 06, 2025 02:00:12.690 [281473665548344] WARN - [FFMPEG] - No accelerated colorspace conversion found from yuv420p to rgb24.
+Oct 06, 2025 02:00:12.707 [281473665548344] DEBUG - Loaded memory image of size 1440x1080.
+Oct 06, 2025 02:00:12.720 [281473665548344] DEBUG - Created chapter thumbnail for metadata item 31, media item 27 for chapter number 4:1398980 at "/config/Library/Application Support/Plex Media Server/Media/localhost/2/5f7be51fdb6dab59b68e98f8cdb566efa7ac64d.bundle/Contents/Chapters/chapter4.jpg"
+Oct 06, 2025 02:00:12.720 [281473665548344] DEBUG - [MI] Closing input file: "/media/TV/ATLA/Avatar The Last Airbender Book 1/Avatar.The.Last.Airbender.S01E14.1080p.BluRay.x264-Pahe.in.mkv"
+Oct 06, 2025 02:00:12.720 [281473665548344] DEBUG - Generated new chapter thumbnails for The Fortuneteller.

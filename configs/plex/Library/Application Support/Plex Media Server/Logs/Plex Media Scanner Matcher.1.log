@@ -1,0 +1,10 @@
+Oct 05, 2025 18:49:40.776 [281473748692472] INFO - Plex Media Scanner v1.42.2.10156-f737b826c - Docker Docker Container (LinuxServer.io) aarch64 - build: linux-aarch64 - GMT -04:00
+Oct 05, 2025 18:49:40.777 [281473748692472] INFO - Linux version: 6.10.14-linuxkit, language: en-US
+Oct 05, 2025 18:49:40.777 [281473748692472] INFO - Processor: 10-core Apple Swift
+Oct 05, 2025 18:49:40.777 [281473748692472] INFO - /usr/lib/plexmediaserver/Plex Media Scanner --match --type 2 --log-file-suffix  Matcher --item 2 --content-type=application/json
+Oct 05, 2025 18:49:40.776 [281473797595192] DEBUG - Opening 20 database sessions to library (com.plexapp.plugins.library), SQLite 3.39.4, threadsafe=1
+Oct 05, 2025 18:49:40.828 [281473797595192] DEBUG - Matcher: found 0 auxiliary files for Season 1
+Oct 05, 2025 18:49:40.829 [281473797595192] DEBUG - Matcher: no sidecar subtitle files found for /media/TV/Lost Girl/Lost Girl S01 720p x264/Lost.Girl.S01E01.720p.WEB-DL.x264.300MB-Pahe.in.mkv
+Oct 05, 2025 18:49:40.829 [281473797595192] DEBUG - Matcher: no sidecar subtitle files found for /media/TV/Lost Girl/Lost Girl S01 720p x264/Lost.Girl.S01E02.720p.WEB-DL.x264.300MB-Pahe.in.mkv
+Oct 05, 2025 18:49:40.829 [281473797595192] DEBUG - Matcher: no sidecar subtitle files found for /media/TV/Lost Girl/Lost Girl S01 720p x264/Lost.Girl.S01E03.720p.WEB-DL.x264.300MB-Pahe.in.mkv
+Oct 05, 2025 18:49:40.829 [281473797595192] DEBUG - Matcher: no sidecar subtitle files found for /media/TV/Lost Girl/Lost Girl S01 720p x264/Lost.Girl.S01E04.720p.WEB-DL.x264.300MB-Pahe.in.mkv
